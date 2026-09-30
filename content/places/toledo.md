@@ -9,7 +9,7 @@ extra:
 ---
 
 Two days in Toledo, October 19th to 21st, 2017, as a break in the middle of my
-[Madrid](@/places/madrid.md) stay. One night there, but a day trip would have been enough for what I needed.
+Madrid stay. One night there, but a day trip would have been enough for what I needed.
 
 I went to Toledo to buy a sword. I bought a replica of Anduril, the sword Aragorn uses in the Lord of the Rings. The whole thing of buying it and bringing it back to Brazil was quite an adventure, but much easier than I expected.
 

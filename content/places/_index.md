@@ -17,8 +17,7 @@ I also have here a guide on how I [travel (without kids)](/places/travelwithoutk
 I'm Brazilian, and that explains why we have so many cities in Brazil (the plan is to visit all states 😉).
 
 + [🇦🇹 Austria, Pertisau](@/places/pertisau.md)
-+ 🇧🇷 Ceará, Fortaleza
-+ 🇧🇷 Ceará, Aquiraz
++ [🇧🇷 Ceará, Fortaleza](@/places/fortaleza.md)
 + 🇧🇷 Ceará, Croatá
 + 🇧🇷 Ceará, Sobral
 + 🇧🇷 Ceará, Jericoacoara
@@ -38,7 +37,7 @@ I'm Brazilian, and that explains why we have so many cities in Brazil (the plan 
 + 🇧🇷 São Paulo, São Paulo
 + 🇧🇷 São Paulo, Campos do Jordão
 + 🇧🇷 São Paulo, Mirassol
-+ 🇧🇷 São Paulo, Olímpia
++ [🇧🇷 São Paulo, Olímpia](@/places/olimpia.md)
 + 🇧🇷 São Paulo, São José do Rio Preto
 + 🇧🇷 São Paulo, Santa Fé do Sul
 + 🇧🇷 São Paulo, Guarujá
@@ -71,18 +70,18 @@ I'm Brazilian, and that explains why we have so many cities in Brazil (the plan 
 + [🇧🇪 Belgium, Ghent](@/places/ghent.md)
 + [🇩🇰 Denmark, Billund](@/places/billund.md)
 + [🇩🇰 Denmark, Copenhagen](@/places/copenhagen.md)
-+ 🇩🇰 Denmark, Roskilde
-+ 🇨🇱 Chile, Pucón
++ [🇩🇰 Denmark, Roskilde](@/places/roskilde.md)
++ [🇨🇱 Chile, Pucón](@/places/pucon.md)
 + 🇨🇱 Chile, Santiago
-+ 🇨🇱 Chile, Viña del Mar
++ [🇨🇱 Chile, Viña del Mar](@/places/vinadelmar.md)
 + [🇮🇪 Ireland, Dublin](@/places/dublin.md)
 + 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, London
 + [🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, Oxford](@/places/oxford.md)
-+ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, Durham
++ [🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, Durham](@/places/durham.md)
 + 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, York
 + [🇬🇷 Greece, Athens](@/places/athens.md)
 + [🇫🇷 France, Paris](@/places/paris.md)
-+ 🇫🇷 France, Chantilly
++ [🇫🇷 France, Chantilly](@/places/chantilly.md)
 + 🇫🇷 France, Versailles
 + [🇩🇪 Germany, Bad Liebenzell](@/places/badliebenzell.md)
 + [🇩🇪 Germany, Berlin](@/places/berlin.md)
@@ -99,27 +98,27 @@ I'm Brazilian, and that explains why we have so many cities in Brazil (the plan 
 + [🇳🇱 Netherlands, Rotterdam](@/places/rotterdam.md)
 + [🇳🇱 Netherlands, The hague](@/places/thehague.md)
 + [🇵🇹 Portugal, Azores](@/places/azores.md)
-+ 🇵🇹 Portugal, Batalha
++ [🇵🇹 Portugal, Batalha](@/places/batalha.md)
 + [🇵🇹 Portugal, Cascais](@/places/cascais.md)
 + [🇵🇹 Portugal, Colares, Cabo da roca](@/places/colares.md)
 + 🇵🇹 Portugal, Fatima
 + [🇵🇹 Portugal, Lisbon](@/places/lisbon.md)
 + 🇵🇹 Portugal, Nazareth
 + [🇵🇹 Portugal, Porto](@/places/opo.md)
-+ 🇵🇹 Portugal, Óbidos
++ [🇵🇹 Portugal, Óbidos](@/places/obidos.md)
 + 🇵🇹 Portugal, Sintra
 + 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland, Edinburgh
 + 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland, Glasgow
 + 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland, Stirling
 + 🇪🇸 Spain, Barcelona
 + 🇪🇸 Spain, Madrid
-+ 🇪🇸 Spain, Toledo
++ [🇪🇸 Spain, Toledo](@/places/toledo.md)
 + [🇹🇭 Thailand, Phuket](@/places/phuket.md)
-+ 🇦🇪 United Arab Emirates, Dubai
++ [🇦🇪 United Arab Emirates, Dubai](@/places/dubai.md)
 + [🇹🇷 Istanbul, Turkey](@/places/istanbul.md)
-+ 🇺🇸 United States, Boulder
++ [🇺🇸 United States, Boulder](@/places/boulder.md)
 + [🇺🇸 United States, Dallas](@/places/dallas.md)
-+ 🇺🇸 United States, Denver
++ [🇺🇸 United States, Denver](@/places/denver.md)
 + [🇺🇸 United States, Miami](@/places/miami.md)
 + [🇺🇸 United States, New York](@/places/nyc.md)
 + [🇺🇸 United States, St. Louis](@/places/stlouis.md)

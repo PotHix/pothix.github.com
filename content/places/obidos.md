@@ -8,13 +8,13 @@ extra:
   skip_feed: true
 ---
 
-Óbidos was the last stop of the April 12th, 2019 day trip out of [Lisbon](@/places/lisbon.md), after [Fátima](@/places/fatima.md), [Batalha](@/places/batalha.md) and
-[Nazaré](@/places/nazare.md). Only about half an hour there at that time, which was not enough, so I got back in September 2026 for a second visit.
+Óbidos was the last stop of the April 12th, 2019 day trip out of [Lisbon](@/places/lisbon.md), after Fátima, [Batalha](@/places/batalha.md) and
+Nazaré. Only about half an hour there at that time, which was not enough, so I got back in September 2026 for a second visit.
 
 ## Transport
 
-The first time, I went by van in a private tour that also went to [Fátima](@/places/fatima.md), [Batalha](@/places/batalha.md) and
-[Nazaré](@/places/nazare.md). The second time I rented a car and did the trip from Lisbon. Cars stay outside the walls; inside you walk.
+The first time, I went by van in a private tour that also went to Fátima, [Batalha](@/places/batalha.md) and
+Nazaré. The second time I rented a car and did the trip from Lisbon. Cars stay outside the walls; inside you walk.
 
 The trip by car was cool, but it was very expensive 💸
 

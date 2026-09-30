@@ -8,7 +8,7 @@ extra:
   skip_feed: true
 ---
 
-I went to Batalha in a single trip that day trip in April 12th, 2019. From Lisbon, we did [Fátima](@/places/fatima.md),[Óbidos](@/places/obidos.md), and [Nazaré](@/places/nazare.md).
+I went to Batalha in a single trip that day trip in April 12th, 2019. From Lisbon, we did Fátima,[Óbidos](@/places/obidos.md), and Nazaré.
 
 It was a quick stop of about an hour to see the monastery of batalha. It's quite nice, but there's not much else to see, it seems.
 

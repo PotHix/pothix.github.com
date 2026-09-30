@@ -8,7 +8,7 @@ extra:
   skip_feed: true
 ---
 
-In March 2018 we had the Doist retreat in [Santiago](@/places/santiago.md), and part of it also happened in Pucón (from the 22nd to the 25th), down in the Araucanía lake district. It was a nice and short trip.
+In March 2018 we had the Doist retreat in Santiago, and part of it also happened in Pucón (from the 22nd to the 25th), down in the Araucanía lake district. It was a nice and short trip.
 
 ## Stay
 

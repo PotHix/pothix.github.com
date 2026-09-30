@@ -8,7 +8,7 @@ extra:
   skip_feed: true
 ---
 
-It was a day trip from [York](@/places/york.md) on December 16th, 2017. About eight hours in
+It was a day trip from York on December 16th, 2017. About eight hours in
 Durham, most of it around the university.
 
 It's a small city and I enjoyed visiting, was one of the few cities I visited while staying in York for a full month.
