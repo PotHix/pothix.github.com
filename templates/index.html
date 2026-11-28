@@ -11,11 +11,11 @@
             {% set pages = section.pages %}
         {% endif %}
 
-        <ul class="posts-list">
+        <ul class="posts-list summaries">
             {% for page in pages %}
-                <li class="post-item" style="padding:10px 0">
+                <li class="post-item">
                     <a href="{{ page.permalink }}">
-                        <span class="post-title" style="text-transform: uppercase">{{ page.title }}{% if page.draft %}<strong> :: Draft</strong>{% endif %}</span>
+                        <span class="post-title">{{ page.title }}{% if page.draft %}<strong> :: Draft</strong>{% endif %}</span>
                         <span class="post-day">
                             {{ page.date | date(format=config.extra.dateformShort) }}
                         </span>
