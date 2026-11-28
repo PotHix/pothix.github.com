@@ -14,7 +14,7 @@
           <author>Unknown</author>
           <link>https://pothix.com/fullthrottle-android/</link>
           <guid>https://pothix.com/fullthrottle-android/</guid>
-          <description xml:base="https://pothix.com/fullthrottle-android/">&lt;p&gt;&lt;a href=&quot;/images/posts/full_throtle_pothix.jpg&quot;&gt;&lt;img src=&quot;/images/posts/full_throtle_pothix.jpg&quot; alt=&quot;Foto do full throtle rodando no meu notebook toshiba&quot; title=&quot;Full throtle rodando no meu toshiba&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+          <description xml:base="https://pothix.com/fullthrottle-android/">&lt;p&gt;&lt;a href=&quot;/images/posts/full_throtle_pothix.jpg&quot;&gt;&lt;img src=&quot;/images/posts/full_throtle_pothix.jpg&quot; alt=&quot;Foto do full throtle rodando no meu notebook toshiba&quot; title=&quot;Full throtle rodando no meu toshiba&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Logo depois que eu comprei a minha
 &lt;a rel=&quot;external&quot; href=&quot;https://picasaweb.google.com/lh/photo/HIT3xHsxwbk29ZWpW4x0wA?feat=directlink&quot;&gt;Dragstar 650&lt;/a&gt;,
 me deu uma grande vontade de voltar a jogar full throttle (por que será, né?), e
@@ -33,9 +33,9 @@ funcionar no meu Android (um motorola milestone).&lt;/p&gt;
 Milestone ele não funcionou, devido as modificações na versão do NDK, pois a
 versão oficial do build que está no site é um pouco antiga. :(&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://forums.scummvm.org/viewtopic.php?t=8137&amp;amp;postdays=0&amp;amp;postorder=asc&amp;amp;start=30&quot;&gt;Procurando nos fóruns por ae&lt;/a&gt;
-eu &lt;a rel=&quot;external&quot; href=&quot;http://anddev.at.ua/load/scummvm_svn55436/1-1-0-7&quot;&gt;encontrei uma versão feita em cima de um commit mais recente&lt;/a&gt;
+eu &lt;a rel=&quot;external&quot; href=&quot;https://anddev.at.ua/load/scummvm_svn55436/1-1-0-7&quot;&gt;encontrei uma versão feita em cima de um commit mais recente&lt;/a&gt;
 do antigo svn (agora eles estão usando Git e o projeto está no
-&lt;a rel=&quot;external&quot; href=&quot;http://github.com&quot;&gt;GitHub&lt;/a&gt; \o/) do scummvm.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://github.com&quot;&gt;GitHub&lt;/a&gt; \o/) do scummvm.&lt;/p&gt;
 &lt;p&gt;Baixei o .apk e instalei no Android. Após algumas configurações do SDL tudo
 funcionou beleza e o scummvm abriu bonitinho! Agora é só colocar o meu full
 throttle ripado no SD e falar para o scummvm dar o load.&lt;/p&gt;
@@ -68,16 +68,16 @@ acessar a internet utilizando a infra do evento.&lt;/p&gt;
 &lt;p&gt;A palestra do &lt;strong&gt;Jim Weiric&lt;/strong&gt; sobre SOLID Ruby foi fantástica! Além dele ser um ótimo orador, muito divertido, mostrou conceitos bem interessante e algumas comparações com outras linguagens. Uma das melhores palestras do evento.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://github.com/tenderlove&quot;&gt;tenderlove&lt;/a&gt; mandou muito bem na sua palestra sobre Fibers e ruby 1.9. Além das corriqueiras brincadeiras com fotos sobre a suposta criação da palestra, ele mostrou um conteúdo muito interessante, com muitos exemplos préviamente contruídos para demonstrar o conceito de Fibers. Uma palestra densa mas muito boa! :)&lt;/p&gt;
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://github.com/tenderlove&quot;&gt;tenderlove&lt;/a&gt; mandou muito bem na sua palestra sobre Fibers e ruby 1.9. Além das corriqueiras brincadeiras com fotos sobre a suposta criação da palestra, ele mostrou um conteúdo muito interessante, com muitos exemplos préviamente contruídos para demonstrar o conceito de Fibers. Uma palestra densa mas muito boa! :)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://github.com/josevalim&quot;&gt;José Valim&lt;/a&gt; palestrou sobre Rails 3 e mostrou algumas das novas funcionalidades e também o que estar por vir, e como sempre deixou a dica para a galera contribuir, &quot;as próximas features depende de vocês&quot; :)&lt;/p&gt;
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://github.com/josevalim&quot;&gt;José Valim&lt;/a&gt; palestrou sobre Rails 3 e mostrou algumas das novas funcionalidades e também o que estar por vir, e como sempre deixou a dica para a galera contribuir, &quot;as próximas features depende de vocês&quot; :)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://github.com/wycats&quot;&gt;Yehuda Katz&lt;/a&gt; fez uma palestra bem interessante sobre como melhorar a performance da sua aplicação movendo muito de sua lógica para o cliente, e apresentou um projeto que ele está trabalhando atualmente. Gostei do conceito, mesmo pensando que não é um conceito para aplicar para qualquer aplicação web, mas para um aplicação com muitos acessos faz muitos sentido e o modelo parece bom. :)&lt;/p&gt;
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://github.com/wycats&quot;&gt;Yehuda Katz&lt;/a&gt; fez uma palestra bem interessante sobre como melhorar a performance da sua aplicação movendo muito de sua lógica para o cliente, e apresentou um projeto que ele está trabalhando atualmente. Gostei do conceito, mesmo pensando que não é um conceito para aplicar para qualquer aplicação web, mas para um aplicação com muitos acessos faz muitos sentido e o modelo parece bom. :)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O pessoal da Caelum &lt;a rel=&quot;external&quot; href=&quot;http://github.com/andersonleite&quot;&gt;Anderson Leite&lt;/a&gt; e &lt;a rel=&quot;external&quot; href=&quot;http://github.com/guilhermesilveira&quot;&gt;Guilherme Silveira&lt;/a&gt; apresentaram sobre como utilizar uma Ruby funcionalmente, e a palestra foi muito boa, apesar de ser bem densa e os dois falarem rápido&lt;/p&gt;
+&lt;p&gt;O pessoal da Caelum &lt;a rel=&quot;external&quot; href=&quot;https://github.com/andersonleite&quot;&gt;Anderson Leite&lt;/a&gt; e &lt;a rel=&quot;external&quot; href=&quot;https://github.com/guilhermesilveira&quot;&gt;Guilherme Silveira&lt;/a&gt; apresentaram sobre como utilizar uma Ruby funcionalmente, e a palestra foi muito boa, apesar de ser bem densa e os dois falarem rápido&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Tiveram outras ótimas palestras, sobre encoding do Ruby (que é bizarro
@@ -94,15 +94,15 @@ continuo, programando algo parecido com Ruby para Java, e etc! Foi bem
 divertido também!&lt;/p&gt;
 &lt;p&gt;Além de tudo isso ainda temos que contar o networking com a galera que
 foi fantástico, rever velhos amigos que quase nunca vemos (a galera da
-&lt;a rel=&quot;external&quot; href=&quot;http://www.fande.com.br&quot;&gt;Fande&lt;/a&gt; e do Ikwa
-(&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/mateuslinhares&quot;&gt;@mateuslinhares&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/danielaltman&quot;&gt;@danielaltman&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/willian&quot;&gt;@willian&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/rafaeltimbo&quot;&gt;@rafaeltimbo&lt;/a&gt; e
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/vitormateus&quot;&gt;@vitormateus&lt;/a&gt;) por exemplo),
-reencontrar o pessoal do &lt;a rel=&quot;external&quot; href=&quot;http://www.guru-sp.org&quot;&gt;Guru-SP&lt;/a&gt; que apesar
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20101030105634/http://fande.com.br:80/&quot;&gt;Fande&lt;/a&gt; e do Ikwa
+(&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mateuslinhares&quot;&gt;@mateuslinhares&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/danielaltman&quot;&gt;@danielaltman&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/willian&quot;&gt;@willian&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/rafaeltimbo&quot;&gt;@rafaeltimbo&lt;/a&gt; e
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/vitormateus&quot;&gt;@vitormateus&lt;/a&gt;) por exemplo),
+reencontrar o pessoal do &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100528133732/http://www.guru-sp.org:80/&quot;&gt;Guru-SP&lt;/a&gt; que apesar
 de encontrar sempre é legal reunir toda a galera e foi mais um
 encontro :), e ainda tem mais um monte de gente que encontrei por lá,
 e isso fora as pessoas que conheci! Enfim...Networking #FTW! :).&lt;/p&gt;
@@ -142,10 +142,10 @@ escolher bem :D).&lt;/p&gt;
 &lt;/ul&gt;
 &lt;p&gt;Novamente, teve outras palestras legais, mas essas são as que eu
 lembro, e aproveitei! :)&lt;/p&gt;
-&lt;p&gt;Nesse evento também encontrei velhos amigos como o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/dalembertian&quot;&gt;Rubens
+&lt;p&gt;Nesse evento também encontrei velhos amigos como o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/dalembertian&quot;&gt;Rubens
 Altimari&lt;/a&gt; da
 &lt;a rel=&quot;external&quot; href=&quot;http://www.whitehat.com.br&quot;&gt;Whitehat&lt;/a&gt; empresa que eu já tive o prazer
-de trabalhar, e meu amigo &lt;a rel=&quot;external&quot; href=&quot;http://www.twitter.com/brunoassis&quot;&gt;Bruno
+de trabalhar, e meu amigo &lt;a rel=&quot;external&quot; href=&quot;https://www.twitter.com/brunoassis&quot;&gt;Bruno
 Assis&lt;/a&gt; que sempre marcamos de
 conversar e nunca nos encontramos :P.&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20101029GoogleDevelopersDay2010?feat=directlink&quot;&gt;Minhas fotos do evento&lt;/a&gt;&lt;/p&gt;

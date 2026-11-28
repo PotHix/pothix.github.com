@@ -57,12 +57,12 @@ que fazemos durante nossa carreira de desenvolvedor, escolhas com linguagens,
 configurações de servidores, deploy, equipe, testes e etc. A ideia dessa
 palestra é mostrar as opções que temos para cada uma dessas etapas.&lt;/p&gt;
 &lt;p&gt;Esses são os slides da palestra:&lt;/p&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/PotHix/slideshelf&quot; width=&quot;490px&quot; height=&quot;470px&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:none;&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/PotHix/slideshelf&quot; width=&quot;490px&quot; height=&quot;470px&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:none;&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Demorei para publicar esse post porque o encontro Locaweb de São Paulo
 foi gravado e eu estava esperando liberarem os vídeos para eu poder
 publicar junto com o post.&lt;/p&gt;
 &lt;p&gt;Para assistir é só se increver no
-&lt;a rel=&quot;external&quot; href=&quot;https://www.eventials.com/locaweb/groups/17o-encontro-locaweb-de-profissionais-de-internet/&quot;&gt;grupo do encontro Locaweb na eventials&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20151023082012/https://www.eventials.com/locaweb/groups/17o-encontro-locaweb-de-profissionais-de-internet/&quot;&gt;grupo do encontro Locaweb na eventials&lt;/a&gt;
 e assistir
 &lt;a rel=&quot;external&quot; href=&quot;https://www.eventials.com/locaweb/as-escolhas-do-desenvolvedor-com-willian-molinari-a-k-a-pothix/&quot;&gt;nesse link&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Obrigado a todos que prestigiaram o evento e espero ter contribuído com alguma
@@ -118,8 +118,8 @@ todas as partes do jogo (audio, programação, arte, game design, level design e
 etc).&lt;/p&gt;
 &lt;p&gt;Vou descrever um pouco do que fizemos e como organizamos, mas vai ser apenas um
 resumo do que falamos na nossa palestra no Guru-SP:&lt;/p&gt;
-&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/J2yDMOHCYak&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/slideshow/embed_code/15490608&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt; &lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/J2yDMOHCYak&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/15490608&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt; &lt;/iframe&gt;
 &lt;p&gt;Obrigado pelo vídeo Agaelebe!&lt;/p&gt;
 &lt;p&gt;Começamos a trabalhar em janeiro do ano passado no que seria um protótipo da
 impact e aos poucos o jogo foi tomando forma e estavamos investindo cada vez
@@ -156,8 +156,8 @@ mais funcionaram para cada tipo de caso.&lt;/p&gt;
 &lt;p&gt;Na minha palestra eu comento sobre todos os tipos de implementacoes
 que eu ja utilizei e quais delas foram boas ou ruins para determinado
 caso.&lt;/p&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/slideshow/embed_code/11724894&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0&quot; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/K6mcLPLhum4&quot; frameborder=&quot;0&quot; allow=&quot;autoplay; encrypted-media&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/11724894&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/K6mcLPLhum4&quot; frameborder=&quot;0&quot; allow=&quot;autoplay; encrypted-media&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Essas técnicas simples ajudaram a manter nosso código muito mais fácil
 de manter. Espero que seja útil para mais alguém. ;)&lt;/p&gt;
 </description>
@@ -177,15 +177,15 @@ eram desenvolvedores, e estavam começando a estudar agora, e acho que
 por isso não surgiram muitas perguntas sobre o assunto, mesmo eu
 evitando colocar código.&lt;/p&gt;
 &lt;p&gt;Os slides da palestra foram esses:&lt;/p&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/slideshow/embed_code/8069932&quot;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/8069932&quot;
 width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot;
 marginheight=&quot;0&quot; scrolling=&quot;no&quot;&gt;&lt;/iframe&gt;
 &lt;p&gt;Queria agradecer ao &lt;a rel=&quot;external&quot; href=&quot;http://kesiev.com&quot;&gt;Kesiev&lt;/a&gt; pelas dicas sobre o
 que falar do Akihabara e para os amigos da
-&lt;a rel=&quot;external&quot; href=&quot;http://plaevteam.com&quot;&gt;Plaev&lt;/a&gt; pelas fotos para o slide do
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20120110210407/http://plaevteam.com:80/&quot;&gt;Plaev&lt;/a&gt; pelas fotos para o slide do
 &lt;a rel=&quot;external&quot; href=&quot;http://plaevteam.com/rott&quot;&gt;Rise of theTitans&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Um amigo que estava assistindo a palestra fez o favor de gravar para mim:&lt;/p&gt;
-&lt;iframe src=&quot;http://player.vimeo.com/video/24100947?title=0&amp;amp;byline=0&amp;amp;portrait=0&quot; width=&quot;400&quot; height=&quot;300&quot; frameborder=&quot;0&quot;&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://player.vimeo.com/video/24100947?title=0&amp;amp;byline=0&amp;amp;portrait=0&quot; width=&quot;400&quot; height=&quot;300&quot; frameborder=&quot;0&quot;&gt;&lt;/iframe&gt;
 &lt;p&gt;Vou colocar mais exemplos e código para as próximas apresentações desse tema.
 Sugestões e críticas construtivas são bem vindas! ;)&lt;/p&gt;
 </description>
@@ -211,13 +211,13 @@ chegasse falando de coisas básicas demais a palestra seria um saco.  A
 minha solução para isso foi preparar os slides de uma forma que eu
 conseguisse falar mais ou menos de determinados assuntos baseado no
 conhecimento do pessoal. Os slides que saíram foram esses:&lt;/p&gt;
-&lt;iframe src=&quot;//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Quando perguntei para o pessoal quem já utilizava, quem nunca abriu
 (ou não conseguiu sair...heheh) e que usa como editor principal, eu
 descobri que estava equilibrado. Portanto segui uma linha mais comum.&lt;/p&gt;
 &lt;p&gt;Tive a sorte do &lt;a rel=&quot;external&quot; href=&quot;http://www.agaelebe.com.br&quot;&gt;agaelebe&lt;/a&gt; gravar (valeu
 Hugo!), e portanto temos o vídeo tambem:&lt;/p&gt;
-&lt;iframe width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/uhYqwZh61yQ&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/uhYqwZh61yQ&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Qualquer dúvida, comentário ou sugestão é só postar aqui! :)&lt;/p&gt;
 </description>
       </item>

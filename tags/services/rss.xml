@@ -30,18 +30,18 @@ dar para o desenvolvedor uma linguagem muito parecida com SQL (um
 pouco mais limitada, mas lembra muito) para que o desenvolvedor possa
 fazer querys das informações que ele deseja de vários serviços.
 Grande parte dos serviços do Yahoo estão disponíveis utilizando YQL e
-você pode fazer vários testes utilizando o próprio &lt;a rel=&quot;external&quot; href=&quot;http://developer.yahoo.com/yql/console/&quot;&gt;console do
+você pode fazer vários testes utilizando o próprio &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100920071224/http://developer.yahoo.com:80/yql/console/?&quot;&gt;console do
 YQL&lt;/a&gt;.  Uma coisa legal é a
 posibilidade de criar algumas tabelas baseadas em dados de outros
 serviços, ou baseadas em .csv e outras coisas.&lt;/p&gt;
 &lt;p&gt;Enfim, vale muito a pena dar uma olhada.&lt;/p&gt;
 &lt;h4 id=&quot;spaia-me&quot;&gt;Spaia.me&lt;/h4&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://spaia.me/&quot;&gt;spaia.me&lt;/a&gt; é um serviço bem legal para gerar
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100325185345/http://spaia.me:80/&quot;&gt;spaia.me&lt;/a&gt; é um serviço bem legal para gerar
 widgets para seu site/blog. Ele faz buscas em serviços como o Twitter,
 Flickr, Del.icio.us e meme e traz os resultados referentes a sua
 palavra em um box &quot;animado&quot; por JQuery.&lt;/p&gt;
-&lt;p&gt;Esse gerador de widgets foi feito pelo &lt;a rel=&quot;external&quot; href=&quot;http://nuxlli.com.br/&quot;&gt;Nuxlli&lt;/a&gt;
-e pelo &lt;a rel=&quot;external&quot; href=&quot;http://blog.talleye.com/&quot;&gt;Cipriani&lt;/a&gt; no Open Hack day! :)&lt;/p&gt;
+&lt;p&gt;Esse gerador de widgets foi feito pelo &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100131001027/http://www.nuxlli.com.br/&quot;&gt;Nuxlli&lt;/a&gt;
+e pelo &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100327083504/http://blog.talleye.com:80/&quot;&gt;Cipriani&lt;/a&gt; no Open Hack day! :)&lt;/p&gt;
 &lt;h4 id=&quot;foursquare&quot;&gt;Foursquare&lt;/h4&gt;
 &lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://foursquare.com/&quot;&gt;Foursquare&lt;/a&gt; é um serviço bem interessante
 para você postar sobre sua localização e fazer reviews dos lugares que
@@ -134,9 +134,9 @@ que da para ter uma visão geral do que está acontecendo em vários
 lugares ao mesmo tempo, ver fotos que postaram, comentários no
 twitter, vídeos no youtube e etc.&lt;/p&gt;
 &lt;h4 id=&quot;buzz-volume&quot;&gt;Buzz Volume&lt;/h4&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://buzzvolume.com/&quot;&gt;Buzz Volume&lt;/a&gt; foi criado por
-dois colegas meus ( o [@dirs](http://twitter.com/dirs “Dirceu Pauka”)
-e o [@mauricio](http://twitter.com/mauricio “Mauricio”) ), e eu achei
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100105013121/http://buzzvolume.com/&quot;&gt;Buzz Volume&lt;/a&gt; foi criado por
+dois colegas meus ( o &lt;a rel=&quot;external&quot; title=&quot;Dirceu Pauka&quot; href=&quot;https://twitter.com/dirs&quot;&gt;@dirs&lt;/a&gt;
+e o &lt;a rel=&quot;external&quot; title=&quot;Mauricio&quot; href=&quot;https://twitter.com/mauricio&quot;&gt;@mauricio&lt;/a&gt; ), e eu achei
 a idéia bem interessante! O que o site faz é agregar links que estão
 sendo bem falados no twitter, assim mantendo o usuário por dentro do que
 está sendo mais comentado, ou seja, um bom agregador de coisas famosas.
@@ -160,22 +160,22 @@ lembrasse de alguns muito bons. Vamos lá!&lt;/p&gt;
 O caike que me mostrou no ultimo post quando eu tinha mencionado sobre criação de&lt;a rel=&quot;external&quot; title=&quot;UML na wikipedia&quot; href=&quot;http://yuml.me/diagram/scruffy/class/samples&quot;&gt; UML&lt;/a&gt;. Valeu &lt;a rel=&quot;external&quot; title=&quot;Blog do Caike&quot; href=&quot;http://www.caikesouza.com/blog/&quot;&gt;Caike&lt;/a&gt;!&lt;/p&gt;
 &lt;h4 id=&quot;gliffy&quot;&gt;Gliffy&lt;/h4&gt;
 &lt;p&gt;Continuando em diagramas e UML temos o
-&lt;a rel=&quot;external&quot; title=&quot;Gliffy&quot; href=&quot;http://www.gliffy.com/examples/SWOT/&quot;&gt;Gliffy&lt;/a&gt; que também faz
+&lt;a rel=&quot;external&quot; title=&quot;Gliffy&quot; href=&quot;https://web.archive.org/web/20090930191556/http://www.gliffy.com:80/examples/SWOT/&quot;&gt;Gliffy&lt;/a&gt; que também faz
 uma grande quantidade de diagramas diferentes.&lt;/p&gt;
-&lt;p&gt;Esse quem me mostrou foi a &lt;a rel=&quot;external&quot; title=&quot;Suelen no Twitter&quot; href=&quot;http://twitter.com/suelengc&quot;&gt;Suelen&lt;/a&gt;! Valeu Suelen! =*&lt;/p&gt;
+&lt;p&gt;Esse quem me mostrou foi a &lt;a rel=&quot;external&quot; title=&quot;Suelen no Twitter&quot; href=&quot;https://twitter.com/suelengc&quot;&gt;Suelen&lt;/a&gt;! Valeu Suelen! =*&lt;/p&gt;
 &lt;h4 id=&quot;pivotal-tracker&quot;&gt;Pivotal Tracker&lt;/h4&gt;
 &lt;p&gt;Para quem não connhece, o
-&lt;a rel=&quot;external&quot; title=&quot;Pivotal Tracker&quot; href=&quot;http://www.pivotaltracker.com/&quot;&gt;PivotalTracker&lt;/a&gt; é
+&lt;a rel=&quot;external&quot; title=&quot;Pivotal Tracker&quot; href=&quot;https://web.archive.org/web/20091003200255/http://www.pivotaltracker.com:80/&quot;&gt;PivotalTracker&lt;/a&gt; é
 uma ferramenta para gestão de projetos utilizando
 &lt;a rel=&quot;external&quot; title=&quot;Scrum na
-Wikipedia&quot; href=&quot;http://en.wikipedia.org/wiki/Scrum_(development)&quot;&gt;Scrum&lt;/a&gt;! Ele utiliza várias ferramentas que são muito úteis quando
+Wikipedia&quot; href=&quot;https://web.archive.org/web/20080917135243/http://en.wikipedia.org:80/wiki/Scrum_(development)&quot;&gt;Scrum&lt;/a&gt;! Ele utiliza várias ferramentas que são muito úteis quando
 se tem uma equipe que está aplicando a metodologia Scrum, como gráfico
 burndown, média automática de pontos por semana, agendamento
 automático de tarefas de acordo com a quantidade de pontos por sprint
 da equipe e mais outras coisas bem interessantes! Já trabalhei
 utilizando o Pivotal e recomendo!&lt;/p&gt;
 &lt;h4 id=&quot;scrumy&quot;&gt;Scrumy&lt;/h4&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Scrumy&quot; href=&quot;http://scrumy.com&quot;&gt;Scrumy&lt;/a&gt; é outra ferramenta muito
+&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Scrumy&quot; href=&quot;https://web.archive.org/web/20090926173409/http://scrumy.com:80/&quot;&gt;Scrumy&lt;/a&gt; é outra ferramenta muito
 interessante e bem simples para se trabalhar com Scrum, principalmente
 para equipes remotas. Ele cria um kanban board virtual, onde você pode
 arrastar os post-its para as próximas áreas ( todo, wip, verify, done
@@ -198,7 +198,7 @@ tinha achado um satisfatório, mas esse parece ser muito bom!&lt;/p&gt;
 de classe, fluxograma, esqueletos de layout e mais um monte de coisas
 legais e depois exportar para alguns formatos.&lt;/p&gt;
 &lt;h4 id=&quot;groove-shark&quot;&gt;Groove Shark&lt;/h4&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Groove Shark&quot; href=&quot;http://listen.grooveshark.com/&quot;&gt;Groove Shark&lt;/a&gt; é um
+&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Groove Shark&quot; href=&quot;https://web.archive.org/web/20090911032939/http://listen.grooveshark.com:80/#/user/bertski/311093&quot;&gt;Groove Shark&lt;/a&gt; é um
 site fantástico para se ouvir musicas! Sabe quando você está na
 faculdade na internet pesquisando sobre um trabalho e tem aquela saída
 para fone no computador e você pode ouvir musicas mas não tem um lugar
@@ -231,7 +231,7 @@ estou usando esse mês.&lt;/p&gt;
 &lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;TypingWeb&quot; href=&quot;http://pt.typingweb.com/&quot;&gt;TypingWeb&lt;/a&gt; é um serviço web
 que possui vários tutoriais para aprender a digitar corretamente. Eu
 estou treinando digitação já faz um tempo utilizando o
-&lt;a rel=&quot;external&quot; title=&quot;Meu post onde menciono o TypeRacer&quot; href=&quot;http://pothix.com/blog/development/servicos-legais-de-julho&quot;&gt;TypeRacing&lt;/a&gt;
+&lt;a href=&quot;/servicos-jul2009/&quot; title=&quot;Meu post onde menciono o TypeRacer&quot;&gt;TypeRacing&lt;/a&gt;
 e um programinha para Linux chamado
 &lt;a rel=&quot;external&quot; title=&quot;Gtypist GNU page&quot; href=&quot;http://www.gnu.org/software/gtypist/&quot;&gt;gtypist&lt;/a&gt;
 que tambem é bem legal para treinar. Achei esse site
@@ -273,7 +273,7 @@ E espero que sejam úteis para vocês assim como são para mim. :)&lt;/p&gt;
 serviços legais que eu encontrei esse mês ( e alguns que eu já uso faz
 tempo )&lt;/p&gt;
 &lt;h4 id=&quot;wakoopa&quot;&gt;Wakoopa&lt;/h4&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Wakoopa&quot; href=&quot;http://wakoopa.com/pothix&quot;&gt;Wakoopa&lt;/a&gt; é um software que
+&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Wakoopa&quot; href=&quot;https://web.archive.org/web/20090615153143/http://wakoopa.com:80/PotHix&quot;&gt;Wakoopa&lt;/a&gt; é um software que
 você instala em seu computador e ele lhe dá estatísticas do que você
 mais usa, entre aplicações desktop e webapps! Mas isso não é o melhor
 disso tudo! O melhor é que ele se integra com uma conta que você tem
@@ -320,7 +320,7 @@ web interessantes! ;)&lt;/p&gt;
           <author>Unknown</author>
           <link>https://pothix.com/servicos-jul2019/</link>
           <guid>https://pothix.com/servicos-jul2019/</guid>
-          <description xml:base="https://pothix.com/servicos-jul2019/">&lt;p&gt;Depois de conhecer alguns serviços legais na internet resolvi postar sobre eles aqui.  Gostaria de fazer um post desse tipo mensalmente ( assim como o &lt;a rel=&quot;external&quot; title=&quot;Blog do Ronaldo Ferraz&quot; href=&quot;http://logbr.reflectivesurface.com&quot;&gt;Ronaldo Ferraz faz no seu blog&lt;/a&gt; sobre o balanço cultural, que eu acho bem legal ), mas pelo menos dessa vez quero postar algumas coisas legais, e se possível eu posto periódicamente o que eu tenho feito / encontrado de divertido. ;)&lt;/p&gt;
+          <description xml:base="https://pothix.com/servicos-jul2019/">&lt;p&gt;Depois de conhecer alguns serviços legais na internet resolvi postar sobre eles aqui.  Gostaria de fazer um post desse tipo mensalmente ( assim como o &lt;a rel=&quot;external&quot; title=&quot;Blog do Ronaldo Ferraz&quot; href=&quot;https://web.archive.org/web/20090629045927/http://logbr.reflectivesurface.com:80/&quot;&gt;Ronaldo Ferraz faz no seu blog&lt;/a&gt; sobre o balanço cultural, que eu acho bem legal ), mas pelo menos dessa vez quero postar algumas coisas legais, e se possível eu posto periódicamente o que eu tenho feito / encontrado de divertido. ;)&lt;/p&gt;
 &lt;h4 id=&quot;dropbox&quot;&gt;Dropbox&lt;/h4&gt;
 &lt;p&gt;Já começando com o &lt;a rel=&quot;external&quot; href=&quot;https://www.getdropbox.com&quot;&gt;DropBox&lt;/a&gt;, que é
 uma aplicação para sincronização de arquivos. Ele funciona da seguinte
@@ -353,7 +353,7 @@ uma arrumada no layout do blog.&lt;/p&gt;
 &lt;h4 id=&quot;comunidade-software-livre&quot;&gt;Comunidade Software Livre&lt;/h4&gt;
 &lt;p&gt;Apesar de não gostar muito de redes sociais (para mim fica tudo como
 redes anti-sociais) eu achei legal a iniciativa de uma
-&lt;a rel=&quot;external&quot; title=&quot;Software Livre&quot; href=&quot;http://softwarelivre.org/pothix&quot;&gt;rede social para software livre&lt;/a&gt;!
+&lt;a rel=&quot;external&quot; title=&quot;Software Livre&quot; href=&quot;https://web.archive.org/web/20090606050952/http://softwarelivre.org:80/pothix&quot;&gt;rede social para software livre&lt;/a&gt;!
 Seria legal se a grande massa da comunidade estivesse por lá!
 :)&lt;/p&gt;
 &lt;p&gt;Não tem muito o que comentar pois é uma rede social comum como todas

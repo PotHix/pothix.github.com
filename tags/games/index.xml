@@ -51,7 +51,7 @@ dinheiro se perdendo. :P&lt;/p&gt;
           <author>Unknown</author>
           <link>https://pothix.com/fullthrottle-android/</link>
           <guid>https://pothix.com/fullthrottle-android/</guid>
-          <description xml:base="https://pothix.com/fullthrottle-android/">&lt;p&gt;&lt;a href=&quot;/images/posts/full_throtle_pothix.jpg&quot;&gt;&lt;img src=&quot;/images/posts/full_throtle_pothix.jpg&quot; alt=&quot;Foto do full throtle rodando no meu notebook toshiba&quot; title=&quot;Full throtle rodando no meu toshiba&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+          <description xml:base="https://pothix.com/fullthrottle-android/">&lt;p&gt;&lt;a href=&quot;/images/posts/full_throtle_pothix.jpg&quot;&gt;&lt;img src=&quot;/images/posts/full_throtle_pothix.jpg&quot; alt=&quot;Foto do full throtle rodando no meu notebook toshiba&quot; title=&quot;Full throtle rodando no meu toshiba&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Logo depois que eu comprei a minha
 &lt;a rel=&quot;external&quot; href=&quot;https://picasaweb.google.com/lh/photo/HIT3xHsxwbk29ZWpW4x0wA?feat=directlink&quot;&gt;Dragstar 650&lt;/a&gt;,
 me deu uma grande vontade de voltar a jogar full throttle (por que será, né?), e
@@ -70,9 +70,9 @@ funcionar no meu Android (um motorola milestone).&lt;/p&gt;
 Milestone ele não funcionou, devido as modificações na versão do NDK, pois a
 versão oficial do build que está no site é um pouco antiga. :(&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://forums.scummvm.org/viewtopic.php?t=8137&amp;amp;postdays=0&amp;amp;postorder=asc&amp;amp;start=30&quot;&gt;Procurando nos fóruns por ae&lt;/a&gt;
-eu &lt;a rel=&quot;external&quot; href=&quot;http://anddev.at.ua/load/scummvm_svn55436/1-1-0-7&quot;&gt;encontrei uma versão feita em cima de um commit mais recente&lt;/a&gt;
+eu &lt;a rel=&quot;external&quot; href=&quot;https://anddev.at.ua/load/scummvm_svn55436/1-1-0-7&quot;&gt;encontrei uma versão feita em cima de um commit mais recente&lt;/a&gt;
 do antigo svn (agora eles estão usando Git e o projeto está no
-&lt;a rel=&quot;external&quot; href=&quot;http://github.com&quot;&gt;GitHub&lt;/a&gt; \o/) do scummvm.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://github.com&quot;&gt;GitHub&lt;/a&gt; \o/) do scummvm.&lt;/p&gt;
 &lt;p&gt;Baixei o .apk e instalei no Android. Após algumas configurações do SDL tudo
 funcionou beleza e o scummvm abriu bonitinho! Agora é só colocar o meu full
 throttle ripado no SD e falar para o scummvm dar o load.&lt;/p&gt;
@@ -86,10 +86,10 @@ throttle ripado no SD e falar para o scummvm dar o load.&lt;/p&gt;
           <link>https://pothix.com/meme-gamedesign/</link>
           <guid>https://pothix.com/meme-gamedesign/</guid>
           <description xml:base="https://pothix.com/meme-gamedesign/">&lt;p&gt;Estou escrevendo esse post por que fui convocado para esse
-&lt;a rel=&quot;external&quot; title=&quot;Meme de games no blog do CrociDB&quot; href=&quot;http://crocidb.com/blog/2009/08/meme-game-design-ao-extremo/&quot;&gt;meme pelo Bruno Croci&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; title=&quot;Meme de games no blog do CrociDB&quot; href=&quot;https://web.archive.org/web/20091027125203/http://crocidb.com:80/blog/2009/08/meme-game-design-ao-extremo/&quot;&gt;meme pelo Bruno Croci&lt;/a&gt;,
 que foi meu parceiro no desenvolvimento de um dos games
-&lt;a rel=&quot;external&quot; title=&quot;Vencedores do GameJam do Itau Cultural&quot; href=&quot;http://itaucultural.org.br/gameplay/?s=gamejamres&quot;&gt;vencedores do GameJam do itaú cultural&lt;/a&gt;,
-o &lt;a rel=&quot;external&quot; title=&quot;Robotz Warehouse&quot; href=&quot;http://github.com/PotHix/RobotzWarehouse&quot;&gt;Robotz Warehouse&lt;/a&gt;.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Vencedores do GameJam do Itau Cultural&quot; href=&quot;https://web.archive.org/web/20090826093921/http://www.itaucultural.org.br:80/gameplay/?s=gamejamres&quot;&gt;vencedores do GameJam do itaú cultural&lt;/a&gt;,
+o &lt;a rel=&quot;external&quot; title=&quot;Robotz Warehouse&quot; href=&quot;https://github.com/PotHix/RobotzWarehouse&quot;&gt;Robotz Warehouse&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;A idéia do post é mostrar alguns games interessantes e falar a sua
 opinião sobre eles. As regras são:&lt;/p&gt;
 &lt;ul&gt;
@@ -108,7 +108,7 @@ muito fácil mas mostra que você precisa realmente usar a cabeça para
 poder chegar a terminar o jogo. Eu joguei por algumas madrugadas para
 poder chegar ao fim! =)&lt;/p&gt;
 &lt;h4 id=&quot;cowmaze&quot;&gt;Cowmaze&lt;/h4&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; title=&quot;Cowmaze&quot; href=&quot;http://gprime.net/game.php/cowmaze&quot;&gt;Cowmaze&lt;/a&gt; é um jogo
+&lt;p&gt;&lt;a rel=&quot;external&quot; title=&quot;Cowmaze&quot; href=&quot;https://web.archive.org/web/20090712120039/http://gprime.net/game.php/cowmaze&quot;&gt;Cowmaze&lt;/a&gt; é um jogo
 fantástico! Acho que tem uma idéia simples e interessante, que também
 explora a lógica como parte principal do game e isso sempre me
 atrai. O game é muito bem desenhado, apesar de ter um tema mais
@@ -122,7 +122,7 @@ password para eu conseguir voltar de onde eu estava, enquanto o Orbox
 sempre me fazia recomeçar tudo novamente.&lt;/p&gt;
 &lt;h4 id=&quot;mystery-of-time-and-space-m-o-t-a-s&quot;&gt;Mystery of time and Space - M.O.T.A.S&lt;/h4&gt;
 &lt;p&gt;O que mais me chamou a atenção
-&lt;a rel=&quot;external&quot; title=&quot;Mystery of time and Space&quot; href=&quot;http://server-admin.pwp.blueyonder.co.uk/motas/&quot;&gt;nesse game&lt;/a&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Mystery of time and Space&quot; href=&quot;https://web.archive.org/web/20091028180523/http://server-admin.pwp.blueyonder.co.uk:80/motas/&quot;&gt;nesse game&lt;/a&gt;
 (além de ser um jogo de investigação, é claro) foi a
 história e o ambiente ao qual o jogo introduz o jogador. Esse jogo
 consegue usar o fato de que você tem que explorar um cenário e coloca
@@ -157,10 +157,10 @@ programador ou não.&lt;/p&gt;
 valem a pena de ser lembrados. Agora eu devo indicar mais pessoas para
 continuar esses posts, e os indicados são:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;Blog do Infog&quot; href=&quot;http://infog.casoft.info/&quot;&gt;Infog&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;Blog do Infog&quot; href=&quot;https://web.archive.org/web/20090123092313/http://infog.casoft.info:80/?&quot;&gt;Infog&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;Blog da Letícia Figueira&quot; href=&quot;http://leticiando.tumblr.com/&quot;&gt;Leticiando&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;blog da Bruna Griebeler&quot; href=&quot;http://griebeler.com/&quot;&gt;Griebeler&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;Blog do Mario Rinaldi&quot; href=&quot;http://rinaldi.coffeebreakers.org/blog/&quot;&gt;Mario Rinaldi&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;Blog do Mario Rinaldi&quot; href=&quot;https://web.archive.org/web/20090802015733/http://rinaldi.coffeebreakers.org:80/blog/&quot;&gt;Mario Rinaldi&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Espero que apareçam outros posts para dar sequencia e para eu conhecer
 jogos legais que estão perdidos por aí, além de analizar idéias legais
@@ -255,7 +255,7 @@ muito chato, então não joguei muito apesar de achar muito legal.&lt;/p&gt;
 o seu, mas eu não cheguei a terminá-lo. O mais interessante é que eu
 não conhecia o suficiente da história do Diablo para entender algumas
 coisas.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/diablo_start.jpg&quot;&gt;&lt;img src=&quot;/images/posts/diablo_start.jpg&quot; alt=&quot;Foto de um PSP com a tela de abertura do Diablo&quot; title=&quot;Diablo no PSP&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/diablo_start.jpg&quot;&gt;&lt;img src=&quot;/images/posts/diablo_start.jpg&quot; alt=&quot;Foto de um PSP com a tela de abertura do Diablo&quot; title=&quot;Diablo no PSP&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Pois bem, agora com o PSP, recebo a notícia do meu colega que ele
 estava conseguindo rodar aquele diablo do Playstation no PSP, e foi só
 o que faltava para despertar a minha vontade de voltar a jogar esse
@@ -307,7 +307,7 @@ cada parte do jogo e vai ver como a história é bem ligada, e os
 personagens que já participaram ainda tem seu papel no meio do jogo,
 ele lhe dará uma boa introdução para que você se prepare para o Diablo
 III que vai ser lançado em breve pela Blizzard! o/&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/diablo_end.jpg&quot;&gt;&lt;img src=&quot;/images/posts/diablo_end.jpg&quot; alt=&quot;Foto de um PSP com a tela de final do Diablo&quot; title=&quot;Fim do diablo no PSP&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/diablo_end.jpg&quot;&gt;&lt;img src=&quot;/images/posts/diablo_end.jpg&quot; alt=&quot;Foto de um PSP com a tela de final do Diablo&quot; title=&quot;Fim do diablo no PSP&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;E para finalizar esse post com chave de ouro deixo o meu momento de
 triunfo ao terminar o jogo, onde ele fala que por enquanto o Diablo
 está contido, mas você não sabe até quanto poderá conter toda essa
@@ -333,7 +333,7 @@ mãe dizer que eu só podia jogar 3 horas por dia... hahaha... Tive poucos
 vídeo games pois meus pais não tinham tanto dinheiro assim para ficar
 comprando novos, portanto se eu quisesse algo novo eu tinha que me
 virar e comprar.&lt;/p&gt;
-&lt;p&gt;Primeiramente tive o bom e velho &lt;a rel=&quot;external&quot; href=&quot;http://www.atarifun.com/atari%202600%20console%20and%20controllers.jpg&quot;&gt;Atari&lt;/a&gt; (era bem pequeno nessa época)&lt;/p&gt;
+&lt;p&gt;Primeiramente tive o bom e velho &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20081224092456/http://www.atarifun.com/atari%202600%20console%20and%20controllers.jpg&quot;&gt;Atari&lt;/a&gt; (era bem pequeno nessa época)&lt;/p&gt;
 &lt;p&gt;Mais pra frente ganhei um
 &lt;a rel=&quot;external&quot; href=&quot;http://upload.wikimedia.org/wikipedia/commons/2/24/Super_Nintendo_Entertainment_System-USA.jpg&quot;&gt;SuperNES&lt;/a&gt;,
 que me trouxe bons divertimentos com vários jogos clássicos como
@@ -349,8 +349,8 @@ mais vários jogos legais.&lt;/p&gt;
 Color&lt;/a&gt;
 (sim...Foi na época do Pokémon)&lt;/p&gt;
 &lt;p&gt;Um adendo na minha vida de Gamer! Eu sempre participava dos encontros
-do &lt;a rel=&quot;external&quot; href=&quot;http://www.classicgaming.com.br/canal3/&quot;&gt;canal3&lt;/a&gt; com meu primo
-&lt;a rel=&quot;external&quot; title=&quot;Marcelo Nietto&quot; href=&quot;http://nietto.cjb.net/&quot;&gt;Marcelo Nietto&lt;/a&gt; e era sempre
+do &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20090131031351/http://classicgaming.com.br:80/canal3/&quot;&gt;canal3&lt;/a&gt; com meu primo
+&lt;a rel=&quot;external&quot; title=&quot;Marcelo Nietto&quot; href=&quot;https://web.archive.org/web/20081218210739/http://www.nietto.cjb.net:80/&quot;&gt;Marcelo Nietto&lt;/a&gt; e era sempre
 &lt;a rel=&quot;external&quot; title=&quot;Jogando!&quot; href=&quot;http://www.classicgaming.com.br/Images/Canal3/Eventos/18o_Encontro/encontro18_12.jpg&quot;&gt;muito legal&lt;/a&gt;
 ver vídeo games antigos (e de vez em quando até uns OFF-TOPICs com vídeo games novos!),
 jogar o bom, velho e divertido campeonato de War Lords!&lt;/p&gt;
@@ -423,7 +423,7 @@ pequenos erros que acontecem e passam meio desapercebidos e outras
 coisinhas, o que me motiva mais ainda a escrever sobre os jogos que
 estou terminando!&lt;/p&gt;
 &lt;p&gt;Só para finalizar, outra coisa que está me motivando a voltar a jogar
-agora é o &lt;a rel=&quot;external&quot; href=&quot;http://www.nowloading.com.br/&quot;&gt;Podcast NowLoading&lt;/a&gt;
+agora é o &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20081216234818/http://www.nowloading.com.br:80/&quot;&gt;Podcast NowLoading&lt;/a&gt;
 que tem sempre informações muito legais e conteúdo bem
 divertido!&lt;/p&gt;
 &lt;p&gt;Como eu disse... Esse post é para vocês entenderem por que eu vou

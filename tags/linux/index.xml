@@ -264,7 +264,7 @@ Alguns posts que eu li antes e depois de começar a brincar com screen e
 pair programming, e que eu gostei:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;http://www.caikesouza.com/blog/2009/05/remote-pair-programming-with-screen/&quot;&gt;Post do Caike sobre Pair programming remoto usando screen&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;http://qmx.me/pair%20programming&quot;&gt;Post do Qmx sobre pair programming usando screen&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100611195313/http://qmx.me:80/pair%20programming&quot;&gt;Post do Qmx sobre pair programming usando screen&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Primeiramente vamos começar com umas dicas do post do caike:&lt;/p&gt;
 &lt;p&gt;Para mim foi necessário alterar as permissões do Screen:&lt;/p&gt;
@@ -286,7 +286,7 @@ usar o Vim para programar (claro, qual outro editor seria, não!?).&lt;/p&gt;
 &lt;p&gt;Nunca consegui utilizar o screen multiusuário (como mencionado no post
 do caike) mas isso não é um grande problema. :)&lt;/p&gt;
 &lt;h4 id=&quot;como-eu-usei&quot;&gt;Como eu usei&lt;/h4&gt;
-&lt;p&gt;Primeiramente fiz um pair programming normal com o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/mateuslinhares&quot;&gt;@mateuslinhares&lt;/a&gt;,
+&lt;p&gt;Primeiramente fiz um pair programming normal com o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mateuslinhares&quot;&gt;@mateuslinhares&lt;/a&gt;,
 onde nós dois ficavamos no mesmo screen conversando (estavamos há menos
 de 2 metros de distância), e cada um com seu teclado, podendo intervir a
 qualquer momento. Isso foi legal por que não precisávamos ficar
@@ -375,13 +375,13 @@ chegasse falando de coisas básicas demais a palestra seria um saco.  A
 minha solução para isso foi preparar os slides de uma forma que eu
 conseguisse falar mais ou menos de determinados assuntos baseado no
 conhecimento do pessoal. Os slides que saíram foram esses:&lt;/p&gt;
-&lt;iframe src=&quot;//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Quando perguntei para o pessoal quem já utilizava, quem nunca abriu
 (ou não conseguiu sair...heheh) e que usa como editor principal, eu
 descobri que estava equilibrado. Portanto segui uma linha mais comum.&lt;/p&gt;
 &lt;p&gt;Tive a sorte do &lt;a rel=&quot;external&quot; href=&quot;http://www.agaelebe.com.br&quot;&gt;agaelebe&lt;/a&gt; gravar (valeu
 Hugo!), e portanto temos o vídeo tambem:&lt;/p&gt;
-&lt;iframe width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/uhYqwZh61yQ&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/uhYqwZh61yQ&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Qualquer dúvida, comentário ou sugestão é só postar aqui! :)&lt;/p&gt;
 </description>
       </item>
@@ -421,7 +421,7 @@ $HOME com o nome de &lt;code&gt;.monitrc&lt;/code&gt;:&lt;/p&gt;
 Agora você deve criar o seu próprio arquivo de configuração dizendo
 o que o monit deve monitorar e quais critérios deve usar.&lt;/p&gt;
 &lt;p&gt;Você pode pegar alguns exemplos de arquivos
-&lt;a rel=&quot;external&quot; title=&quot;Arquivo do pessoal do mongrel&quot; href=&quot;http://mongrel.rubyforge.org/browser/trunk/examples/monitrc&quot;&gt;como o do pessoal do mongrel&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; title=&quot;Arquivo do pessoal do mongrel&quot; href=&quot;https://web.archive.org/web/20090227032935/http://mongrel.rubyforge.org:80/browser/trunk/examples/monitrc&quot;&gt;como o do pessoal do mongrel&lt;/a&gt;,
 ou até mesmo &lt;a rel=&quot;external&quot; title=&quot;.monitrc exemplo na documentação oficial&quot; href=&quot;http://mmonit.com/monit/documentation/monit.html#how_to_monitor&quot;&gt;da documentação oficial do monit&lt;/a&gt;
 e criar o seu baseado nele. A syntax desse arquivo é de fácil
 entendimento. :)&lt;/p&gt;
@@ -527,9 +527,9 @@ emitindo beeps supostamente benéficos para vc! :P&lt;/p&gt;
           <author>Unknown</author>
           <link>https://pothix.com/modemclaro-ubuntu/</link>
           <guid>https://pothix.com/modemclaro-ubuntu/</guid>
-          <description xml:base="https://pothix.com/modemclaro-ubuntu/">&lt;p&gt;Após receber um modem Claro da &lt;a rel=&quot;external&quot; title=&quot;Ikwa Orientação Profissional&quot; href=&quot;http://www.ikwa.com.br&quot;&gt;empresa que eu trabalho atualmente&lt;/a&gt;
+          <description xml:base="https://pothix.com/modemclaro-ubuntu/">&lt;p&gt;Após receber um modem Claro da &lt;a rel=&quot;external&quot; title=&quot;Ikwa Orientação Profissional&quot; href=&quot;https://web.archive.org/web/20090318132918/http://ikwa.com.br:80/&quot;&gt;empresa que eu trabalho atualmente&lt;/a&gt;
 eu fui fazer o processo de instalação no Ubuntu. Já tinha recebido a
-informação de um &lt;a rel=&quot;external&quot; href=&quot;http://github.com/mateuslinhares&quot;&gt;colega de trabalho&lt;/a&gt;
+informação de um &lt;a rel=&quot;external&quot; href=&quot;https://github.com/mateuslinhares&quot;&gt;colega de trabalho&lt;/a&gt;
 de como fazer, e obviamente não foi nada difícil (o que que é difícil
 no Ubuntu? :)).&lt;/p&gt;
 &lt;p&gt;Vou descrever aqui o processo:&lt;/p&gt;
@@ -562,7 +562,7 @@ para &lt;strong&gt;208.67.222.222, 208.67.220.220&lt;/strong&gt;.&lt;/p&gt;
           <link>https://pothix.com/gtalk-pidgin/</link>
           <guid>https://pothix.com/gtalk-pidgin/</guid>
           <description xml:base="https://pothix.com/gtalk-pidgin/">&lt;p&gt;Resolvi postar sobre isso depois de passar por 3 empresas que usam o
-&lt;a rel=&quot;external&quot; title=&quot;Google Apps&quot; href=&quot;http://www.google.com/apps/intl/en/business/index.html&quot;&gt;Google Apps for your Domain&lt;/a&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Google Apps&quot; href=&quot;https://web.archive.org/web/20090522183405/http://www.google.com/apps/intl/en/business/index.html&quot;&gt;Google Apps for your Domain&lt;/a&gt;
 e eu sempre esbarrar com o maldito probleminha ao se configurar o Pidgin.&lt;/p&gt;
 &lt;p&gt;Pensei que isso era burrice minha de não ver a configuração correta,
 mas depois percebi que não era só eu que não via essas configurações
@@ -597,7 +597,7 @@ Google Apps! :)&lt;/p&gt;
           <guid>https://pothix.com/ubuntu904/</guid>
           <description xml:base="https://pothix.com/ubuntu904/">&lt;p&gt;Hoje estou aqui para falar um pouco sobre o Ubuntu 9.04! :)&lt;/p&gt;
 &lt;p&gt;Alguns dias atrás eu
-&lt;a rel=&quot;external&quot; title=&quot;Opinião sobre Ubuntu 9.04&quot; href=&quot;http://twitter.com/PotHix/status/1691907398&quot;&gt;postei no twitter&lt;/a&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Opinião sobre Ubuntu 9.04&quot; href=&quot;https://twitter.com/PotHix/status/1691907398&quot;&gt;postei no twitter&lt;/a&gt;
 que não estava satisfeito com o Ubuntu 9.04, e abaixo descrevo alguns dos motivos.&lt;/p&gt;
 &lt;p&gt;Primeiramente comecei tentando instalar ele pelo cd (para não ter que
 deixar o computador ligado mil horas baixando, e tambem por que tenho
@@ -673,7 +673,7 @@ vou mostrar aqui como instalar o seu DC++ nele!&lt;/p&gt;
 &lt;p&gt;Primeiramente vamos instalar as dependencias:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;sudo apt-get install bzr scons build-essential libgtk2.0-dev libglade2-dev zlib1g-dev libbz2-dev libssl-dev&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;Como é possível notar acima, estamos instalando tambem o
-&lt;a rel=&quot;external&quot; title=&quot;Bazaar version control&quot; href=&quot;http://bazaar-vcs.org/&quot;&gt;Bazaar&lt;/a&gt;, que é o
+&lt;a rel=&quot;external&quot; title=&quot;Bazaar version control&quot; href=&quot;https://web.archive.org/web/20090211154419/http://bazaar-vcs.org:80/&quot;&gt;Bazaar&lt;/a&gt;, que é o
 software de controle de versão que o DC++ utiliza, infelizmente ainda
 não tem os binarios para nenhuma distribuição por que ele ainda está
 em alpha, por isso temos que fazer o download direto pelo Bazaar!&lt;/p&gt;
@@ -690,7 +690,7 @@ comando:&lt;/p&gt;
 &lt;p&gt;E pronto!&lt;/p&gt;
 &lt;p&gt;Agora é só clicar no botão connect e conectar ao endereço de
 compartilhamento e já era! :)&lt;/p&gt;
-&lt;p&gt;No &lt;a rel=&quot;external&quot; title=&quot;How to install DC++ on Ubuntu&quot; href=&quot;http://ubuntuforums.org/showthread.php?t=193984&quot;&gt;site que tirei essas dicas&lt;/a&gt;
+&lt;p&gt;No &lt;a rel=&quot;external&quot; title=&quot;How to install DC++ on Ubuntu&quot; href=&quot;https://web.archive.org/web/20081223081323/http://ubuntuforums.org:80/showthread.php?t=193984&quot;&gt;site que tirei essas dicas&lt;/a&gt;
 eles falam que é bom desabilitar o &quot;Assistive Technology Support&quot; por
 que deixa o DC++ muito lento. É só ir em: &lt;strong&gt;Sistema &amp;gt; Preferencias &amp;gt; ATS&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Espero que seja útil para vocês assim como foi para mim no Campus
@@ -704,11 +704,11 @@ Party!&lt;/p&gt;
           <link>https://pothix.com/merb-locaweb/</link>
           <guid>https://pothix.com/merb-locaweb/</guid>
           <description xml:base="https://pothix.com/merb-locaweb/">&lt;p&gt;I writing this post to help my friends of
-&lt;a rel=&quot;external&quot; title=&quot;Rubylearning.org&quot; href=&quot;http://rubylearning.org/class/&quot;&gt;Rubylearning&lt;/a&gt; with
-a little &lt;a rel=&quot;external&quot; title=&quot;Merb Official Home Page&quot; href=&quot;http://merbivore.com/&quot;&gt;Merb&lt;/a&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Rubylearning.org&quot; href=&quot;https://web.archive.org/web/20090105215626/http://rubylearning.org/class/&quot;&gt;Rubylearning&lt;/a&gt; with
+a little &lt;a rel=&quot;external&quot; title=&quot;Merb Official Home Page&quot; href=&quot;https://web.archive.org/web/20090126202810/http://merbivore.com:80/?&quot;&gt;Merb&lt;/a&gt;
 application deployment on &lt;a rel=&quot;external&quot; title=&quot;Locaweb&quot; href=&quot;http://www.locaweb.com.br&quot;&gt;Locaweb&lt;/a&gt;.
 I&#39;m just translating some informations that you can find
-&lt;a rel=&quot;external&quot; title=&quot;Merb on Linux Share Host (in portuguese )&quot; href=&quot;http://prodblog.locaweb.com.br/2008/11/11/suporte-a-merb-10-na-hospedagem-compartilhada-linux/&quot;&gt;here&lt;/a&gt; in portuguese.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Merb on Linux Share Host (in portuguese )&quot; href=&quot;https://web.archive.org/web/20081226124231/http://prodblog.locaweb.com.br:80/2008/11/11/suporte-a-merb-10-na-hospedagem-compartilhada-linux/&quot;&gt;here&lt;/a&gt; in portuguese.&lt;/p&gt;
 &lt;p&gt;Lets get started! :D&lt;/p&gt;
 &lt;p&gt;First open the&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; title=&quot;Gerenciador de domínios&quot; href=&quot;http://painel.locaweb.com.br/painel_controle/gerenciador_dominios.asp&quot;&gt;Domain Manager&lt;/a&gt;
@@ -757,7 +757,7 @@ pointed by apache with Phusion Passenger.&lt;/p&gt;
           <link>https://pothix.com/git-configurado/</link>
           <guid>https://pothix.com/git-configurado/</guid>
           <description xml:base="https://pothix.com/git-configurado/">&lt;p&gt;Meu ultimo post foi sobre como subir um projeto para o
-&lt;a rel=&quot;external&quot; href=&quot;http://github.com&quot;&gt;GitHub&lt;/a&gt;, mas me veio agora uma vontade
+&lt;a rel=&quot;external&quot; href=&quot;https://github.com&quot;&gt;GitHub&lt;/a&gt;, mas me veio agora uma vontade
 repentina de falar como deixar seu git legalzinho para começar a criar
 repositórios e contribuir com códigos! Serão apenas configurações
 básicas, mas que são bem úteis quando você estiver usando o Git
@@ -783,8 +783,8 @@ instalação referente ao seu sistema operacional.&lt;/p&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;git config --global color.branch auto&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;git config --global color.diff auto&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;Podemos já criar um projeto simples e enviar para o
-&lt;a rel=&quot;external&quot; href=&quot;http://github.com&quot;&gt;GitHub&lt;/a&gt; assim como eu fiz no
-&lt;a rel=&quot;external&quot; href=&quot;http://pothix.com/blog/git/iniciando-seu-primeiro-projeto-no-github&quot;&gt;post anterior&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://github.com&quot;&gt;GitHub&lt;/a&gt; assim como eu fiz no
+&lt;a href=&quot;/primeiro-github/&quot;&gt;post anterior&lt;/a&gt;
 mas agora já usando os nossos alias para ficar mais fácil! :)&lt;/p&gt;
 &lt;p&gt;Com Git podemos fazer várias outras coisas que vou falando aos poucos
 em outros posts, esse aqui é só para mostrar como deixar seu git mais
@@ -823,7 +823,7 @@ eu aboli de vez o Windows e fiquei somente com o Kurumin na minha
 maquina, pois eu descobri que o Kurumin 4.2 funcionava com meu moden
 Intel537Ep.&lt;/p&gt;
 &lt;p&gt;Posteriormente quando comecei a fazer
-&lt;a rel=&quot;external&quot; href=&quot;http://www.centropaulasouza.sp.gov.br/Ete/Escolas/Metrop_Sao_Paulo/Diadema_ETEC_Diadema.html&quot;&gt;ETE&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20081223054718/http://www.centropaulasouza.sp.gov.br:80/Ete/Escolas/Metrop_Sao_Paulo/Diadema_ETEC_Diadema.html&quot;&gt;ETE&lt;/a&gt;,
 e lá eu tinha matérias como C# e VB.net onde eu tinha que usar o
 &lt;a rel=&quot;external&quot; href=&quot;http://msdn.microsoft.com/en-us/vstudio/default.aspx&quot;&gt;Visual Studio&lt;/a&gt;,
 portanto precisava do Windows instalado novamente, e
@@ -920,7 +920,7 @@ arquivos que você tinha pedido... É um hack bem fácil!&lt;/p&gt;
 &lt;p&gt;Primeiro instale o nrg2iso&lt;/p&gt;
 &lt;h4 id=&quot;no-ubuntu&quot;&gt;No Ubuntu&lt;/h4&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# apt-get install nrg2iso&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;h4 id=&quot;no-slackware&quot;&gt;No Slackware&lt;/h4&gt;
-&lt;p&gt;Baixando o &lt;a rel=&quot;external&quot; href=&quot;http://www.linuxpackages.net/pkg_details.php?id=12493&quot;&gt;pacote no Linux Packages&lt;/a&gt;
+&lt;p&gt;Baixando o &lt;a rel=&quot;external&quot; href=&quot;https://www.linuxpackages.net/pkg_details.php?id=12493&quot;&gt;pacote no Linux Packages&lt;/a&gt;
 e instalando normalmente com:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# installpkg nrg2iso-versao.tgz&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&quot;utilizacao&quot;&gt;Utilização&lt;/h3&gt;
 &lt;p&gt;Agora já podemos utilizar o nrg3iso para converter nossa imagem:&lt;/p&gt;
@@ -956,10 +956,10 @@ arquivos para outro diretório qualquer.&lt;/p&gt;
 que lhe faça arrancar os cabelos ;)&lt;/p&gt;
 &lt;p&gt;Primeiramente instale o
 &lt;a rel=&quot;external&quot; href=&quot;http://slackbuilds.org/repository/12.0/system/fuse/&quot;&gt;fuse&lt;/a&gt; no
-&lt;a rel=&quot;external&quot; title=&quot;Facilitando a instalação no Slackware&quot; href=&quot;http://pothix.com/blog/slackware/facilitando-a-instalacao-no-slackware&quot;&gt;velho esquema SlackBuilds&lt;/a&gt;
+&lt;a href=&quot;/slackware-pacotes/&quot; title=&quot;Facilitando a instalação no Slackware&quot;&gt;velho esquema SlackBuilds&lt;/a&gt;
 (ou outro se preferir).&lt;/p&gt;
 &lt;p&gt;Depois instale o
-&lt;a rel=&quot;external&quot; href=&quot;http://www.linuxpackages.net/search_view.php?by=name&amp;amp;name=sshfs&amp;amp;ver=12.1&quot;&gt;sshfs&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://www.linuxpackages.net/search_view.php?by=name&amp;amp;name=sshfs&amp;amp;ver=12.1&quot;&gt;sshfs&lt;/a&gt;
 (dessa vez do Linux Packages para mudar um pouco)&lt;/p&gt;
 &lt;h3 id=&quot;utilizacao&quot;&gt;Utilização&lt;/h3&gt;
 &lt;p&gt;Primeiramente temos que subir o módulo do fuse:&lt;/p&gt;
@@ -1084,9 +1084,9 @@ fosse um internet explorer para que você possa navegar. Mas se isso
 realmente acontecer faça um favor para toda a internet e envie um
 e-mail para o criador desse site reclamando dos seus problemas, pois
 pelo visto ele não está nem pensando em muitas pessoas.&lt;/p&gt;
-&lt;p&gt;Precisa usar o MSN? Moleza! Só usar o &lt;a rel=&quot;external&quot; href=&quot;http://kopete.kde.org/&quot;&gt;Kopete&lt;/a&gt;,
+&lt;p&gt;Precisa usar o MSN? Moleza! Só usar o &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20081204041853/http://kopete.kde.org:80/&quot;&gt;Kopete&lt;/a&gt;,
 o &lt;a rel=&quot;external&quot; title=&quot;Pidgin&quot; href=&quot;http://www.pidgin.im/&quot;&gt;Pidgin&lt;/a&gt;, o
-&lt;a rel=&quot;external&quot; title=&quot;aMSN&quot; href=&quot;http://www.amsn-project.net/&quot;&gt;aMSN&lt;/a&gt; ou qualquer um dos outros
+&lt;a rel=&quot;external&quot; title=&quot;aMSN&quot; href=&quot;https://web.archive.org/web/20081202031126/http://www.amsn-project.net:80/&quot;&gt;aMSN&lt;/a&gt; ou qualquer um dos outros
 vários que tem para esse serviço! Mas...Quer uma dica? Use outros
 serviços bem mais interessantes como o do Gtalk (que pode ser
 configurado no Pidgin e no Kopete) ou até mesmo o
@@ -1112,7 +1112,7 @@ Open Souce. ( preciso dizer que é facil de instalar? )&lt;/p&gt;
 esperando, pois você não vai encontrar o seu&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://www.rockstargames.com/sanandreas/&quot;&gt;GTA San
 Andreas&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;The Sims&quot; href=&quot;http://thesims.ea.com/&quot;&gt;The Sims&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; title=&quot;The Sims&quot; href=&quot;https://web.archive.org/web/20081117172217/http://thesims.ea.com/&quot;&gt;The Sims&lt;/a&gt;,
 &lt;a rel=&quot;external&quot; title=&quot;Spore&quot; href=&quot;http://www.spore.com/ftl&quot;&gt;Spore&lt;/a&gt; (ou seja lá o que for que
 você jogue em outro sistema operacional) em versão oficial para
 Linux. Até podem existir versões portadas dos seus jogos para Linux ou
@@ -1121,7 +1121,7 @@ por apt-get para variar um pouco) que roda programas de Windows no
 Linux, mas o Wine ainda não está perfeito e não vai ser qualquer jogo
 que vai rodar facilmente com ele...:/&lt;/p&gt;
 &lt;p&gt;Em compensação o Linux tem
-&lt;a rel=&quot;external&quot; title=&quot;Jogos para Linux&quot; href=&quot;http://pt.wikipedia.org/wiki/Jogos_Linux&quot;&gt;alguns jogos nativos&lt;/a&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Jogos para Linux&quot; href=&quot;https://web.archive.org/web/20080221131747/http://pt.wikipedia.org:80/wiki/Jogos_Linux&quot;&gt;alguns jogos nativos&lt;/a&gt;
 que são legais, obviamente não tanto quando outros jogos e não em
 maior quantidade, mas eles existem! :)&lt;/p&gt;
 &lt;p&gt;Tem um &lt;a rel=&quot;external&quot; href=&quot;http://www.techforce.com.br/index.php/news/linux_blog/jogos_no_linux&quot;&gt;post muito legal no Techforce&lt;/a&gt;
@@ -1234,145 +1234,6 @@ bem legal tambem!&lt;/p&gt;
 das musicas, informações sobre a banda, e mais um monte de
 coisas...Mas para quem vem do XMMS isso já é muita frescura...hahaha&lt;/p&gt;
 &lt;p&gt;Fica aí a dica de um player bacana para o notebook com Ubuntu! :)&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Ativando numlock na Inicialização do Fluxbox no Slackware</title>
-          <pubDate>Thu, 13 Nov 2008 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/fluxbox-slackware/</link>
-          <guid>https://pothix.com/fluxbox-slackware/</guid>
-          <description xml:base="https://pothix.com/fluxbox-slackware/">&lt;p&gt;Estava eu pesquisando na internet como conseguir fazer o meu
-numlock já iniciar ativado quando meu fluxbox inicia e encontrei
-várias dicas, sendo umas para XFCE e outros sistemas não sendo
-Slackware, portanto decidi escrever como fiz no Slackware.&lt;/p&gt;
-&lt;p&gt;Primeiramente precisamos do
-&lt;a rel=&quot;external&quot; href=&quot;http://ktown.kde.org/~seli/numlockx/&quot;&gt;numlockx&lt;/a&gt;
-que é o programinha vai ativar o num facilmente.&lt;/p&gt;
-&lt;p&gt;Podemos instalar
-&lt;a rel=&quot;external&quot; href=&quot;http://slackbuilds.org/repository/12.1/system/numlockx/&quot;&gt;ele&lt;/a&gt; via
-&lt;a rel=&quot;external&quot; href=&quot;http://pothix.com/blog/slackware/facilitando-a-instalacao-no-slackware&quot;&gt;SlackBuilds&lt;/a&gt;
-que eu uso muito!&lt;/p&gt;
-&lt;p&gt;Após baixar o &lt;code&gt;numlockx.tar.gz&lt;/code&gt; e o numlockx-.version.tar.gz`
-vamos seguir os procedimentos do SlackBuilds:&lt;/p&gt;
-&lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;$ tar xvf numlockx.tar.gz&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;$ mv numlockx-version.tar.gz numlockx&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;$ cd numlockx&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# ./numlockx.SlackBuilds&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Pronto! Seu pacote já está no seu &lt;code&gt;/tmp&lt;/code&gt;! :)&lt;/p&gt;
-&lt;p&gt;Agora só instalar com o pkgtool:&lt;/p&gt;
-&lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;#installpkg numlockx.tgz&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Agora é só inserir a seguinte linha no seu &lt;code&gt;~/.xinitrc&lt;/code&gt;:&lt;/p&gt;
-&lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;exec numlockx &amp;amp;amp;&amp;lt;/code&amp;gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;E da próxima vez que inicar o seu Slack seu num vai acender
-automágicamente! :P&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Facilitando a instalação de pacotes no Slackware</title>
-          <pubDate>Tue, 11 Nov 2008 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/slackware-pacotes/</link>
-          <guid>https://pothix.com/slackware-pacotes/</guid>
-          <description xml:base="https://pothix.com/slackware-pacotes/">&lt;p&gt;Estava escrevendo outro post e chegando em um ponto onde eu instalaria
-um pequeno Software utilizando o
-&lt;a rel=&quot;external&quot; title=&quot;Slack Builds&quot; href=&quot;http://www.slackbuilds.org&quot;&gt;SlackBuilds&lt;/a&gt; me fez
-escrever esse post sobre algumas facilitações de instalação para
-Slackware.&lt;/p&gt;
-&lt;p&gt;Nesse post eu vou referenciar 4 facilitadores para instalação de
-pacotes no Slackware: SlackBuilds, LinuxPackages, Slackpkg, Slapt-get
-e Checkinstall.&lt;/p&gt;
-&lt;h3 id=&quot;slackbuilds&quot;&gt;SlackBuilds&lt;/h3&gt;
-&lt;p&gt;Primeiramente vou comentar sobre um dos que eu mais uso e que mudou a
-minha vida ( heheh ), que é o &lt;a rel=&quot;external&quot; title=&quot;Slack Builds&quot; href=&quot;http://www.slackbuilds.org&quot;&gt;SlackBuilds&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;SlackBuilds são scripts que facilitam a instalação de softwares
-diretamente pelo seu fonte, ao invés de usarmos o velho &lt;code&gt;./configure &amp;amp;&amp;amp; make &amp;amp;&amp;amp; make install&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;Quando eu preciso instalar algo, o primeiro lugar que eu visito é o
-&lt;a rel=&quot;external&quot; title=&quot;Slack Builds&quot; href=&quot;http://www.slackbuilds.org&quot;&gt;site do SlackBuilds&lt;/a&gt; para
-procurar se tem o que eu estou procurando, depois procuro em outro
-lugar.&lt;/p&gt;
-&lt;p&gt;Para usar o SlackBuilds é simples!&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Primeiro você encontra o seu pacote no site.&lt;/li&gt;
-&lt;li&gt;Agora você faz o download do pacote do SlackBuilds, que geralmente está no formato &lt;code&gt;nomeDoPacote.tar.gz&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;E faz o download do source do que você vai instalar, que geralmente está no formato: &lt;code&gt;nomeDoPacote-versao.tar.gz&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Agora você descompacta o seu pacote SlackBuilds da forma tradicional: &lt;code&gt;tar xvf nomeDoPacote.tar.gz&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Agora ele criou uma pasta do seu SlackBuilds com o nome de &lt;code&gt;nomeDoPacote&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;copie os fontes para a pasta do seu SlackBuilds: &lt;code&gt;cp nomeDoPacote-versao.tar.gz nomeDoPacote&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Agora entre na pasta do seu SlackBuilds: &lt;code&gt;cd nomeDoPacote&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;E como root execute o seu arquivo de SlackBuilds: &lt;code&gt;./nomeDoPacote.SlackBuilds&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Se tudo der certo nesse passo (pode ser que tenha alguma dependência, o que fará você tentar novamente o passo 1 para a dependência) ele vai compilar tudo para você e vai gerar um pacote .tgz do Slackware no seu &lt;code&gt;/tmp&lt;/code&gt; ! :)&lt;/li&gt;
-&lt;li&gt;Agora é só correr para o abraço! Acessar o seu &lt;code&gt;/tmp&lt;/code&gt; e instalar o pacote com o bom e velho &lt;code&gt;installpkg&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&quot;linux-packages&quot;&gt;Linux Packages&lt;/h3&gt;
-&lt;p&gt;Como segunda opção para facilitar a instalação no Slackware temos o
-&lt;a rel=&quot;external&quot; title=&quot;Linux Packages&quot; href=&quot;http://linuxpackages.net&quot;&gt;Linux Packages&lt;/a&gt; que tem
-muitos pacotes tgz para você baixar e instalar facilmente com o
-gerenciador de pacotes do Slackware.&lt;/p&gt;
-&lt;h3 id=&quot;slackpkg&quot;&gt;Slackpkg&lt;/h3&gt;
-&lt;p&gt;Para instalações mais automatizadas temos também o
-&lt;a rel=&quot;external&quot; href=&quot;http://piterpunk.info02.com.br/artigos/tutorial-slackpkg.html&quot;&gt;Slackpkg&lt;/a&gt;
-que foi criado pelo &lt;a rel=&quot;external&quot; href=&quot;http://piterpunk.info02.com.br/&quot;&gt;Piter Punk&lt;/a&gt;
-como um script para atualização de pacotes mais
-facilmente quando surgiam exploits ou bugs, e acabou se extendendo a
-instalação de pacotes e outras features interessantes.&lt;/p&gt;
-&lt;p&gt;Eu utilizo o Slackpkg para atualizar pacotes e para instalar pacotes
-padrão da distro, e para isso é muito bom, mas não pense que ele vai
-instalar aquele pacote xyz que você estava procurando, pois ele não é
-um apt-get.&lt;/p&gt;
-&lt;h3 id=&quot;slapt-get&quot;&gt;Slapt-get&lt;/h3&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; title=&quot;Página Oficial do Linux Packages&quot; href=&quot;http://software.jaos.org/&quot;&gt;Slapt-get&lt;/a&gt;
-(pode-se fazer o download no &lt;a rel=&quot;external&quot; href=&quot;http://www.linuxpackages.net/pkg_details.php?id=12307&quot;&gt;Linux Packages&lt;/a&gt;),
-esse sim tenta ser um apt-get! Ele faz quase as mesmas coisas que o
-apt-get faz, mas não resolve dependencias.&lt;/p&gt;
-&lt;p&gt;Ele tambem tem um arquivo de mirrors que fica localizado em
-&lt;code&gt;/etc/slapt-get/slapt-getrc&lt;/code&gt;. E em termos de comandos não muda muito
-do apt-get, e você pode usar o &lt;code&gt;slapt-get --install nomeDoPrograma&lt;/code&gt; ou
-&lt;code&gt;slapt-get --update&lt;/code&gt;.&lt;/p&gt;
-&lt;h3 id=&quot;checkinstall&quot;&gt;Checkinstall&lt;/h3&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://asic-linux.com.mx/~izto/checkinstall/download.php&quot;&gt;checkinstall&lt;/a&gt;
-é utilizado para quando você estiver instalando um programa a partir
-do seu fonte você possa gerar um pacote da sua distribuição no final
-da instalação e instalar por ele, assim você terá mais controle pelo
-seu gerenciador de pacotes e tambem para que da próxima vez seja mais
-fácil instalá-lo.&lt;/p&gt;
-&lt;p&gt;A instalação segue padrão até o momento final:&lt;/p&gt;
-&lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;$ ./configure&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;$ make&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;E agora ao invés do nosso # make install usaremos:&lt;/p&gt;
-&lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;# checkinstall -S&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;E assim ele vai criar um pacote Slackware no diretório e instalar. :)&lt;/p&gt;
-&lt;p&gt;Bem isso é só para dar uma idéia do que se pode fazer para deixar suas
-instalações do Slackware mais rápidas.&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Mais de uma distro no Notebook!</title>
-          <pubDate>Mon, 13 Oct 2008 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/mais-distros/</link>
-          <guid>https://pothix.com/mais-distros/</guid>
-          <description xml:base="https://pothix.com/mais-distros/">&lt;p&gt;Pouco tempo atrás comprei um notebook
-&lt;a rel=&quot;external&quot; href=&quot;http://explore.toshiba.com/laptops/satellite/U400/U405-S2854&quot;&gt;Toshiba U405-S2854&lt;/a&gt;
-e instalei o Slackware 12.0 (não tinha baixado o 12.1 ainda) com
-fluxbox nele e aproveitei para brincar de compilar o Kernel e conhecer
-outras coisas...&lt;/p&gt;
-&lt;p&gt;Percebi que meus conhecimentos não estavam bons o suficiente para eu
-fazer tudo o que eu queria com meu Slack em um curto espaço de tempo,
-infelizmente, e portanto resolvi instalar outro linux mais facil para
-eu usar enquanto meu slackware não fica do jeito que eu quero.&lt;/p&gt;
-&lt;p&gt;Resolvi instalar o Ubuntu (mantendo meu Slackware em outra particão)
-tanto para conhecer, pois eu ainda não tinha usado, quanto para
-facilitar uso do meu notebook enquanto eu posso brincar com Slackware
-livremente quanto eu tiver tempo para diversão...hehe&lt;/p&gt;
-&lt;p&gt;Gostei bastante do Ubuntu, achei bonitinho com várias features dele,
-sendo a mais interessante a do zoom que eu já achava muito legal
-quando eu via no Mac.&lt;/p&gt;
-&lt;p&gt;Agora vou deixar meu ambiente de desenvolvimento OK novamente! =)&lt;/p&gt;
-&lt;p&gt;Vou começar a fazer alguns posts sobre Ubuntu tambem, tanto em
-multimedia como em desenvolvimento, e terão posts mesclados entre
-minhas 2 distros.&lt;/p&gt;
-&lt;p&gt;Aguardem! ;)&lt;/p&gt;
 </description>
       </item>
     </channel>

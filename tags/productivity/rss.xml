@@ -21,7 +21,7 @@ based on that.&lt;/em&gt;&lt;/p&gt;
 think it will be useful to have it written down somewhere. This post will
 describe how I&#39;m dealing with it in 2021.&lt;/p&gt;
 &lt;h2 id=&quot;tool&quot;&gt;Tool&lt;/h2&gt;
-&lt;p&gt;As you probably know, &lt;a href=&quot;/post/doist&quot;&gt;I work for Doist&lt;/a&gt; for some time now,
+&lt;p&gt;As you probably know, &lt;a href=&quot;/doist/&quot;&gt;I work for Doist&lt;/a&gt; for some time now,
 and I&#39;m a Todoist user since 2007, so the my tool of choice is quite obvious.&lt;/p&gt;
 &lt;p&gt;I love how &lt;a rel=&quot;external&quot; href=&quot;https://Todoist.com&quot;&gt;Todoist&lt;/a&gt; brings simplicity to creating and
 managing tasks. Things become even better when you add filters to the mix. 😉&lt;/p&gt;
@@ -114,7 +114,7 @@ in each of these chunks.&lt;/p&gt;
 &lt;p&gt;I used the &lt;a rel=&quot;external&quot; href=&quot;https://www.danpink.com/wp-content/uploads/2018/01/time-sheet.pdf&quot;&gt;Daily when
 tracker&lt;/a&gt; to
 check when was my peak, trough, and recovery times:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/images/posts/productivity_dailywhentracker.png&quot; alt=&quot;A sheet of paper with something that looks like a chart showing the times I feel more productive&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/posts/productivity_dailywhentracker.png&quot; alt=&quot;A sheet of paper with something that looks like a chart showing the times I feel more productive&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;As you can see, my peak time is usually in the morning, so I use the &lt;strong&gt;peak&lt;/strong&gt;
 filter in the morning to be sure I use my energy in the right way. I wrote a
 good article about this at the &lt;a rel=&quot;external&quot; href=&quot;https://blog.doist.com/daily-schedule/&quot;&gt;Doist blog&lt;/a&gt;.&lt;/p&gt;
@@ -361,7 +361,7 @@ filters.&lt;/p&gt;
 in each of these chunks.&lt;/p&gt;
 &lt;p&gt;These filters came from the book &lt;a rel=&quot;external&quot; href=&quot;https://www.goodreads.com/review/show/2254843906&quot;&gt;When&lt;/a&gt;.
 I used the &lt;a rel=&quot;external&quot; href=&quot;https://www.danpink.com/wp-content/uploads/2018/01/time-sheet.pdf&quot;&gt;Daily when tracker&lt;/a&gt; to check when was my peak, trough, and recovery times:&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/images/posts/productivity_dailywhentracker.png&quot; alt=&quot;A sheet of paper with something that looks like a chart showing the times I feel more productive&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/posts/productivity_dailywhentracker.png&quot; alt=&quot;A sheet of paper with something that looks like a chart showing the times I feel more productive&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;I also use the concept of &lt;a rel=&quot;external&quot; href=&quot;https://www.goodreads.com/review/show/1601212243&quot;&gt;Deep work&lt;/a&gt; described by the book with the same name.&lt;/p&gt;
 &lt;p&gt;This is the reason why I have the task &quot;&lt;em&gt;Start the deep work session&lt;/em&gt;&quot; in the
 morning and at the end of the afternoon.&lt;/p&gt;

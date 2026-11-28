@@ -23,7 +23,7 @@ feedback we received so far were very positive. We were able to bring
 amazing speakers to the conference, which brought high-level content
 even for beginners.&lt;/p&gt;
 &lt;h2 id=&quot;organizers&quot;&gt;Organizers&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-organizers.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-organizers.jpg&quot; alt=&quot;All organizers in the corridor of our rented AirBnb place&quot; title=&quot;Almost all Rust LATAM organizers&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-organizers.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-organizers.jpg&quot; alt=&quot;All organizers in the corridor of our rented AirBnb place&quot; title=&quot;Almost all Rust LATAM organizers&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;This post does not name people because I don&#39;t know how much they
 feel comfortable to be mentioned here, but there&#39;s someone that
 needs to be mentioned, and this person is &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/spastorino&quot;&gt;Santiago
@@ -50,7 +50,7 @@ proportional to the bonding of the friendship.&lt;/p&gt;
 &lt;p&gt;We generated a chart about the demographics using the data from
 everyone who attended the conference. Here&#39;s the data we have for
 that:&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-demographics.png&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-demographics.png&quot; alt=&quot;A pie chart showing the demographics of the conference&quot; title=&quot;Demographics&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-demographics.png&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-demographics.png&quot; alt=&quot;A pie chart showing the demographics of the conference&quot; title=&quot;Demographics&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Errata:&lt;/strong&gt; After the conference someone noticed that Mexico was not
 included in the legend of the demographics chart when we presented in
 the opening speech, so I&#39;m posting the right data now. It was my
@@ -65,7 +65,7 @@ many met some new friends to exchange information about Rust.&lt;/p&gt;
 &lt;p&gt;Rust still has a small community in LATAM, but we&#39;re trying to make it
 better with this conference. :)&lt;/p&gt;
 &lt;h2 id=&quot;speakers&quot;&gt;Speakers&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-speakers.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-speakers.jpg&quot; alt=&quot;All speakers and organizers on stage&quot; title=&quot;Speakers&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-speakers.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-speakers.jpg&quot; alt=&quot;All speakers and organizers on stage&quot; title=&quot;Speakers&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Here I&#39;m also counting the workshop speakers not only the ones who
 were speaking on stage on Saturday.&lt;/p&gt;
 &lt;p&gt;In the end, everything ran smoothly with the speakers. One speaker was
@@ -77,7 +77,7 @@ cooperate 😜) thanks a lot to all of you that gave us your time and
 knowledge to make this conference happen. ❤️&lt;/p&gt;
 &lt;h2 id=&quot;brazilians&quot;&gt;Brazilians&lt;/h2&gt;
 &lt;p&gt;Yes, Brazilians deserve a topic. :)&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-brazilians.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-brazilians.jpg&quot; alt=&quot;All brazilians on stage after the conference in a unofficial picture&quot; title=&quot;Brazilians&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-brazilians.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-brazilians.jpg&quot; alt=&quot;All brazilians on stage after the conference in a unofficial picture&quot; title=&quot;Brazilians&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;For those who don&#39;t know yet (for some reason), I&#39;m Brazilian. It&#39;s
 not so common for people in Brazil to go to different countries (I may
 be generalizing, but that&#39;s my feeling), mainly because Brazil is
@@ -205,7 +205,7 @@ part of the team that made it happen.&lt;/p&gt;
 &lt;p&gt;Well... The best way to end this post is to thank everyone (attendees,
 sponsors, speakers, organizers, etc.) who were there to make it
 happen. 🦀&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-everyone.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-everyone.jpg&quot; alt=&quot;Picture of everyone on stage taken from above&quot; title=&quot;Everyone&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/rustlatam-everyone.jpg&quot;&gt;&lt;img src=&quot;/images/posts/rustlatam-everyone.jpg&quot; alt=&quot;Picture of everyone on stage taken from above&quot; title=&quot;Everyone&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 </description>
       </item>
       <item>
@@ -235,7 +235,7 @@ volunteers that work hard to make it happen.&lt;/p&gt;
 &lt;h3 id=&quot;how-it-works&quot;&gt;How it works&lt;/h3&gt;
 &lt;p&gt;The conference happens at the Université libre de Bruxelles, using
 some buildings of the university.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/images/posts/fosdem-survival-guide/map.png&quot; alt=&quot;Map of FOSDEM buildings&quot; title=&quot;FOSDEM map&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/posts/fosdem-survival-guide/map.png&quot; alt=&quot;Map of FOSDEM buildings&quot; title=&quot;FOSDEM map&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;All the tracks are spread across these buildings. Depending on where
 you are, you have to reserve some time to reach the other building. It
 is not so far, but may take 10 or 15 minutes depending on your
@@ -253,7 +253,7 @@ want. FOSDEM publishes a big schedule with information about all the
 presentations happening across all rooms and you may create your on
 schedule. I did it before going but forgot to consider the time
 between buildings and the &quot;FULL&quot; rooms.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/images/posts/fosdem-survival-guide/full-room.jpg&quot; alt=&quot;The &amp;quot;FULL&amp;quot; sign&quot; title=&quot;Full rooms&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/images/posts/fosdem-survival-guide/full-room.jpg&quot; alt=&quot;The &amp;quot;FULL&amp;quot; sign&quot; title=&quot;Full rooms&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;There are some limits that need to be respected, one of them is the
 number of people inside the room. When the room is fulfilled with
 people they add a &quot;FULL&quot; sign at the door and nobody is authorized to
@@ -411,12 +411,12 @@ que fazemos durante nossa carreira de desenvolvedor, escolhas com linguagens,
 configurações de servidores, deploy, equipe, testes e etc. A ideia dessa
 palestra é mostrar as opções que temos para cada uma dessas etapas.&lt;/p&gt;
 &lt;p&gt;Esses são os slides da palestra:&lt;/p&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/PotHix/slideshelf&quot; width=&quot;490px&quot; height=&quot;470px&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:none;&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/PotHix/slideshelf&quot; width=&quot;490px&quot; height=&quot;470px&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:none;&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Demorei para publicar esse post porque o encontro Locaweb de São Paulo
 foi gravado e eu estava esperando liberarem os vídeos para eu poder
 publicar junto com o post.&lt;/p&gt;
 &lt;p&gt;Para assistir é só se increver no
-&lt;a rel=&quot;external&quot; href=&quot;https://www.eventials.com/locaweb/groups/17o-encontro-locaweb-de-profissionais-de-internet/&quot;&gt;grupo do encontro Locaweb na eventials&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20151023082012/https://www.eventials.com/locaweb/groups/17o-encontro-locaweb-de-profissionais-de-internet/&quot;&gt;grupo do encontro Locaweb na eventials&lt;/a&gt;
 e assistir
 &lt;a rel=&quot;external&quot; href=&quot;https://www.eventials.com/locaweb/as-escolhas-do-desenvolvedor-com-willian-molinari-a-k-a-pothix/&quot;&gt;nesse link&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Obrigado a todos que prestigiaram o evento e espero ter contribuído com alguma
@@ -435,7 +435,7 @@ impressions about the conference. I spoke at Locaweb Tech-Talks about it and
 &lt;a rel=&quot;external&quot; href=&quot;https://docs.google.com/presentation/d/1yR7aEIVJdznAASNvaNW0AjUDmgA5qvOstOHhSP1JLDM/pub?start=false&amp;amp;loop=false&amp;amp;delayms=3000&quot;&gt;you can find my slides
 here&lt;/a&gt;
 (in portuguese).&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://oscon.com&quot;&gt;OSCON (Open Source Conference)&lt;/a&gt; is one of the most
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20150715202300/http://www.oscon.com/open-source-2015&quot;&gt;OSCON (Open Source Conference)&lt;/a&gt; is one of the most
 important open source conferences of our time and happened in Portland
 this year as usual.  Portland is a great city, the one I liked the
 most until now, it doesn&#39;t have high car traffic, MAX (the train) took
@@ -490,7 +490,7 @@ really cool to follow.&lt;/p&gt;
 &lt;p&gt;The speaker for this talk is
 &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mathie&quot;&gt;Graeme Mathieson&lt;/a&gt;. I was planning to
 spoke about it before de last edition of
-&lt;a rel=&quot;external&quot; href=&quot;http://devinsampa.com.br/&quot;&gt;DevInSampa&lt;/a&gt; (2012? Btw, it could happen
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20150731131810/http://devinsampa.com.br:80/&quot;&gt;DevInSampa&lt;/a&gt; (2012? Btw, it could happen
 again...) but didn&#39;t had the guts to make it yet and there it is,
 someone made it before me. The pace of the presentation was not good
 but the content was cool (it was his first presentation). At least it
@@ -712,7 +712,7 @@ Portland. :(&lt;/p&gt;
           <link>https://pothix.com/gurusp5/</link>
           <guid>https://pothix.com/gurusp5/</guid>
           <description xml:base="https://pothix.com/gurusp5/">&lt;p&gt;Há pouco tempo aconteceu o &lt;a rel=&quot;external&quot; href=&quot;http://gurusp.org/encontros/trigesimo-primeiro-encontro-do-guru-sp&quot;&gt;encontro numero 31 do Guru-SP&lt;/a&gt;, e como sempre saímos
-(dessa vez estavamos &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/vinibaggio&quot;&gt;@vinibaggio&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/nuxlli&quot;&gt;@nuxlli&lt;/a&gt; e &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/anderson_leite&quot;&gt;@anderson_leite&lt;/a&gt;) para
+(dessa vez estavamos &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/vinibaggio&quot;&gt;@vinibaggio&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/nuxlli&quot;&gt;@nuxlli&lt;/a&gt; e &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/anderson_leite&quot;&gt;@anderson_leite&lt;/a&gt;) para
 aquele velho momento de bate papo pós evento. Durante a conversa o @nuxlli perguntou sobre como o Guru-SP começou e nesse momento eu comecei a relembrar
 daquela velha tarde em 2008.&lt;/p&gt;
 &lt;p&gt;Mas peraí... &lt;strong&gt;2008&lt;/strong&gt;!! O Guru-SP está próximo de fazer &lt;strong&gt;5 anos&lt;/strong&gt; de vida! :)&lt;/p&gt;
@@ -721,16 +721,16 @@ Rails-br&lt;/a&gt; falando
 sobre criar grupos locais para conversar mais sobre Ruby e fazer encontros com
 mais frequência, o que gerou interesse de várias pessoas de São Paulo, que
 decidiram levar esse &quot;projeto&quot; pra frente.&lt;/p&gt;
-&lt;p&gt;Logo em seguida o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; já iniciou &lt;a rel=&quot;external&quot; href=&quot;https://groups.google.com/forum/#!topic/ruby-sp/2SEBkbofoFA&quot;&gt;as primeiras
+&lt;p&gt;Logo em seguida o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; já iniciou &lt;a rel=&quot;external&quot; href=&quot;https://groups.google.com/forum/#!topic/ruby-sp/2SEBkbofoFA&quot;&gt;as primeiras
 discussões&lt;/a&gt; no
 &lt;a rel=&quot;external&quot; href=&quot;https://groups.google.com/forum/#!forum/ruby-sp&quot;&gt;grupo do Guru-SP&lt;/a&gt; e
 aproveitamos para agendar o &lt;a rel=&quot;external&quot; href=&quot;http://gurusp.org/encontros/primeiro-encontro&quot;&gt;primeiro
 encontro&lt;/a&gt; numa churrascaria
-qualquer no ABC que era mais próximo da casa do &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt;, pois como ele nos
+qualquer no ABC que era mais próximo da casa do &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt;, pois como ele nos
 contou depois: &quot;Se não aparecer ninguém só comeria uma carne e voltaria para
 casa&quot;. hahaha&lt;/p&gt;
 &lt;p&gt;E algumas pessoas compareceram, eramos 3 pessoas conversando sobre o que poderia
-ser o Guru-SP no futuro. Não conhecia o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; nem o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, mas
+ser o Guru-SP no futuro. Não conhecia o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; nem o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, mas
 ficamos boa parte da tarde conversando sobre desenvolvimento no geral e
 planejando o que seria legal fazer no grupo (camisetas, eventos maiores,
 encontros mensais, e etc).&lt;/p&gt;
@@ -740,15 +740,15 @@ fazer camisetas para quem estivesse interessado. Com a entrega das camisetas
 consegui conhecer muita gente que não conhecia pessoalmente.&lt;/p&gt;
 &lt;p&gt;Aproveitamos que alguns de nós estariam na Campus Party e fizemos o segundo
 encontro por lá! Como sempre tinha uma quantidade enorme de pessoas: Eu, o
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; e o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/akitaonrails&quot;&gt;@akitaonrails&lt;/a&gt;. O &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/shadowmaru&quot;&gt;@shadowmaru&lt;/a&gt; apareceu também, mas só me
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; e o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/akitaonrails&quot;&gt;@akitaonrails&lt;/a&gt;. O &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/shadowmaru&quot;&gt;@shadowmaru&lt;/a&gt; apareceu também, mas só me
 encontrou para pegar a camiseta.&lt;/p&gt;
 &lt;p&gt;Nesse meio tempo já estávamos planejando aquele &quot;encontro maior&quot; que conversamos
 no primeiro encontro, e poucos meses depois saiu o &lt;a rel=&quot;external&quot; href=&quot;http://gurusp.org/encontros/ruby-rails-no-mundo-real-primeira-edicao&quot;&gt;Ruby + Rails no mundo
 real&lt;/a&gt; com
 o auxílio da Tempo Real eventos.&lt;/p&gt;
-&lt;p&gt;Apesar do quarto ter uma quantidade pequena de pessoas (apenas o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/rafaelrosafu&quot;&gt;@rafaelrosafu&lt;/a&gt; e
-o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;), o quinto encontro me surpreendeu bastante. Ao chegar na Voice
-Technology (onde o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/andre_pantaliao&quot;&gt;@andre_pantaliao&lt;/a&gt; trabalhava na época e conseguiu o espaço
+&lt;p&gt;Apesar do quarto ter uma quantidade pequena de pessoas (apenas o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/rafaelrosafu&quot;&gt;@rafaelrosafu&lt;/a&gt; e
+o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;), o quinto encontro me surpreendeu bastante. Ao chegar na Voice
+Technology (onde o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/andre_pantaliao&quot;&gt;@andre_pantaliao&lt;/a&gt; trabalhava na época e conseguiu o espaço
 para o encontro) eu encontrei uma sala com mais de 20 pessoas aguardando as
 palestras! O encontro foi bem proveitoso e mais do que nunca percebíamos o
 Guru-SP crescendo.&lt;/p&gt;
@@ -821,8 +821,8 @@ todas as partes do jogo (audio, programação, arte, game design, level design e
 etc).&lt;/p&gt;
 &lt;p&gt;Vou descrever um pouco do que fizemos e como organizamos, mas vai ser apenas um
 resumo do que falamos na nossa palestra no Guru-SP:&lt;/p&gt;
-&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/J2yDMOHCYak&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/slideshow/embed_code/15490608&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt; &lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/J2yDMOHCYak&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/15490608&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt; &lt;/iframe&gt;
 &lt;p&gt;Obrigado pelo vídeo Agaelebe!&lt;/p&gt;
 &lt;p&gt;Começamos a trabalhar em janeiro do ano passado no que seria um protótipo da
 impact e aos poucos o jogo foi tomando forma e estavamos investindo cada vez
@@ -859,8 +859,8 @@ mais funcionaram para cada tipo de caso.&lt;/p&gt;
 &lt;p&gt;Na minha palestra eu comento sobre todos os tipos de implementacoes
 que eu ja utilizei e quais delas foram boas ou ruins para determinado
 caso.&lt;/p&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/slideshow/embed_code/11724894&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0&quot; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/K6mcLPLhum4&quot; frameborder=&quot;0&quot; allow=&quot;autoplay; encrypted-media&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/11724894&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/K6mcLPLhum4&quot; frameborder=&quot;0&quot; allow=&quot;autoplay; encrypted-media&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Essas técnicas simples ajudaram a manter nosso código muito mais fácil
 de manter. Espero que seja útil para mais alguém. ;)&lt;/p&gt;
 </description>
@@ -880,15 +880,15 @@ eram desenvolvedores, e estavam começando a estudar agora, e acho que
 por isso não surgiram muitas perguntas sobre o assunto, mesmo eu
 evitando colocar código.&lt;/p&gt;
 &lt;p&gt;Os slides da palestra foram esses:&lt;/p&gt;
-&lt;iframe src=&quot;http://www.slideshare.net/slideshow/embed_code/8069932&quot;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/8069932&quot;
 width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot;
 marginheight=&quot;0&quot; scrolling=&quot;no&quot;&gt;&lt;/iframe&gt;
 &lt;p&gt;Queria agradecer ao &lt;a rel=&quot;external&quot; href=&quot;http://kesiev.com&quot;&gt;Kesiev&lt;/a&gt; pelas dicas sobre o
 que falar do Akihabara e para os amigos da
-&lt;a rel=&quot;external&quot; href=&quot;http://plaevteam.com&quot;&gt;Plaev&lt;/a&gt; pelas fotos para o slide do
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20120110210407/http://plaevteam.com:80/&quot;&gt;Plaev&lt;/a&gt; pelas fotos para o slide do
 &lt;a rel=&quot;external&quot; href=&quot;http://plaevteam.com/rott&quot;&gt;Rise of theTitans&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Um amigo que estava assistindo a palestra fez o favor de gravar para mim:&lt;/p&gt;
-&lt;iframe src=&quot;http://player.vimeo.com/video/24100947?title=0&amp;amp;byline=0&amp;amp;portrait=0&quot; width=&quot;400&quot; height=&quot;300&quot; frameborder=&quot;0&quot;&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://player.vimeo.com/video/24100947?title=0&amp;amp;byline=0&amp;amp;portrait=0&quot; width=&quot;400&quot; height=&quot;300&quot; frameborder=&quot;0&quot;&gt;&lt;/iframe&gt;
 &lt;p&gt;Vou colocar mais exemplos e código para as próximas apresentações desse tema.
 Sugestões e críticas construtivas são bem vindas! ;)&lt;/p&gt;
 </description>
@@ -919,16 +919,16 @@ acessar a internet utilizando a infra do evento.&lt;/p&gt;
 &lt;p&gt;A palestra do &lt;strong&gt;Jim Weiric&lt;/strong&gt; sobre SOLID Ruby foi fantástica! Além dele ser um ótimo orador, muito divertido, mostrou conceitos bem interessante e algumas comparações com outras linguagens. Uma das melhores palestras do evento.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://github.com/tenderlove&quot;&gt;tenderlove&lt;/a&gt; mandou muito bem na sua palestra sobre Fibers e ruby 1.9. Além das corriqueiras brincadeiras com fotos sobre a suposta criação da palestra, ele mostrou um conteúdo muito interessante, com muitos exemplos préviamente contruídos para demonstrar o conceito de Fibers. Uma palestra densa mas muito boa! :)&lt;/p&gt;
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://github.com/tenderlove&quot;&gt;tenderlove&lt;/a&gt; mandou muito bem na sua palestra sobre Fibers e ruby 1.9. Além das corriqueiras brincadeiras com fotos sobre a suposta criação da palestra, ele mostrou um conteúdo muito interessante, com muitos exemplos préviamente contruídos para demonstrar o conceito de Fibers. Uma palestra densa mas muito boa! :)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://github.com/josevalim&quot;&gt;José Valim&lt;/a&gt; palestrou sobre Rails 3 e mostrou algumas das novas funcionalidades e também o que estar por vir, e como sempre deixou a dica para a galera contribuir, &quot;as próximas features depende de vocês&quot; :)&lt;/p&gt;
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://github.com/josevalim&quot;&gt;José Valim&lt;/a&gt; palestrou sobre Rails 3 e mostrou algumas das novas funcionalidades e também o que estar por vir, e como sempre deixou a dica para a galera contribuir, &quot;as próximas features depende de vocês&quot; :)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://github.com/wycats&quot;&gt;Yehuda Katz&lt;/a&gt; fez uma palestra bem interessante sobre como melhorar a performance da sua aplicação movendo muito de sua lógica para o cliente, e apresentou um projeto que ele está trabalhando atualmente. Gostei do conceito, mesmo pensando que não é um conceito para aplicar para qualquer aplicação web, mas para um aplicação com muitos acessos faz muitos sentido e o modelo parece bom. :)&lt;/p&gt;
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://github.com/wycats&quot;&gt;Yehuda Katz&lt;/a&gt; fez uma palestra bem interessante sobre como melhorar a performance da sua aplicação movendo muito de sua lógica para o cliente, e apresentou um projeto que ele está trabalhando atualmente. Gostei do conceito, mesmo pensando que não é um conceito para aplicar para qualquer aplicação web, mas para um aplicação com muitos acessos faz muitos sentido e o modelo parece bom. :)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;O pessoal da Caelum &lt;a rel=&quot;external&quot; href=&quot;http://github.com/andersonleite&quot;&gt;Anderson Leite&lt;/a&gt; e &lt;a rel=&quot;external&quot; href=&quot;http://github.com/guilhermesilveira&quot;&gt;Guilherme Silveira&lt;/a&gt; apresentaram sobre como utilizar uma Ruby funcionalmente, e a palestra foi muito boa, apesar de ser bem densa e os dois falarem rápido&lt;/p&gt;
+&lt;p&gt;O pessoal da Caelum &lt;a rel=&quot;external&quot; href=&quot;https://github.com/andersonleite&quot;&gt;Anderson Leite&lt;/a&gt; e &lt;a rel=&quot;external&quot; href=&quot;https://github.com/guilhermesilveira&quot;&gt;Guilherme Silveira&lt;/a&gt; apresentaram sobre como utilizar uma Ruby funcionalmente, e a palestra foi muito boa, apesar de ser bem densa e os dois falarem rápido&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Tiveram outras ótimas palestras, sobre encoding do Ruby (que é bizarro
@@ -945,15 +945,15 @@ continuo, programando algo parecido com Ruby para Java, e etc! Foi bem
 divertido também!&lt;/p&gt;
 &lt;p&gt;Além de tudo isso ainda temos que contar o networking com a galera que
 foi fantástico, rever velhos amigos que quase nunca vemos (a galera da
-&lt;a rel=&quot;external&quot; href=&quot;http://www.fande.com.br&quot;&gt;Fande&lt;/a&gt; e do Ikwa
-(&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/mateuslinhares&quot;&gt;@mateuslinhares&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/danielaltman&quot;&gt;@danielaltman&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/willian&quot;&gt;@willian&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/rafaeltimbo&quot;&gt;@rafaeltimbo&lt;/a&gt; e
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/vitormateus&quot;&gt;@vitormateus&lt;/a&gt;) por exemplo),
-reencontrar o pessoal do &lt;a rel=&quot;external&quot; href=&quot;http://www.guru-sp.org&quot;&gt;Guru-SP&lt;/a&gt; que apesar
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20101030105634/http://fande.com.br:80/&quot;&gt;Fande&lt;/a&gt; e do Ikwa
+(&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mateuslinhares&quot;&gt;@mateuslinhares&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/danielaltman&quot;&gt;@danielaltman&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/willian&quot;&gt;@willian&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/rafaeltimbo&quot;&gt;@rafaeltimbo&lt;/a&gt; e
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/vitormateus&quot;&gt;@vitormateus&lt;/a&gt;) por exemplo),
+reencontrar o pessoal do &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100528133732/http://www.guru-sp.org:80/&quot;&gt;Guru-SP&lt;/a&gt; que apesar
 de encontrar sempre é legal reunir toda a galera e foi mais um
 encontro :), e ainda tem mais um monte de gente que encontrei por lá,
 e isso fora as pessoas que conheci! Enfim...Networking #FTW! :).&lt;/p&gt;
@@ -993,10 +993,10 @@ escolher bem :D).&lt;/p&gt;
 &lt;/ul&gt;
 &lt;p&gt;Novamente, teve outras palestras legais, mas essas são as que eu
 lembro, e aproveitei! :)&lt;/p&gt;
-&lt;p&gt;Nesse evento também encontrei velhos amigos como o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/dalembertian&quot;&gt;Rubens
+&lt;p&gt;Nesse evento também encontrei velhos amigos como o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/dalembertian&quot;&gt;Rubens
 Altimari&lt;/a&gt; da
 &lt;a rel=&quot;external&quot; href=&quot;http://www.whitehat.com.br&quot;&gt;Whitehat&lt;/a&gt; empresa que eu já tive o prazer
-de trabalhar, e meu amigo &lt;a rel=&quot;external&quot; href=&quot;http://www.twitter.com/brunoassis&quot;&gt;Bruno
+de trabalhar, e meu amigo &lt;a rel=&quot;external&quot; href=&quot;https://www.twitter.com/brunoassis&quot;&gt;Bruno
 Assis&lt;/a&gt; que sempre marcamos de
 conversar e nunca nos encontramos :P.&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20101029GoogleDevelopersDay2010?feat=directlink&quot;&gt;Minhas fotos do evento&lt;/a&gt;&lt;/p&gt;
@@ -1043,7 +1043,7 @@ QTCreator e uma biblioteca de teste para coisas Qt, que é a QTestLib.&lt;/p&gt;
 peguei o finalzinho. Como diria ele: “Não tem muito o que falar de
 LibVirt também”.&lt;/p&gt;
 &lt;h4 id=&quot;crash-course-on-git&quot;&gt;Crash course on Git&lt;/h4&gt;
-&lt;p&gt;Palestra com o Scott Schacon do &lt;a rel=&quot;external&quot; href=&quot;http://www.github.com&quot;&gt;Github&lt;/a&gt;, que mostrou algumas coisas
+&lt;p&gt;Palestra com o Scott Schacon do &lt;a rel=&quot;external&quot; href=&quot;https://www.github.com&quot;&gt;Github&lt;/a&gt;, que mostrou algumas coisas
 simples de Git, mas foi interessante assistir mesmo assim. Nos outros
 dias teve outras dele falando sobre branchs e como trabalhar com eles,
 que foi um pouco mais interessante, mas nada além do que eu já estava
@@ -1111,17 +1111,17 @@ papo, um dia com o próprio pessoal da &lt;a rel=&quot;external&quot; href=&quot
 &lt;p&gt;O evento foi muito legal, conheci muita gente legal, assisti palestras
 boas, cresci bastante e estou pronto para o próximo.&lt;/p&gt;
 &lt;p&gt;Encontrei &lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/FISL11#5498179634054435602&quot;&gt;vários Rubyistas&lt;/a&gt; por lá (faltou apenas o Carlos Eduardo da
-&lt;a rel=&quot;external&quot; href=&quot;http://www.egenialsas.com.br/&quot;&gt;e-Genial&lt;/a&gt; que tambem estava por lá mas não saiu na foto), inclusive a
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100723131426/http://www.egenialsas.com.br:80/&quot;&gt;e-Genial&lt;/a&gt; que tambem estava por lá mas não saiu na foto), inclusive a
 galera do Guru-RS que eu só conhecia por e-mail. Galera gente fina!&lt;/p&gt;
-&lt;p&gt;Encontrei a &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/_leticia&quot;&gt;Letícia Figueira&lt;/a&gt; que eu já conheço há mais de 3 anos pela
-internet (via &lt;a rel=&quot;external&quot; href=&quot;http://rubylearning.org/class&quot;&gt;Rubylearning.org&lt;/a&gt;), pois ela também era uma Assist.
+&lt;p&gt;Encontrei a &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/_leticia&quot;&gt;Letícia Figueira&lt;/a&gt; que eu já conheço há mais de 3 anos pela
+internet (via &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20081021020740/http://rubylearning.org:80/class/&quot;&gt;Rubylearning.org&lt;/a&gt;), pois ela também era uma Assist.
 Teacher quando eu participava mais ativamente, e nunca tinha conversado
 pessoalmente. Foi bem divertido. :)&lt;/p&gt;
-&lt;p&gt;E via Letícia eu acabei conhecendo a &lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/FISL11#5498179590379727106&quot;&gt;galera da Fande&lt;/a&gt;(que é &lt;a rel=&quot;external&quot; href=&quot;http://fande.com.br/&quot;&gt;uma
+&lt;p&gt;E via Letícia eu acabei conhecendo a &lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/FISL11#5498179590379727106&quot;&gt;galera da Fande&lt;/a&gt;(que é &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100827110146/http://fande.com.br:80/&quot;&gt;uma
 empresa&lt;/a&gt; que atualmente trabalha com Ruby/Rails no RS), que são todos
 gente fina!&lt;/p&gt;
 &lt;p&gt;Fora outros amigos que encontrei aleatóriamente, como o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/clauber_halic&quot;&gt;Clauber Halic&lt;/a&gt;
-da &lt;a rel=&quot;external&quot; href=&quot;http://www.mozillabrasil.org/&quot;&gt;MozBr&lt;/a&gt;, a &lt;a rel=&quot;external&quot; href=&quot;http://www.griebeler.com/&quot;&gt;Bruna Griebeler&lt;/a&gt;, o &lt;a rel=&quot;external&quot; href=&quot;http://www.guanabara.info&quot;&gt;Gustavo Guanabara&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;http://www.akitaonrails.com&quot;&gt;Fabio Akita&lt;/a&gt; e
+da &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20090203125012/http://www.mozillabrasil.org:80/&quot;&gt;MozBr&lt;/a&gt;, a &lt;a rel=&quot;external&quot; href=&quot;http://www.griebeler.com/&quot;&gt;Bruna Griebeler&lt;/a&gt;, o &lt;a rel=&quot;external&quot; href=&quot;http://www.guanabara.info&quot;&gt;Gustavo Guanabara&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;http://www.akitaonrails.com&quot;&gt;Fabio Akita&lt;/a&gt; e
 outros.&lt;/p&gt;
 &lt;p&gt;Para quem quiser ver as &lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/FISL11#&quot;&gt;fotos que eu tirei por lá é só ver no meu
 picasa&lt;/a&gt;. ;)&lt;/p&gt;
@@ -1146,7 +1146,7 @@ todas as linguagens de programação estão permitidas, não somente hacks
 web eram permitidos, o que deixou a criatividade ir longe. :D&lt;/p&gt;
 &lt;h4 id=&quot;equipe-e-ideia&quot;&gt;Equipe e idéia&lt;/h4&gt;
 &lt;p&gt;Participei do evento juntamente com uma equipe que formamos no
-&lt;a rel=&quot;external&quot; href=&quot;https://www.ikwa.com.br&quot;&gt;Ikwa&lt;/a&gt;, e chamamos a equipe de SleepyProgrammers.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100323190353/http://www.ikwa.com.br:80/&quot;&gt;Ikwa&lt;/a&gt;, e chamamos a equipe de SleepyProgrammers.&lt;/p&gt;
 &lt;p&gt;Nossa idéia era fazer um site para marcar rolês fotográficos, e
 utilizaríamos para isso as API&#39;s do Flickr, Meme, Weather e Maps.&lt;/p&gt;
 &lt;p&gt;Ao chegar no evento e ver a palestra sobre YQL nós já percebemos que
@@ -1154,9 +1154,9 @@ não seria necessário aprender a usar essas várias API&#39;s e apenas
 precisávamos aprender a usar o YQL e saber quais informações
 poderíamos retornar de qual serviço. :)&lt;/p&gt;
 &lt;h4 id=&quot;metodologia-e-projeto&quot;&gt;Metodologia e projeto&lt;/h4&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/openhack.jpg&quot; title=&quot;Equipe do openhack&quot;&gt;&lt;img src=&quot;/images/posts/openhack.jpg&quot; alt=&quot;Foto da equipe do Openhack&quot; title=&quot;Equipe do Openhack&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/openhack.jpg&quot; title=&quot;Equipe do openhack&quot;&gt;&lt;img src=&quot;/images/posts/openhack.jpg&quot; alt=&quot;Foto da equipe do Openhack&quot; title=&quot;Equipe do Openhack&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Como já estamos acostumados a utilizar Scrum no
-&lt;a rel=&quot;external&quot; href=&quot;https://www.ikwa.com.br&quot;&gt;Ikwa&lt;/a&gt; nós resolvemos fazer o mesmo para o nosso
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100323190353/http://www.ikwa.com.br:80/&quot;&gt;Ikwa&lt;/a&gt; nós resolvemos fazer o mesmo para o nosso
 projetinho. Começamos com uma planning meeting logo na primeira hora
 para poder dar uma estimada no que pretendíamos fazer, e logo depois
 dividir as tarefas entre os membros da equipe.  Mais ou menos de 2 em
@@ -1169,22 +1169,22 @@ funcionando até mais ou menos as 9 da noite.&lt;/p&gt;
 &lt;h4 id=&quot;os-problemas&quot;&gt;Os problemas&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;Já percebemos que a nossa busca não estava retornando exatamente o que gostaríamos de receber, mas deixamos para dar uma refinada nisso no final do tempo, para não ficar muito tempo presos nisso.&lt;/li&gt;
-&lt;li&gt;Tivemos um programador a menos (&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;) que infelizmente estava usando Windows (acreditem se quiser) por que o netbook que ele comprou (exatamente para evitar ter que usar windows no notebook velho que ele tinha) não chegou a tempo do evento. Muitas das coisas que são simples de se instalar/fazer em um &quot;Unix like&quot; são uma grande dor de cabeça para se fazer no Windows, portanto o @_bojak teve tantos problemas que chegou uma hora que desistiu de colocar a mão em código.&lt;/li&gt;
+&lt;li&gt;Tivemos um programador a menos (&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;) que infelizmente estava usando Windows (acreditem se quiser) por que o netbook que ele comprou (exatamente para evitar ter que usar windows no notebook velho que ele tinha) não chegou a tempo do evento. Muitas das coisas que são simples de se instalar/fazer em um &quot;Unix like&quot; são uma grande dor de cabeça para se fazer no Windows, portanto o @_bojak teve tantos problemas que chegou uma hora que desistiu de colocar a mão em código.&lt;/li&gt;
 &lt;li&gt;Algum descuidado da equipe criou a pasta &quot;Views&quot; no famigerado Textmate (escrevi uma gracinha aqui e apaguei para não gerar flame de textmate), e assim bugou a aplicação na minha maquina Linux, e me deixou um tempinho procurando qual era o problema. #fail&lt;/li&gt;
 &lt;li&gt;O Heroku não colaborou para funcionar utilizando o bundler, e depois de muito tempo tentando nós abandonamos o bundler e utilizamos oldstyle mesmo.&lt;/li&gt;
-&lt;li&gt;O nosso outro programador (&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;) saiu (já tinha avisado que sairia) dizendo que voltaria e simplesmente deixou a equipe na mão (tem seus argumentos, mas essa é minha opinião...)&lt;/li&gt;
+&lt;li&gt;O nosso outro programador (&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;) saiu (já tinha avisado que sairia) dizendo que voltaria e simplesmente deixou a equipe na mão (tem seus argumentos, mas essa é minha opinião...)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id=&quot;o-fail-do-projeto&quot;&gt;O fail do projeto&lt;/h4&gt;
 &lt;p&gt;Depois desse monte de problemas eu já estava desmotivado com o projeto
 e comecei a ficar com bastante sono, portanto tirei umas 3 horas para
 dormir (fora o tempo que dormi na mesa), enquanto só o
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt; ficou trabalhando motivadão
-(usando o computador do &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/rafaeltimbo&quot;&gt;@rafaeltimbo&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt; ficou trabalhando motivadão
+(usando o computador do &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/rafaeltimbo&quot;&gt;@rafaeltimbo&lt;/a&gt;
 que tambem estava dormindo :P).&lt;/p&gt;
 &lt;p&gt;Logo pela manhã sabendo que um programador tinha arregado
-(&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;), um estava
+(&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/jorge_silveira&quot;&gt;@jorge_silveira&lt;/a&gt;), um estava
 impossibilitado de trabalhar com seu próprio computador
-(&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;) e nossa busca não estava
+(&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;) e nossa busca não estava
 retornando coisas legais para continuar, nós decidimos que esse
 projeto ficaria para depois do Open Hack Day.&lt;/p&gt;
 &lt;p&gt;No fim das contas fizemos uma retrospectiva bem legal, onde vimos
@@ -1226,13 +1226,13 @@ chegasse falando de coisas básicas demais a palestra seria um saco.  A
 minha solução para isso foi preparar os slides de uma forma que eu
 conseguisse falar mais ou menos de determinados assuntos baseado no
 conhecimento do pessoal. Os slides que saíram foram esses:&lt;/p&gt;
-&lt;iframe src=&quot;//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Quando perguntei para o pessoal quem já utilizava, quem nunca abriu
 (ou não conseguiu sair...heheh) e que usa como editor principal, eu
 descobri que estava equilibrado. Portanto segui uma linha mais comum.&lt;/p&gt;
 &lt;p&gt;Tive a sorte do &lt;a rel=&quot;external&quot; href=&quot;http://www.agaelebe.com.br&quot;&gt;agaelebe&lt;/a&gt; gravar (valeu
 Hugo!), e portanto temos o vídeo tambem:&lt;/p&gt;
-&lt;iframe width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/uhYqwZh61yQ&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; width=&quot;420&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/uhYqwZh61yQ&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Qualquer dúvida, comentário ou sugestão é só postar aqui! :)&lt;/p&gt;
 </description>
       </item>
@@ -1337,7 +1337,7 @@ shows que vou, nesse caso o do Metallica!&lt;/p&gt;
 &lt;p&gt;Há muito tempo queria que o Metallica viesse para o Brasil, e no ano
 passado que tiveram vários shows bons (ACDC, Motorhead, Megadeth, Iron
 Maiden e etc) fiquei sabendo que eles viriam ao Brasil e já antecipei
-a compra do ingresso com a ajuda do meu amigo &lt;a rel=&quot;external&quot; href=&quot;http://blog.brunoassis.org/&quot;&gt;Bruno
+a compra do ingresso com a ajuda do meu amigo &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100522042750/http://blog.brunoassis.org:80/&quot;&gt;Bruno
 Assis&lt;/a&gt; que é cliente do CityBank.&lt;/p&gt;
 &lt;p&gt;Em semana de Campus Party já me preparei para ir para o show, mas o
 cabeção aqui esqueceu a carteirinha de estudante em casa na carteira
@@ -1420,7 +1420,7 @@ Se tiver a chance de ir...Vá! :D&lt;/p&gt;
           <author>Unknown</author>
           <link>https://pothix.com/devinsampa/</link>
           <guid>https://pothix.com/devinsampa/</guid>
-          <description xml:base="https://pothix.com/devinsampa/">&lt;p&gt;&lt;a href=&quot;/images/posts/dev_in_sampa.jpg&quot;&gt;&lt;img src=&quot;/images/posts/dev_in_sampa.jpg&quot; alt=&quot;Imagem com o logo do DevInSampa&quot; title=&quot;Logo do DevInSampa&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+          <description xml:base="https://pothix.com/devinsampa/">&lt;p&gt;&lt;a href=&quot;/images/posts/dev_in_sampa.jpg&quot;&gt;&lt;img src=&quot;/images/posts/dev_in_sampa.jpg&quot; alt=&quot;Imagem com o logo do DevInSampa&quot; title=&quot;Logo do DevInSampa&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Nesse sábado, dia 28/11/2009 aconteceu aqui em São Paulo (obviamente!
 :P ) o Dev In Sampa! Um evento para desenvolvedores em geral, sem foco
 em uma determinada linguagem de programação, ou seja, um evento bem
@@ -1428,9 +1428,9 @@ legal e pragmatico! :D&lt;/p&gt;
 &lt;p&gt;Perdi um pouco a hora, portanto não assisti o começo da palestra do
 José Valim, que por sinal é um assunto que muito me interessa,
 portanto recorri aos vídeos do
-&lt;a rel=&quot;external&quot; title=&quot;Hugo Borges&quot; href=&quot;http://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt; para assistir o
+&lt;a rel=&quot;external&quot; title=&quot;Hugo Borges&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt; para assistir o
 comecinho. Para quem quiser ver os vídeos confira no
-&lt;a rel=&quot;external&quot; title=&quot;Blip Tv do agaelebe&quot; href=&quot;http://agaelebe.blip.tv/&quot;&gt;blip.tv do agaelebe&lt;/a&gt;.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Blip Tv do agaelebe&quot; href=&quot;https://web.archive.org/web/20091118002834/http://agaelebe.blip.tv/&quot;&gt;blip.tv do agaelebe&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Agora vamos para  a programação e meus comentários:&lt;/p&gt;
 &lt;h4 id=&quot;jose-valim-topicos-de-machine-learning-classificacao-de-textos&quot;&gt;José Valim - Tópicos de machine learning: classificação de textos&lt;/h4&gt;
 &lt;p&gt;Como disse no começo do post, eu &lt;span&gt;perd&lt;/span&gt;i o começo da
@@ -1439,12 +1439,12 @@ palestra do Jose Valim por que eu me atrasei
 foi muito boa, e abordou um dos tipos de tema que eu gosto, machine
 learning é bem interessante! Essa é uma das coisas que eu pretendo
 estudar só por diversão, por que parece ser bem legal.  O
-&lt;a rel=&quot;external&quot; title=&quot;José Valim&quot; href=&quot;http://twitter.com/josevalim&quot;&gt;@josevalim&lt;/a&gt; fez sua tese
+&lt;a rel=&quot;external&quot; title=&quot;José Valim&quot; href=&quot;https://twitter.com/josevalim&quot;&gt;@josevalim&lt;/a&gt; fez sua tese
 sobre classificação de textos, portanto conhece bem do assunto e foi
 muito interessante ver as pesquisas dele consolidadas e simplificadas
 em uma apresentação. :)&lt;/p&gt;
 &lt;h4 id=&quot;rodrigo-yoshima-design-de-software-as-tecnicas-esquecidas&quot;&gt;Rodrigo Yoshima - Design de Software: As técnicas esquecidas...&lt;/h4&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Rodrigo Yoshima&quot; href=&quot;http://twitter.com/rodrigoy&quot;&gt;@rodrigoy&lt;/a&gt; fez uma palestra bem legal comentando sobre várias técnicas esquecidas sobre design de software, e muitos programadores que assistiram essa palestra devem ter se visto em várias situações por ele citadas ( eu fui um deles em alguns pontos ). Algumas das coisas citadas foram:&lt;/p&gt;
+&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Rodrigo Yoshima&quot; href=&quot;https://twitter.com/rodrigoy&quot;&gt;@rodrigoy&lt;/a&gt; fez uma palestra bem legal comentando sobre várias técnicas esquecidas sobre design de software, e muitos programadores que assistiram essa palestra devem ter se visto em várias situações por ele citadas ( eu fui um deles em alguns pontos ). Algumas das coisas citadas foram:&lt;/p&gt;
 &lt;h5 id=&quot;design-incremental&quot;&gt;Design incremental&lt;/h5&gt;
 &lt;p&gt;Nunca pense naquela história de &quot;Preciso do pedido para poder fazer a
 tela de cadastro&quot; sempre comece por aquilo que agrega mais valor.
@@ -1464,21 +1464,21 @@ dicas interessantes que ele dá.&lt;/p&gt;
 &lt;p&gt;Primeiro &lt;strong&gt;Coffee break&lt;/strong&gt; para encontrar os amigos e bater papo! Tinha
 bastante gente do Guru-sp por lá (
 &lt;a rel=&quot;external&quot; title=&quot;Ricardo
-Almeida&quot; href=&quot;http://twitter.com/almeidaricardo&quot;&gt;@almeidaricardo&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Ricardo Yasuda&quot; href=&quot;http://twitter.com/shadow11&quot;&gt;@shadow&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa&quot; href=&quot;http://twitter.com/rafaelrosafu&quot;&gt;@rafaelrosafu&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Thiago Scalone&quot; href=&quot;http://twitter.com/scalone&quot;&gt;@scalone&lt;/a&gt;,
+Almeida&quot; href=&quot;https://twitter.com/almeidaricardo&quot;&gt;@almeidaricardo&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Ricardo Yasuda&quot; href=&quot;https://twitter.com/shadow11&quot;&gt;@shadow&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa&quot; href=&quot;https://twitter.com/rafaelrosafu&quot;&gt;@rafaelrosafu&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; title=&quot;Thiago Scalone&quot; href=&quot;https://twitter.com/scalone&quot;&gt;@scalone&lt;/a&gt;,
 &lt;a rel=&quot;external&quot; title=&quot;bbcoimbra é o caramba! Esse
-é o sceadugenga&quot; href=&quot;http://twitter.com/bbcoimbra&quot;&gt;@bbcoimbra&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Nelson&quot; href=&quot;http://twitter.com/nelsonmhjr&quot;&gt;@nelsonmhjr&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Altair&quot; href=&quot;http://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Cassio Marques&quot; href=&quot;http://twitter.com/cassiomarques&quot;&gt;@cassiomarques&lt;/a&gt;,
+é o sceadugenga&quot; href=&quot;https://twitter.com/bbcoimbra&quot;&gt;@bbcoimbra&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Nelson&quot; href=&quot;http://twitter.com/nelsonmhjr&quot;&gt;@nelsonmhjr&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Altair&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; title=&quot;Cassio Marques&quot; href=&quot;https://twitter.com/cassiomarques&quot;&gt;@cassiomarques&lt;/a&gt;,
 &lt;a rel=&quot;external&quot; title=&quot;Diego Carrion&quot; href=&quot;http://twitter.com/dcreq&quot;&gt;@dcreq&lt;/a&gt; e mais um monte de
 gente! ), foi legal para bater um papo com os conhecidos. :D&lt;/p&gt;
 &lt;p&gt;Só para constar, o Ronaldp Ferraz
-(&lt;a rel=&quot;external&quot; title=&quot;Ronaldo Ferraz&quot; href=&quot;http://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;) veio falar
+(&lt;a rel=&quot;external&quot; title=&quot;Ronaldo Ferraz&quot; href=&quot;https://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;) veio falar
 comigo sem crachá e sem cavanhaque, e eu obviamente não conheci, tinha
 que se apresentar formalmente ( ou seja, com cavanhaque! O
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/tinogomes&quot;&gt;@tinogomes&lt;/a&gt; já aprendeu! haha ). :P&lt;/p&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/tinogomes&quot;&gt;@tinogomes&lt;/a&gt; já aprendeu! haha ). :P&lt;/p&gt;
 &lt;h4 id=&quot;ronaldo-ferraz-criando-sua-propria-linguagem-de-programacao&quot;&gt;Ronaldo Ferraz - Criando sua própria linguagem de programação&lt;/h4&gt;
-&lt;p&gt;Palestra muito boa do &lt;a rel=&quot;external&quot; title=&quot;Ronaldo Ferraz&quot; href=&quot;http://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;! :D&lt;/p&gt;
+&lt;p&gt;Palestra muito boa do &lt;a rel=&quot;external&quot; title=&quot;Ronaldo Ferraz&quot; href=&quot;https://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;! :D&lt;/p&gt;
 &lt;p&gt;O assunto foi bem denso, mas bem interessante, ele mostrou alguns
 conceitos e informações interessantes sobre como criar e brincar com a
 sua própria linguagem de programação de uma maneira não tão difícil
@@ -1532,8 +1532,8 @@ foram necessárias.&lt;/p&gt;
 &lt;h4 id=&quot;coffee-break&quot;&gt;Coffee-break&lt;/h4&gt;
 &lt;p&gt;Agora sim um coffee break que deu um tempinho para conversar com uma
 outra galerinha como o &lt;a rel=&quot;external&quot; title=&quot;Ronaldo
-Ferraz&quot; href=&quot;http://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;, a &lt;a rel=&quot;external&quot; title=&quot;Thais Camilo&quot; href=&quot;http://twitter.com/narwen&quot;&gt;@narwen&lt;/a&gt;, o
-&lt;a rel=&quot;external&quot; title=&quot;Fabio Kung&quot; href=&quot;http://twitter.com/fabiokung&quot;&gt;@fabiokung&lt;/a&gt; e mais outra
+Ferraz&quot; href=&quot;https://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;, a &lt;a rel=&quot;external&quot; title=&quot;Thais Camilo&quot; href=&quot;https://twitter.com/narwen&quot;&gt;@narwen&lt;/a&gt;, o
+&lt;a rel=&quot;external&quot; title=&quot;Fabio Kung&quot; href=&quot;https://twitter.com/fabiokung&quot;&gt;@fabiokung&lt;/a&gt; e mais outra
 galera.&lt;/p&gt;
 &lt;h4 id=&quot;ricardo-almeida-buscas-poderosas-com-solr&quot;&gt;Ricardo Almeida - Buscas poderosas com Solr&lt;/h4&gt;
 &lt;p&gt;Estava curioso desde o ultimo post do &lt;a rel=&quot;external&quot; title=&quot;Diego Carrion&quot; href=&quot;http://twitter.com/dcreq&quot;&gt;@dcrec&lt;/a&gt; sobre o Solr, e a palestra do Ricardo foi o ponto para tirar as minhas dúvidas.
@@ -1580,19 +1580,19 @@ deles:&lt;/p&gt;
 &lt;li&gt;Os caras já estão bem velhinhos! Assim como o Ozzy que eu fui e já pensava que podia ser a ultima vez :P&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;O show foi no estádio do Morumbi:
-&lt;a href=&quot;/images/posts/show_acdc_morumbi.jpg&quot;&gt;&lt;img src=&quot;/images/posts/show_acdc_morumbi.jpg&quot; alt=&quot;Foto do estadio do morumbi visto de fora&quot; title=&quot;Estadio do Morumbi&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;a href=&quot;/images/posts/show_acdc_morumbi.jpg&quot;&gt;&lt;img src=&quot;/images/posts/show_acdc_morumbi.jpg&quot; alt=&quot;Foto do estadio do morumbi visto de fora&quot; title=&quot;Estadio do Morumbi&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Por sorte consegui chegar relativamente cedo ( 17:00 ) e peguei um
 &lt;em&gt;estacionamento&lt;/em&gt; razoável ( na casa de alguem que fatura
 com isso ) e um lugar razoável na arquibancada (infelizmente nesse
 show eu não fui de pista):&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/show_acdc_pista.jpg&quot;&gt;&lt;img src=&quot;/images/posts/show_acdc_pista.jpg&quot; alt=&quot;Foto da pista do estádio do Morumbi visto da arquibancada&quot; title=&quot;Pista do estadio do Morumbi&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/show_acdc_pista.jpg&quot;&gt;&lt;img src=&quot;/images/posts/show_acdc_pista.jpg&quot; alt=&quot;Foto da pista do estádio do Morumbi visto da arquibancada&quot; title=&quot;Pista do estadio do Morumbi&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;O tempo castigou e tivemos a oportunidade de cantar bastante
 Thunderstruck ( a cada relampago começava um: &quot;Thuuuuun der!!&quot;
 ). Recebi uma bela de uma chuva enquanto estava na fila para entrar e
 outra enquanto esperávamos o show de abertura. Nesse meio tempo eu vi
 uma ligeira vantagem de ter ido de moto, por que eu estava com a minha
 capa de chuva na mochila e utilizei-a. :D&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/show_acdc_clima.jpg&quot;&gt;&lt;img src=&quot;/images/posts/show_acdc_clima.jpg&quot; alt=&quot;Foto do céu com o sol passando entre as nuvens&quot; title=&quot;Clima durante o show&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/posts/show_acdc_clima.jpg&quot;&gt;&lt;img src=&quot;/images/posts/show_acdc_clima.jpg&quot; alt=&quot;Foto do céu com o sol passando entre as nuvens&quot; title=&quot;Clima durante o show&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Enfim! Agora vamos ao show. (infelizmente as únicas fotos que eu
 tirei que ficaram razoáveis foram antes do show, as outras não dá para
 ver nada :P)&lt;/p&gt;
@@ -1685,10 +1685,10 @@ incluídos índices e outras coisas bem interessantes.&lt;/p&gt;
 que ajuda a lidar com um dos grandes gargalos de aplicações, que é
 quando se tem que trabalhar com grandes listas de e-mails.&lt;/p&gt;
 &lt;p&gt;Para saber os outros assuntos que o Greg falou é só ver no blog do
-EnvyLabs: &lt;a rel=&quot;external&quot; href=&quot;http://blog.envylabs.com/summit&quot;&gt;http://blog.envylabs.com/summit&lt;/a&gt;&lt;/p&gt;
+EnvyLabs: &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20091016235103/http://blog.envylabs.com:80/summit/&quot;&gt;http://blog.envylabs.com/summit&lt;/a&gt;&lt;/p&gt;
 &lt;h4 id=&quot;carlos-brando-como-o-rails-funciona-por-dentro&quot;&gt;Carlos Brando – Como o Rails funciona por dentro&lt;/h4&gt;
 &lt;p&gt;Agora começa o problema por que temos que escolher uma palestra e eu
-fiquei em dúvida entre a palestra do Ilya Grigorick e a do &lt;a rel=&quot;external&quot; title=&quot;Carlos Brando&quot; href=&quot;http://twitter.com/carlosbrando&quot;&gt;Carlos
+fiquei em dúvida entre a palestra do Ilya Grigorick e a do &lt;a rel=&quot;external&quot; title=&quot;Carlos Brando&quot; href=&quot;https://twitter.com/carlosbrando&quot;&gt;Carlos
 Brando&lt;/a&gt;, mas no fim das contas resolvi
 assistir a do Carlos.&lt;/p&gt;
 &lt;p&gt;O Carlos Brando falou sobre como o Rails funciona por dentro, usando a
@@ -1719,7 +1719,7 @@ ajudar nas tarefas dos plugins a partir de agora.&lt;/p&gt;
 ele queria. :)&lt;/p&gt;
 &lt;h4 id=&quot;david-chelimsky-rspec-e-cucumber-alem-do-basico&quot;&gt;David Chelimsky – RSpec e Cucumber alem do básico&lt;/h4&gt;
 &lt;p&gt;A palestra do chelimsky foi sobre o uso do &lt;a rel=&quot;external&quot; href=&quot;http://rspec.info/&quot;&gt;RSpec&lt;/a&gt;
-e do &lt;a rel=&quot;external&quot; href=&quot;http://cukes.info/&quot;&gt;Cucumber&lt;/a&gt;, que na minha opinião foi bem
+e do &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20091025075958/http://cukes.info/&quot;&gt;Cucumber&lt;/a&gt;, que na minha opinião foi bem
 similar a palestra do ano passado, mas mesmo assim mostrou algumas
 boas práticas sobre RSpec que foram interessantes.&lt;/p&gt;
 &lt;p&gt;Eu ainda tive a chance de conversar com o Chelimsky no final da palestra
@@ -1763,17 +1763,17 @@ da desconferência. 😀&lt;/p&gt;
 &lt;h4 id=&quot;manha-do-primeiro-dia&quot;&gt;Manhã do primeiro dia&lt;/h4&gt;
 &lt;p&gt;Agora vem a parte triste…Não pude estar no evento no segundo dia de
 manhã.  :(&lt;/p&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;http://ikwa.com.br&quot;&gt;ikwa&lt;/a&gt; não liberou todos os programadores para ficar
+&lt;p&gt;O &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100105221312/http://www.ikwa.com.br/&quot;&gt;ikwa&lt;/a&gt; não liberou todos os programadores para ficar
 lá em tempo integral, portanto fizemos um revezamento, e para mim
 ficou o segundo dia de manhã.&lt;/p&gt;
 &lt;p&gt;Perdi duas palestras que eu gostaria muito de assistir. A primeira é do
-&lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/cv&quot;&gt;Carlos Vilela&lt;/a&gt; que falou sobre o uso do Ruby na ThoughtWorks e a
+&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/cv&quot;&gt;Carlos Vilela&lt;/a&gt; que falou sobre o uso do Ruby na ThoughtWorks e a
 segunda é do &lt;a rel=&quot;external&quot; title=&quot;Simples Ideias - Por Nando Vieira&quot; href=&quot;http://simplesideias.com.br/&quot;&gt;Nando Vieira&lt;/a&gt; que estava falando do Ruby 1.9.&lt;/p&gt;
 &lt;p&gt;Uma coisa que me animou um pouco foi saber que as palestras eram
 simultâneas, portanto eu ia perder uma de qualquer jeito.&lt;/p&gt;
 &lt;h4 id=&quot;marcos-tapajos-couchdb-no-rails&quot;&gt;Marcos Tapajós – CouchDB no Rails&lt;/h4&gt;
 &lt;p&gt;Como não pude estar no evento no segundo dia de manhã eu já cheguei
-direto para a palestra do &lt;a rel=&quot;external&quot; title=&quot;Tapajós na improve-it&quot; href=&quot;http://improveit.com.br/empresa/tapajos&quot;&gt;Tapajós&lt;/a&gt; sobre CouchDB, que por sinal foi bem
+direto para a palestra do &lt;a rel=&quot;external&quot; title=&quot;Tapajós na improve-it&quot; href=&quot;https://web.archive.org/web/20090803061534/http://www.improveit.com.br:80/empresa/tapajos&quot;&gt;Tapajós&lt;/a&gt; sobre CouchDB, que por sinal foi bem
 interessante! O Tapajós mostrou um pouco de como é trabalhar com CouchDB
 e como deve ser a mudança de paradigma da saída de um banco relacional
 para ir para um banco orientado a documentos.&lt;/p&gt;
@@ -1781,7 +1781,7 @@ para ir para um banco orientado a documentos.&lt;/p&gt;
 Overview do couchDB e depois abrir para perguntas para tirar as dúvidas
 do pessoal, e na minha opinião ficou muito bom! 😀&lt;/p&gt;
 &lt;h4 id=&quot;bruno-miranda-rails-nao-escala&quot;&gt;Bruno Miranda – Rails não escala&lt;/h4&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Twitter do Bruno Miranda&quot; href=&quot;http://twitter.com/brupm&quot;&gt;Bruno Miranda&lt;/a&gt; apresentou “juntamente” com o Jason Seifer
+&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Twitter do Bruno Miranda&quot; href=&quot;https://twitter.com/brupm&quot;&gt;Bruno Miranda&lt;/a&gt; apresentou “juntamente” com o Jason Seifer
 (infelizmente o &lt;a rel=&quot;external&quot; title=&quot;Jason Seifer&quot; href=&quot;http://jasonseifer.com/&quot;&gt;Jason Seifer&lt;/a&gt; não pode estar no railssummit por
 problemas com a viagem, portanto apenas enviou vídeos da parte que ele
 ia falar) sobre “Rails não escala”, falando sobre a aplicação que está
@@ -1830,10 +1830,10 @@ que ficava do lado desse e lotamos o lugar 😛&lt;/p&gt;
 &lt;p&gt;Como o bar era pequeno para a quantidade de pessoas, as coisas demoravam
 um pouco para chegar, mas nada que uma boa conversa não pudesse ajudar
 você a relevar isso. A mesa era gigante, mas as pessoas que a voz
-alcançava eram: &lt;a rel=&quot;external&quot; title=&quot;Carlos Brando&quot; href=&quot;http://twitter.com/carlosbrando&quot;&gt;Carlos Brando&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Rafael&quot; href=&quot;http://twitter.com/r4f4e1&quot;&gt;r4f4e1&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Vinicius Baggio&quot; href=&quot;http://twitter.com/vinibaggio&quot;&gt;Vinícius Baggio&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Ricardo Yasuda&quot; href=&quot;http://twitter.com/shadow11&quot;&gt;Shadow&lt;/a&gt; e
-&lt;a rel=&quot;external&quot; title=&quot;Hugo Borges&quot; href=&quot;http://twitter.com/agaelebe&quot;&gt;Agaelebe&lt;/a&gt;.&lt;/p&gt;
+alcançava eram: &lt;a rel=&quot;external&quot; title=&quot;Carlos Brando&quot; href=&quot;https://twitter.com/carlosbrando&quot;&gt;Carlos Brando&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Rafael&quot; href=&quot;https://twitter.com/r4f4e1&quot;&gt;r4f4e1&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Vinicius Baggio&quot; href=&quot;https://twitter.com/vinibaggio&quot;&gt;Vinícius Baggio&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Ricardo Yasuda&quot; href=&quot;https://twitter.com/shadow11&quot;&gt;Shadow&lt;/a&gt; e
+&lt;a rel=&quot;external&quot; title=&quot;Hugo Borges&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;Agaelebe&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Batemos papo por um bom tempo, com participação de mais uma galera (
-&lt;a rel=&quot;external&quot; href=&quot;http://akitaonrails.com&quot;&gt;Akita&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa Fu&quot; href=&quot;http://rafaelrosafu.com/&quot;&gt;Rafael Rosa&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Thiago Scalone&quot; href=&quot;http://twitter.com/scalone&quot;&gt;Thiago Scalone&lt;/a&gt; …. ), e acabei saindo de lá
+&lt;a rel=&quot;external&quot; href=&quot;http://akitaonrails.com&quot;&gt;Akita&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa Fu&quot; href=&quot;http://rafaelrosafu.com/&quot;&gt;Rafael Rosa&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Thiago Scalone&quot; href=&quot;https://twitter.com/scalone&quot;&gt;Thiago Scalone&lt;/a&gt; …. ), e acabei saindo de lá
 mais de 00:00.&lt;/p&gt;
 &lt;p&gt;Aqui chega o fim do evento e o que fica são os bons momentos passados
 por lá, o conhecimento adquirido e a vontade de participar novamente no
@@ -1841,939 +1841,6 @@ ano que vem! Parabens aos organizadores ( e patrocinadores! ) do evento,
 por que ficou ótimo!&lt;/p&gt;
 &lt;p&gt;Se quiser ver as fotos que eu tirei no evento veja &lt;a rel=&quot;external&quot; title=&quot;Album do Rails Summit no Picasa&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20091013RailsSummit?feat=directlink&quot;&gt;o album no meu
 picasaweb&lt;/a&gt;.&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Encontro de numero 5 do Guru-sp</title>
-          <pubDate>Tue, 21 Jul 2009 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/gurusp-meetup5/</link>
-          <guid>https://pothix.com/gurusp-meetup5/</guid>
-          <description xml:base="https://pothix.com/gurusp-meetup5/">&lt;p&gt;&lt;a href=&quot;/images/posts/5_encontro_guru.jpg&quot;&gt;&lt;img src=&quot;/images/posts/5_encontro_guru.jpg&quot; alt=&quot;Foto do pessoal reunido com seus notebooks no encontro&quot; title=&quot;Quinto encontro do Guru-sp&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Nesse sábado aconteceu o
-&lt;a rel=&quot;external&quot; title=&quot;Quinto encontro do Guru-sp&quot; href=&quot;http://guru-sp.com/index.php/Quinto_Encontro&quot;&gt;quinto encontro do Guru-sp&lt;/a&gt;! :)&lt;/p&gt;
-&lt;p&gt;O encontro estava marcado para as 10 da manhã com uma seção para
-iniciantes e começou as 10:30 ( sempre atrasa um pouquinho né? hehe ),
-já com um bate papo legal coordenado pelo
-&lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa&quot; href=&quot;http://www.rafaelrosafu.com&quot;&gt;@rafaelrosafu&lt;/a&gt; após uma
-breve apresentação de todos os participantes.&lt;/p&gt;
-&lt;h4 id=&quot;rails-para-iniciantes&quot;&gt;Rails para iniciantes&lt;/h4&gt;
-&lt;p&gt;Nessa primeira seção tiveram muitas conversas interessantes sobre
-algumas filosofias Rails, como:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;Don&#39;t Repeat Yourself&quot; href=&quot;http://en.wikipedia.org/wiki/Don%27t_repeat_yourself&quot;&gt;DRY&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;REST&quot; href=&quot;http://pt.wikipedia.org/wiki/REST&quot;&gt;REST&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; title=&quot;TDD&quot; href=&quot;http://en.wikipedia.org/wiki/Test-driven_development&quot;&gt;TDD&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Test all the Fucking Time&lt;/li&gt;
-&lt;li&gt;Skynny Controllers and Fat Models&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;e mais algumas outras coisas bem interessantes que fomentaram uma
-ótima discussão sobre quais os melhores padrões para se seguir quando
-se constrói uma aplicação Rails (sim, falamos tomando como base uma
-aplicação Rails), como utilizar plugins como o
-&lt;a rel=&quot;external&quot; title=&quot;ResourceController on GitHub&quot; href=&quot;http://github.com/giraffesoft/resource_controller/tree/master&quot;&gt;ResourceController&lt;/a&gt;
-(que tem seus prós e contras), manter seus scripts num lugar diferente
-da pasta scripts, que é a pasta padrão para scripts &quot;internos&quot; do
-Rails e tentar centralizar em uma pasta dentro de lib, além de usar
-Rake sempre que possível para essas tarefas ficarem organizadas e de
-fácil acesso.&lt;/p&gt;
-&lt;p&gt;Uma parada rápida para o almoço no Shopping e lá se vão mais de 20
-programadores para comer a bater papo! :)&lt;/p&gt;
-&lt;h4 id=&quot;datamapper&quot;&gt;DataMapper&lt;/h4&gt;
-&lt;p&gt;Após o almoço tivemos a palestra sobre
-&lt;a rel=&quot;external&quot; title=&quot;DataMapper&quot; href=&quot;http://datamapper.org/doku.php&quot;&gt;DataMapper&lt;/a&gt; do
-&lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa&quot; href=&quot;http://www.rafaelrosafu.com&quot;&gt;@rafaelrosafu&lt;/a&gt; (olha ele
-aí novamente!) que explicou muito bem dando várias referências sobre
-o seu blog pessoal e como ele fez para utilizar o DataMapper ao invés
-do Active Record. O Rails é mais difícil de se sair do padrão, mas
-ficará mais simples de se escolher um ORM quando chegarmos ao Rails
-3. Aproveitando o gancho de DataMapper eu falei um pouco de Sinatra
-dando alguns pitacos na condução do Rafael.&lt;/p&gt;
-&lt;h4 id=&quot;git&quot;&gt;Git&lt;/h4&gt;
-&lt;p&gt;Após a palestra de DataMapper passamos para uma palestra de Git com o
-Douglas (qmx), que foi muito interessante e participativa! Pegamos
-uma galera do grupo para fazer um scaffold e commitar no projeto para
-começar a ver coisas diferentes, como merges, rebases, mudanças de
-commit, e algumas outras coisas legais, como usar tags, procurar por
-um código em meio aos commits e outras coisas interessantes! =)&lt;/p&gt;
-&lt;p&gt;Levantamos a idéia de participar do Rails Rumble, aproveitando que o
-Diego Carrion estava conosco e comentou que a GoNow estava
-patrocinando 3 equipes para o evento, mas não conseguimos ter uma
-idéia legal para propor para o concurso.&lt;/p&gt;
-&lt;h4 id=&quot;coding-dojo&quot;&gt;Coding Dojo&lt;/h4&gt;
-&lt;p&gt;&lt;a href=&quot;/images/posts/5_encontro_guru_vinibaggio.jpg&quot;&gt;&lt;img src=&quot;/images/posts/5_encontro_guru_vinibaggio.jpg&quot; alt=&quot;Foto do vinibaggio guiando o código com a galera&quot; title=&quot;Vinibaggio guiando o quinto encontro do Guru-sp&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;E finalmente como ultima coisa do dia tivemos o nosso coding dojo, que
-era uma das coisas que eu mais estava esperando nesse econtro! O
-Vinicius Baggio &quot;se ofereceu&quot; (com um empurrãozinho meu...hahah)
-para ficar com o notebook ligado no datashow e conduzir o código. O
-dojo foi muito divertido com participação de todos da sala, o que
-sempre trazia novas idéias para fazer um código melhor e agregava
-conhecimento para todos. Fizemos TDD para construir umas classes
-simples de usuário. :)&lt;/p&gt;
-&lt;h4 id=&quot;conclusao&quot;&gt;Conclusão&lt;/h4&gt;
-&lt;p&gt;Gostaria de agradecer ao André e o pessoal da Voice Technology por
-todo o apoio ao evento e ao grupo, com local, organização, fotos e
-mais várias outras coisas! Guys you Rock! :D&lt;/p&gt;
-&lt;p&gt;Infelizmente algumas pessoas não puderam aparecer, e outras apareceram
-por pouco tempo (o Marcelo Castellani), por motivos pessoais, mas
-espero que estejam presentes no próximo! :)&lt;/p&gt;
-&lt;p&gt;O evento realmente valeu a pena e aprendi muita coisa por lá, alem de
-conhecer muita gente interessante tambem! Agora é marcar os próximos e
-esperar que o grupo cada vez cresça mais e podemos fortalecer as
-amizades e conhecimentos!&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Encontro de Design e Tecnologia Digital</title>
-          <pubDate>Sun, 26 Apr 2009 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/encontro-designtec/</link>
-          <guid>https://pothix.com/encontro-designtec/</guid>
-          <description xml:base="https://pothix.com/encontro-designtec/">&lt;p&gt;Participei nesse sábado do EDTED (Encontro de Design e Tecnologia
-Digital), e vou postar as minhas impressões sobre o evento, focando
-as palestras que assisti:&lt;/p&gt;
-&lt;h3 id=&quot;cms-s-livres-nao-reinventado-a-roda-no-desenvolvimento-web&quot;&gt;CMS’s livres: não reinventado a roda no desenvolvimento web&lt;/h3&gt;
-&lt;p&gt;A palestra foi conduzida por Paulino Michelazzo da Fábrica Livre, e
-foi uma palestra interessante!&lt;/p&gt;
-&lt;p&gt;O palestrante soube levar bem a palestra, com momentos engraçados (
-várias brincadeiras com Java e Windows, que obviamente não devem ser
-levadas a sério ), e apresentando como é fácil criar uma loja virtual
-utilizando o Joomla. O que achei legal da palestra foi ele não focar
-apenas o Joomla, e sim izer que você não precisa reinventar a roda, e
-pode usar várias ferramentas para isso como o Drupal, Wordpress, e
-obviamente o Joomla, cada um para sua determinada finalidade.&lt;/p&gt;
-&lt;p&gt;Crédito para o palestrante: Falou que uma parte do valor que eles
-conseguem com os projetos eles doam para os softwares livres que eles
-usam, e isso sim é devolver o que você conseguiu gratuitamente!
-Parabens a &lt;a rel=&quot;external&quot; title=&quot;Fabrica Livre&quot; href=&quot;https://www.fabricalivre.com.br&quot;&gt;Fabrica Livre&lt;/a&gt;.&lt;/p&gt;
-&lt;h3 id=&quot;scrum&quot;&gt;Scrum&lt;/h3&gt;
-&lt;p&gt;Encontrei um amigos como o Ricardo
-(Guitarrista do &lt;a rel=&quot;external&quot; title=&quot;Megadriver&quot; href=&quot;http://www.megadriver.com.br&quot;&gt;Megadriver&lt;/a&gt; e programador
-Web ) e fiquei &quot;networkeando&quot; (ou conversando) por um bom tempo sobre
-diversas coisas, portanto acabei chegando na metade da palestra.&lt;/p&gt;
-&lt;p&gt;A palestra foi conduzida por Fabiano Milani, em nome da Caelum, e pelo
-que consegui assistir foi aquele overview geral sobre o Scrum (que eu
-tambem já tinha visto), e teve uma parte de dúvidas bem legal, com
-várias pessoas perguntando como poderia implementar Scrum, ou se
-estava implementando Scrum corretamente, com boas respostas do
-palestrante.&lt;/p&gt;
-&lt;p&gt;Para quem nunca tinha visto uma palestra de Scrum deve ter gostado
-bastante da palestra. :)&lt;/p&gt;
-&lt;h3 id=&quot;seo-search-engine-optimization&quot;&gt;SEO - Search Engine Optimization&lt;/h3&gt;
-&lt;p&gt;Tambem já tinha assistido outras pelestras sobre esse tema, e elas
-geralmente são iguais, portanto para mim não teve muita novidade. De
-modo geral, o palestrante Fabio Ricotta da
-&lt;a rel=&quot;external&quot; title=&quot;Mestre SEO&quot; href=&quot;http://www.mestreseo.com.br/&quot;&gt;Mestre SEO&lt;/a&gt; conduziu bem a
-palestra, deu dicas interessantes sobre como organizar a sua página
-semanticamente, mostrou várias ferramentas úteis para utilização em
-SEO, e várias outras dicas bem interessantes.&lt;/p&gt;
-&lt;p&gt;Uma coisa legal para enfatizar: SEO não é algo que você faz e pronto,
-e sim algo que deve ser mantido e atualizado com o tempo, pois você
-não vai ter sempre alta relevância se você aplicou SEO e ficou bem nas
-buscas, pois isso vai caindo com o tempo, e você precisa continuar
-mantendo isso com boa semântica.&lt;/p&gt;
-&lt;h3 id=&quot;desenvolvimento-web-agil-ferramentas-arquiteturas-e-principios&quot;&gt;Desenvolvimento web ágil: ferramentas, arquiteturas e princípios&lt;/h3&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Twitter do Guilherme Chapiewski&quot; href=&quot;http://twitter.com/gchapiewski&quot;&gt;Guilherme Chapiewski&lt;/a&gt;
-falou sobre muita coisa legal, avaliando linguagens e frameworks como
-Python / Django. Ruby / Rails, Java, PHP / CakePHPe mais outras
-coisas. Foi abordado alguns gostos pessoais e experiência própria do
-Chapiewski sobre as linguagems e frameworks, inclusive algumas
-considerações sobre Rails e Scala (¬¬), mas a abordagem disso foi
-com dicas de como poderia ser resolvido de meios diferentes, com
-problemas que são conhecidos e poderiam ser tratados para ajudar.&lt;/p&gt;
-&lt;p&gt;Ele comentou de 7 métodos que ele usa como um programador ágil:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Soluções a longo prazo&lt;/li&gt;
-&lt;li&gt;Sempre pensar no que pode acontecer futuramente. Ele usou um exemplo bem legal sobre um cara que não documentou um sistema por que não tinha tempo, quando futuramente 3 pessoas perderam cada uma 2 dias para entender o que aquilo fazia...Ou seja no fim das contas foi perdido mais tempo do que ganhado nesse caso.&lt;/li&gt;
-&lt;li&gt;Elimine desperdícios&lt;/li&gt;
-&lt;li&gt;Usar um framework que cria tudo facilmente e você pode portar ele facilmente para outras features&lt;/li&gt;
-&lt;li&gt;Qualidade não é negociável&lt;/li&gt;
-&lt;li&gt;Aqui outro bom exemplo...O médico está limpando o paciente após uma cirurgia e o paciente fala para ele deixar isso por que está atrasado para alguma coisa, e é claro que o médico vai te ignorar  e limpar, por que ele sabe o que é o certo para se fazer, ele não negociaria a qualidade do trabalho por causa do seu tempo.&lt;/li&gt;
-&lt;li&gt;Não esconda os problemas do cliente&lt;/li&gt;
-&lt;li&gt;O cliente é um cara legal e sua solição simplista pode ser o suficiente para ele&lt;/li&gt;
-&lt;li&gt;Use a melhor ferramenta para cada problema&lt;/li&gt;
-&lt;li&gt;E lá vamos com bons exemplo: Um marceneiro não usaria um martelo para cortar uma mesa sendo que ele poderia usar uma serra para isso. Portanto use sempre o mais adequado para cada situação&lt;/li&gt;
-&lt;li&gt;Documente menos e simplifique mais&lt;/li&gt;
-&lt;li&gt;Foi mostrado um bom exemplo de código, que você olhava e intuitivamente sabia o que ele fazia.&lt;/li&gt;
-&lt;li&gt;Reflita sempre sobre o que você faz e melhore comtinuamente&lt;/li&gt;
-&lt;li&gt;Não fique apertando parafuso para sempre, sempre renove seus conhecimentos.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Os argumentos do Chapiewski sobre Java ser o novo COBOL é bem
-interessante! Ele diz que o JAVA antigamente tinha ótimos motivos para
-ser adotado, e assim muitas empresas começaram a utilizar, e
-atualmente temos sistemas monstros desenvolvidos e vários
-programadores programando em Java, portanto para sair da linguagem não
-vai ser tão fácil assim, e foi isso que aconteceu com o COBOL. O
-Chapiewski falou que só usa Java hoje em dia se tiver um sistema que é
-obrigado a integrar com Java, por que ele não ve um bom motivo para
-usar Java, sendo que ele pode usar coisas que ele considera melhor e
-com mais benefícios.&lt;/p&gt;
-&lt;h3 id=&quot;the-rails-way-como-ruby-on-rails-pode-te-tornar-um-programador-pior&quot;&gt;The Rails Way - Como Ruby on Rails pode te tornar um programador pior&lt;/h3&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Blog do Carlos Brando&quot; href=&quot;http://nomedojogo.com&quot;&gt;Carlos Brando&lt;/a&gt; falou
-e muito bem sobre o Ruby! Falou muita coisa que eu tinha vontade de
-dizer sobre Ruby != Rails utilizando um exemplo de miojo e
-macarronada, como seu o miojo fosse o framework para o suposto
-cozinheiro! :D&lt;/p&gt;
-&lt;p&gt;Vários exemplos com código para mostrar como o Ruby é parecido com a
-nossa lingua, e não com a lingua do computador, inclusive usando uns
-exemplos simplificados do Why. Teve alguns exemplos de metaprogramação
-para saciar a vontade de quem já conhece um pouquinho de Ruby tambem!
-:)&lt;/p&gt;
-&lt;p&gt;Gostei bastante da ideia da palestra e o por que de você se tornar um
-programador pior ( você saindo de uma outra linuguagem que você se
-considerava bom, para uma outra coisa que você não sabe nada ), e
-ainda mais mostrando os facilitadores dos frameworks que ajudam você,
-mas abstrai um pouco da sua felicidade em desenvolver um pouquinho
-mais low. :P&lt;/p&gt;
-&lt;h3 id=&quot;mercado-de-trabalho-em-ti&quot;&gt;Mercado de trabalho em TI&lt;/h3&gt;
-&lt;p&gt;Foi uma &quot;mesa redonda&quot; com todos os palestrantes, discutindo sobre
-assuntos sugeridos pelo pessoal que estava assistindo o evento. Foi
-discutido sobre os valores de trabalho no mercado, apoio as
-universidades pelo governo, scrum, software livre e outras coisas.&lt;/p&gt;
-&lt;h3 id=&quot;consideracoes-finais&quot;&gt;Considerações finais&lt;/h3&gt;
-&lt;p&gt;Gostei bastante do evento, consegui conversar várias pessoas legais
-por lá, como o &lt;a rel=&quot;external&quot; href=&quot;http://twitter.com/KaueLinden&quot;&gt;Caue Linden&lt;/a&gt; da
-&lt;a rel=&quot;external&quot; title=&quot;Site da Hostnet&quot; href=&quot;http://www.hostnet.com.br/&quot;&gt;HostNet&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Maujor no Twitter&quot; href=&quot;http://twitter.com/maujor&quot;&gt;Maujor&lt;/a&gt; do
-&lt;a rel=&quot;external&quot; title=&quot;Maujor, o dinossauro do CSS&quot; href=&quot;http://www.maujor.com.br&quot;&gt;Maujor.com.br&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Hugo Borges&quot; href=&quot;http://twitter.com/agaelebe&quot;&gt;Hugo Borges&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa&quot; href=&quot;http://twitter.com/rafaelrosafu&quot;&gt;Rafael&lt;/a&gt; do
-&lt;a rel=&quot;external&quot; title=&quot;Ruby Inside Brasil&quot; href=&quot;http://rubyinside.com.br&quot;&gt;Ruby Inside&lt;/a&gt;, Ricardo que é
-guitarrista da banda &lt;a rel=&quot;external&quot; title=&quot;Megadriver&quot; href=&quot;http://www.megadriver.com.br&quot;&gt;Megadriver&lt;/a&gt;
-(ouça por que é muito foda!),
-&lt;a rel=&quot;external&quot; title=&quot;Twitter do Guilherme Chapiewski&quot; href=&quot;http://twitter.com/gchapiewski&quot;&gt;Guilherme Chapiewski&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Blog do Carlos Brando&quot; href=&quot;http://nomedojogo.com&quot;&gt;Carlos Brando&lt;/a&gt; e mais um monte de gente!&lt;/p&gt;
-&lt;p&gt;O Evento foi muito legal quanto a palestras e networking! Quem não foi
-perdeu! :D&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Translated Rubylearning presentation</title>
-          <pubDate>Fri, 10 Apr 2009 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/rubylearning-presentation/</link>
-          <guid>https://pothix.com/rubylearning-presentation/</guid>
-          <description xml:base="https://pothix.com/rubylearning-presentation/">&lt;p&gt;As I promised, here goes my presentation! :)&lt;/p&gt;
-&lt;p&gt;Finally i finished to translate all the presentation! Watched the
-video a lot of times, pausing and playing to write all I said
-translating to english. :)&lt;/p&gt;
-&lt;p&gt;Fortunately I had a big help from my friend
-&lt;a rel=&quot;external&quot; title=&quot;The Red Gem of programming&quot; href=&quot;http://vgoff.blogspot.com/&quot;&gt;Victor Goff&lt;/a&gt;,
-that corrected all my grammar errors and typos.&lt;/p&gt;
-&lt;p&gt;I&#39;m posting below all i have about the presentation, slides from
-&lt;a rel=&quot;external&quot; title=&quot;Presentation at Slideshare&quot; href=&quot;http://www.slideshare.net/PotHix/what-is-and-how-does-work-rubylearningorg-1257258&quot;&gt;Slideshare&lt;/a&gt;
-and a translation pasted here, but you can find the
-&lt;a rel=&quot;external&quot; title=&quot;Translated Speach at Google Docs&quot; href=&quot;http://docs.google.com/Doc?id=dgd96k6n_45fkh4q5g9&quot;&gt;translation at Google Docs&lt;/a&gt; too. &lt;strong&gt;Enjoy!&lt;/strong&gt; :D&lt;/p&gt;
-&lt;iframe src=&quot;//www.slideshare.net/slideshow/embed_code/key/ftgGS74G9EZF6F&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;h3 id=&quot;first-words&quot;&gt;&lt;strong&gt;First Words&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;My name is Willian Molinari as Marcelo said, I participated of 3rd
-Batch of Rubylearning at the beginning of the last year. Since the
-finish of the course I was an Assistant Teacher, and i&#39;m a Mentor
-since the beginning of this year.  I attempt to show to you a bit of
-what Rubylearning is and how does it work, what is the course idea.
-It is a short presentation, you will see that I&#39;ll &quot;run&quot; with the
-content, but the presentation idea is to show you a bit of what
-RubyLearning courses are.&lt;/p&gt;
-&lt;h3 id=&quot;slide1&quot;&gt;&lt;strong&gt;Slide1&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Fist, lets start with &quot;What is Rubylearning?&quot; The course itself is
-Rubylearning.org, and Rubylearning is divided into Blog, Website and
-courses.
-Blog is where Satish post some of his interviews with Ruby community
-guys like Matt of Merb project or Dr. Nic. And on blog have other cool
-posts too.
-On Website Satish maintain a Ruby tutorial, a Ruby Book and post other ruby
-contents.&lt;/p&gt;
-&lt;p&gt;And on Rubylearning.org the course happens.&lt;/p&gt;
-&lt;h3 id=&quot;slide2&quot;&gt;&lt;strong&gt;Slide2&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;To answer the question &quot;What is Rubyleraning.org&quot; I was helped by the other
-teachers of Rubylearning. One of the good answers was made by George
-Thompson, this guy that you see in the large photo. After telling a
-funny joke, saying that Rubylearning is for everything since it will &quot;allow you to grow wings to fly&quot; and will &quot;help you in the bedroom&quot;
-He gives these topics to speak about.
-The first thing is that Rubylearning is for everyone that has an interest in
-Ruby, if you are a experienced professional, or just learning now, Rubylearning is here to help you.
-It is a framework to your first steps with Ruby, so you will not depend just
-from Google or online tutorials, on Rubylearning you will have more people
-to help you to participate and discuss your answers and so on...
-Rubylearning is not just for who are starting with Ruby. If you work with
-Ruby for a long time, you can participate to help the students that are
-starting, returning to the community what you received. And you can participate
-with other Rubylearning intermediate courses (Rubylearning doesn&#39;t have just
-the Core course, we have other courses for those who already have
-knowledge of Ruby)
-And of course...Rubylearning is a place to have fun! To code for fun, to
-know different people of other countries, or maybe of your country, and you
-didn&#39;t know that this person was programming on this language.&lt;/p&gt;
-&lt;h3 id=&quot;slide3&quot;&gt;Slide3&lt;/h3&gt;
-&lt;p&gt;Rubyleraning is based on Moodle, as you can see, the image is strange
-here, but the first screenshot is the screen after you sign up, and you
-can see all the courses that you can subscribe to, and below you can see the
-screen inside the course, all the material is divided by blocks, the forums and so on.&lt;/p&gt;
-&lt;h3 id=&quot;slide4&quot;&gt;Slide4&lt;/h3&gt;
-&lt;p&gt;More interesting informations about Rubylearning:&lt;/p&gt;
-&lt;p&gt;We are the declared winner of shorty awards in education category.
-Unfortunately we couldn&#39;t participate of ceremony in USA because only Satish
-can participate in the ceremony, and the price to travel from India (Satish is Indian) to USA could not cover the
-costs...But anyway, we are the winners!&lt;/p&gt;
-&lt;p&gt;The number of participants get over 7200 mark, and maybe now we already pass
-the 7500 mark, because this information is from 1 month ago, more or less.&lt;/p&gt;
-&lt;p&gt;Another cool thing, more than 40% of Rubylearning participants are from
-Brazil, so you don&#39;t have arguments to say: &quot;I can&#39;t participate, because
-the course have people that from other countries and i don&#39;t speak english
-very well&quot;, because always you will find a Brazillian to help you there.&lt;/p&gt;
-&lt;h3 id=&quot;slide5&quot;&gt;Slide5&lt;/h3&gt;
-&lt;p&gt;And who is the main teacher? Who is behind Rubylearning?&lt;/p&gt;
-&lt;h3 id=&quot;slide6&quot;&gt;Slide6&lt;/h3&gt;
-&lt;p&gt;Satish Talim, as I said, lives in India. He is a programmer, teacher,
-consultant, working on some companies at India and USA, is speaker and has
-more than 30 years of experience with I.T. He has these two domains:
-Rubylearning.org and rubylearning.com. On .org domain we have the course
-and on Rubylearning.com is his site. And he have a personal website domain, too.&lt;/p&gt;
-&lt;h3 id=&quot;slide7&quot;&gt;Slide7&lt;/h3&gt;
-&lt;p&gt;Ok, if Satish is behind Rubylearning, who are these guys that help on
-forums? So... I asked to Satish by e-mail, because I didn&#39;t know about how he divide us.
-The assistant teachers are people that come from the core course and
-enjoyed the course, so they are invited to help, and whomever accept comes as
-assistant teachers of the next core course to help on foruns, answering the
-students that are having doubts and helping on other things.&lt;/p&gt;
-&lt;p&gt;Mentors are experieced professionals that are working with I.T for a long
-time and more time on Rubylearning, too. They help not only on Core course,
-but on the other courses ( intermediate courses ) too.
-The Patrons, this guys are on Rubylearning since rubylearning is coming to
-be international, on the 2nd batch more or less, on the last months of
-2007, and they have more time on rubylearning, so the way that Satish has
-to classify teacher is time on rubylearning.&lt;/p&gt;
-&lt;h3 id=&quot;slide8&quot;&gt;Slide8&lt;/h3&gt;
-&lt;p&gt;For who is this course appropriate? Well... Our focus is the people
-that already know something about programming, some other language and
-wants to know Ruby, and not those people that do not know how to
-program and want to learn on Rubylearning, This is not our focus. Our
-focus is to teach Ruby for who those have a notion about programming.&lt;/p&gt;
-&lt;h3 id=&quot;slide9&quot;&gt;Slide9&lt;/h3&gt;
-&lt;p&gt;How does Rubylearning work? Well...The course is slotted into weekly study
-material blocks. Every Saturday, Satish posts different sudy material with
-important notes, so you can review quickly all you already read; Some
-exercises, 10 or 5 exercises depending on how extensive is the material,
-for you to solve and post on forums, to view the answers of teachers too.&lt;/p&gt;
-&lt;p&gt;For example, you have a method and you are using return to return the
-variable on the PHP style for example, but can be other language, so
-somebody replies to you saying that you don&#39;t need to specify this
-return because the Ruby language returns the last statement by
-default, and so on...  The Quiz, is for your own benefit, so you can
-see if you learn all the content.&lt;/p&gt;
-&lt;p&gt;And the Extras! The extras take to you some good material as links to good
-content, a screencast related to the weekly study material, and others!&lt;/p&gt;
-&lt;h3 id=&quot;slide10&quot;&gt;Slide10&lt;/h3&gt;
-&lt;p&gt;How do quizzes work? As i said, Quiz is for your own benefit. A lot of
-people are questioning me about the importance of quizzes on the course
-participation, &quot;if we don&#39;t answer the quiz, are we kicked out of the
-course&quot; or we don&#39;t receive the certificate. The quiz idea is auto-validation,
-so after you read all the content, you will know with the quiz if you really
-learn all you need to learn about that content, if you got a good result
-with the quiz, you probably really learned this weeks content.&lt;/p&gt;
-&lt;h3 id=&quot;slide11&quot;&gt;Slide11&lt;/h3&gt;
-&lt;p&gt;Is necessary be active on Foruns? Humm...Yes! The main focus of
-Rubylearning is the participation of everybody, so, if you really want to
-get the best of the course you must to post your exercise answers, to
-receive from more experienced people feedback about your solution. If you
-don&#39;t participate so much.. it&#39;s okay too...You just lost the chance to learn more and
-more.&lt;/p&gt;
-&lt;h3 id=&quot;slide12&quot;&gt;Slide12&lt;/h3&gt;
-&lt;p&gt;This is one of the things that everybody speaks about...&quot;Ohhh...The course
-is in english, from India, i will talk nonsense words, i don&#39;t speak
-english, my english is bad&quot;...Humm...My personal English, i&#39;m a assistant
-teacher, is not so good, but i can communicate with others! If you can
-communicate with other people is good enough! You will read and understand
-the content and post your code on forums, if you are not comfortable to
-write english, you can just post your code, somebody will reply to you, you
-will understand the reply and it is good enough to your learning. If you
-can talk is really better, because you can help on discussions, but the
-english is not a big barrier to participate of Rubylearning.&lt;/p&gt;
-&lt;h3 id=&quot;slide13&quot;&gt;Slide13&lt;/h3&gt;
-&lt;p&gt;How is the course pace? As i said, Satish does weekly content posts on
-forums...Not forums...the study materials. You don&#39;t need to follow this
-weekly pace, if you decide to view all the course in the last week you can,
-but we recommend you to follow weekly because you can talk with other
-people that are studying the same lesson and you have more focus on your
-studies making it easy to learn different things.&lt;/p&gt;
-&lt;h3 id=&quot;slide14&quot;&gt;Slide14&lt;/h3&gt;
-&lt;p&gt;What topics the course cover? Well...We cover all the Beginning with Ruby,
-from Ruby installation through...&lt;/p&gt;
-&lt;h3 id=&quot;slide16&quot;&gt;Slide16&lt;/h3&gt;
-&lt;p&gt;basic classes like numbers, blocks, variable scopes, constants, methods,
-manipulation of text files, Regular Expressions, but only the basis of
-Regular Expressions, how to work with RE with Ruby, working with classes,
-inheritance, exceptions... We can&#39;t cover tests (the Ruby test/Unit class)
-on the core course just a bit of it, we want to create a course just to
-cover test/unit itself, so it is not a core part of Ruby in this course.&lt;/p&gt;
-&lt;h3 id=&quot;slide17&quot;&gt;Slide17&lt;/h3&gt;
-&lt;p&gt;Other questions that are often made to me when I recommend Rubylearning
-couse is: &quot;I will receive a certificate?&quot;. The important thing on the
-Rubylearning course is how much you can learn with the course, the
-certificate is not the course focus, but...The answer is YES!&lt;/p&gt;
-&lt;h3 id=&quot;slide18&quot;&gt;Slide18&lt;/h3&gt;
-&lt;p&gt;This is my certificate from 3rd Batch that i participated, really
-beautiful, signed by Satish, you receive in PDF, is not received in paper,
-but you can print and store.&lt;/p&gt;
-&lt;h3 id=&quot;slide19&quot;&gt;Slide19&lt;/h3&gt;
-&lt;p&gt;As i said, Rubylearning is not made of only the Core course, we have a
-lot of other courses that we call the &quot;Intermediate courses&quot;, and is
-appropriate to who that already have a notion of what is Ruby core, if you
-know core, you can move on to these other courses.&lt;/p&gt;
-&lt;h3 id=&quot;slide20&quot;&gt;Slide20&lt;/h3&gt;
-&lt;p&gt;The merb course, now merb team are joining Rails team, maybe this course
-will be extinct, but this is one of our courses for now.
-Git / GitHub is a course of one week. Git is not directly connected with
-ruby, but all the Ruby community are using it, so we decided to prepare
-a course about it.
-Ruby with database, using MySql and sqlite, you learn on how to use
-activerecord to manipulate a database from a script Ruby.
-FXRuby as Marcelo said in another speech.
-Sinatra for web development, maybe will get the Merb course place, because
-Merb and Rails will be one.
-Shoes, as Marcelo said too, for Desktop development, very interesting.
-Ruby and Twitter, is a course that will be released now, i don&#39;t know when
-it will start, maybe april 14th or 16th, for who those already have a ruby
-knowledge, will be very interesting. They will show how to play with
-&quot;Twitter API&quot; and make some interesting things with it.
-And Rails 3, Satish promised that when Rails 3 is comming out he will
-create a course about it to everybody.&lt;/p&gt;
-&lt;h3 id=&quot;slide21&quot;&gt;Slide21&lt;/h3&gt;
-&lt;p&gt;This is some screenshots of shoes course. The application of the screenshot
-on the Right was made by Satoshi, that was the main teacher of Rubylearning
-shoes course, and is is a clock that show all the assistant teachers and
-mentors timezone on the world, all teacher have a photo placed on with their
-timezone.
-I asked Satoshi to send a message to all of you, and he sent to me a
-message with a &quot;Google translation&quot; Phrase in portuguese saying &quot;Oi todo
-mundo&quot; that probably is &quot;hello everybody&quot;, and he says that you don&#39;t need
-to care about your english because we can communicate with Ruby, and he
-wants to see you on Rubylearning Forums. Here you can see other screenshot
-of a little game that they do with shoes, each student have your own game,
-you can see a &quot;questions and answers&quot; game on the next screenshot. Very
-interesting and a lot of fun!&lt;/p&gt;
-&lt;h3 id=&quot;slide22&quot;&gt;Slide22&lt;/h3&gt;
-&lt;p&gt;Here you have a message from Satish Talim, i asked to him to send one, and
-he is saying thanks to all Brazilian friends, Locaweb and Fabio Akita,
-that are sponsors of the course, the locaweb is a Sponsor of the core
-course, and saying thanks to you that are helping to spreading ruby around
-the world.&lt;/p&gt;
-&lt;h3 id=&quot;slide23-questions&quot;&gt;Slide23 - Questions&lt;/h3&gt;
-&lt;p&gt;My presentation idea is to be very quick, just to show to you a bit of
-what is Rubylearning and how you can participate, what you will learn and
-so on...
-Somebody have some question?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Hugo:&lt;/strong&gt; This courses that you show, all of them are free? Or have some paid
-courses too?&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Willian:&lt;/strong&gt; Yes, the core course is free. The other courses you need to pay to
-get in, but the cost is very low, something like 5 dollars, 3 or 5 dollars,
-just to maintain the website, Satish put a lot of his time on Rubylearning,
-so he need a way to maintain all of this, and he is making it with this
-paid courses and some sponsors, but is not high price, just 3 or 5 dollars
-with paypal.&lt;/p&gt;
-&lt;p&gt;Some other question? I trampled some content because I have little time.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Marcelo:&lt;/strong&gt; Lets thank Willian, no more questions now...&lt;/p&gt;
-&lt;h3 id=&quot;slide23&quot;&gt;slide23&lt;/h3&gt;
-&lt;p&gt;Thanks! =)&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Ruby e Rails no mundo real</title>
-          <pubDate>Tue, 07 Apr 2009 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/rrails-mundoreal-overview/</link>
-          <guid>https://pothix.com/rrails-mundoreal-overview/</guid>
-          <description xml:base="https://pothix.com/rrails-mundoreal-overview/">&lt;p&gt;Como muitos leitores do Blog sabem, eu palestrei no Evento
-&quot;&lt;a rel=&quot;external&quot; title=&quot;Ruby e Rails no mundo real&quot; href=&quot;http://www.temporealeventos.com.br/?area=130&quot;&gt;Ruby e Rails no mundo real&lt;/a&gt;&quot;,
-e vou fazer um pequeno overview desse evento que eu
-&lt;a rel=&quot;external&quot; title=&quot;Ruby e Rails no mundo real&quot; href=&quot;http://pothix.com/blog/events/ruby-e-rails-no-mundo-real&quot;&gt;havia divulgado aqui no blog&lt;/a&gt;:&lt;/p&gt;
-&lt;p&gt;O evento foi bem interessante, bem alem do que nós havíamos planejado
-nas primeiras conversas do
-&lt;a rel=&quot;external&quot; title=&quot;Primeiro encontro do GURU-SP&quot; href=&quot;http://guru-sp.com/index.php/Eventos_da_Comunidade&quot;&gt;primeiro encontro do GURU-SP&lt;/a&gt;,
-e atendeu bastante as nossas expectativas por ser o
-primeiro. Obviamente cometemos alguns erros que vamos melhorar no
-próximo, como garantir que tenha Wi-Fi por exemplo! :)&lt;/p&gt;
-&lt;p&gt;Quanto as palestras, tivemos palestras interessantes, sendo a maioria
-delas de um grau não tão técnico como alguns estavam esperando, mas
-quem sabe no próximo planejamos algo mais hard para mostrar. ;)&lt;/p&gt;
-&lt;p&gt;Eu palestrei sobre o Rubylearning e acho que me saí bem, não foi a
-melhor palestra do evento (nem de longe...heheh) mas acho que
-consegui passar o que eu gostaria para a galera, espero ver mais
-pessoas lá no &lt;a rel=&quot;external&quot; title=&quot;Rubylearning.org&quot; href=&quot;http://rubylearning.org/class/&quot;&gt;Rubylearning&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;Para quem estiver afim de ver como foram os Slides pode dar uma olhada
-na versão em inglês que eu postei para mostrar para o pessoal do
-Rubylearning no
-&lt;a rel=&quot;external&quot; title=&quot;Slides no Slideshare em inglês&quot; href=&quot;http://www.slideshare.net/PotHix/what-is-and-how-does-work-rubylearningorg-1257258&quot;&gt;Slideshare&lt;/a&gt;,
-e se alguem que não recebeu a apostila com os Slides quer ver a verão
-em português é só pedir que eu posto tambem. :)&lt;/p&gt;
-&lt;p&gt;O &lt;a rel=&quot;external&quot; title=&quot;Site do agaelebe&quot; href=&quot;http://www.agaelebe.com.br/&quot;&gt;agaelebe&lt;/a&gt; gravou
-todas as palestras e assim que possível vai disponibilizar para os que
-não foram (e para os que foram e querem revisar algo).&lt;/p&gt;
-&lt;p&gt;Criamos uma &lt;a rel=&quot;external&quot; title=&quot;Primeira edição do evento do GURU-SP&quot; href=&quot;http://guru-sp.com/index.php/Ruby_e_Rails_no_mundo_real_-_primeira_edi%C3%A7%C3%A3o&quot;&gt;página no GURU-SP.org&lt;/a&gt;
-para divulgar todas as informações sobre o evento, portanto se quiser
-saber qual foi a grade de palestras, ver as fotos e ver os vídeos (
-assim que estiverem disponíveis ) é só acessar!&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Show do Iron Maiden</title>
-          <pubDate>Tue, 17 Mar 2009 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/ironmaiden2009/</link>
-          <guid>https://pothix.com/ironmaiden2009/</guid>
-          <description xml:base="https://pothix.com/ironmaiden2009/">&lt;p&gt;Fui ao show do Iron maiden nesse domingo dia 15/03 e resolvi postar as
-minhas considerações.&lt;/p&gt;
-&lt;p&gt;O show &lt;strong&gt;do Iron Maiden&lt;/strong&gt; em si foi muito legal! Tocaram muitos
-clássicos como:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Fear of the dark ( der... )&lt;/li&gt;
-&lt;li&gt;Wasted Years&lt;/li&gt;
-&lt;li&gt;Aces High&lt;/li&gt;
-&lt;li&gt;The rime of ancient mariner&lt;/li&gt;
-&lt;li&gt;Phanton of the Opera&lt;/li&gt;
-&lt;li&gt;Hallowed be the name&lt;/li&gt;
-&lt;li&gt;666 the number of the beast&lt;/li&gt;
-&lt;li&gt;The trooper&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;entre outras!&lt;/p&gt;
-&lt;p&gt;A abertura com o discurso de Winston Churchill e já entrando com Aces
-High foi muito legal! Há tempos que ouço essa musica e pensava:
-&quot;Puxa...Isso ao vivo deve ser muito bom!&quot; e realmente foi!&lt;/p&gt;
-&lt;p&gt;Uma pena o show ter sido tão mal organizado...Nota 0 para a organização do evento que pecou em muuuuitas coisas:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Organização na entrada&lt;/li&gt;
-&lt;li&gt;Somente uma saída com um portão de 3 metros mais ou menos para a saída de 60 mil pessoas&lt;/li&gt;
-&lt;li&gt;Atraso de uma hora no show ( por causa da chuva, que não tem nada a ver comigo )&lt;/li&gt;
-&lt;li&gt;Sem proteção contra a chuva que danificou alguns equipamentos&lt;/li&gt;
-&lt;li&gt;Tinham onibus, mas eles nunca paravam pois já estavam lotados&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Teve um outro ponto ruim, que foi o show da filha do Steve Harris, que
-ninguem estava se importando...O Guitarrista até que toca bem, mas o
-som da banda é chato, e ninguem foi lá para ouvir ela, portanto foi só
-apurrinhação...:P&lt;/p&gt;
-&lt;p&gt;A chuva ainda ajudou para alem de nos deixar molhados na fila, ainda
-deixou o autódromo de interlagos transformado num grande pântano de
-lama.&lt;/p&gt;
-&lt;p&gt;Mas é claro que todos esses contratempos foram aproveitados por
-alguns, que aproveitaram a lama para fazer um escorregador improvisado
-no morro para se jogar (hahaha) o que foi muito engraçado!&lt;/p&gt;
-&lt;p&gt;Muitas pessoas resolveram pular as divisórias e subir o barranco para
-usar como arquibancada. o que foi bem bizarro de se ver tambem. Até
-que desistiram de pular e destruiram as divisórias para passar para o
-barranco, juntando centenas de pessoas no barranco, inclusive um doido
-que estava em cima de uma árvore (!!!) assistindo o show.&lt;/p&gt;
-&lt;p&gt;Muitos comentários do tipo: &quot;Woodstock?&quot; estavam rolando...Lama, bom
-som, destruição...hahahaha&lt;/p&gt;
-&lt;p&gt;Outra coisa que senti falta foi a pancadaria sadia e divertida que
-sempre tem...Mas acho que tinha idades bem divergentes por lá, desde
-crianças até pessoas de cabelo branco, portanto foi mais calmo (
-droga... ).&lt;/p&gt;
-&lt;p&gt;Na volta para casa acabei sendo assaltado, mas o drogado apenas levou
-20 reias e meu bilhete único (sem créditos), que não foi uma perda
-muito grande, mas meus primos que estavam comigo perderam  os
-celulares...:(&lt;/p&gt;
-&lt;p&gt;Nunca se sabe quando esses nóias estarão armados... E decidi não
-reagir...&lt;/p&gt;
-&lt;p&gt;Bem... Relevando tudo isso... O show foi bem legal, e gostei de poder
-ver o Iron aqui no Brasil! :D&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Ruby e Rails no mundo real</title>
-          <pubDate>Fri, 06 Feb 2009 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/rrails-mundoreal/</link>
-          <guid>https://pothix.com/rrails-mundoreal/</guid>
-          <description xml:base="https://pothix.com/rrails-mundoreal/">&lt;p&gt;Pessoal, hoje o meu post é para comentar sobre o evento do
-&lt;a rel=&quot;external&quot; title=&quot;Site do Guru-sp&quot; href=&quot;http://www.guru-sp.org/&quot;&gt;Guru-sp&lt;/a&gt; (Grupo de
-usuário Ruby de São Paulo), cujo fui um dos fundadores e participo
-até hoje (quem vê pensa que faz bastante tempo... Apenas uns 4 meses
-haha).&lt;/p&gt;
-&lt;p&gt;O evento já tem &lt;a rel=&quot;external&quot; title=&quot;Site oficial do &quot;Ruby e Rails no mundo Real&quot;&quot; href=&quot;http://www.temporealeventos.com.br/?area=130&quot;&gt;site oficial&lt;/a&gt;
-e está com as inscrições abertas!&lt;/p&gt;
-&lt;p&gt;Pelo que estamos fazendo o evento tende a ser grande, com auditório
-para cerca de 200 pessoas, com direito a crachá, apostila, Coffee
-break e etc.&lt;/p&gt;
-&lt;p&gt;Vou passar mais informações sobre o evento:&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Data:&lt;/strong&gt; 04/04/2008 ( Sábado )
-&lt;strong&gt;Horário:&lt;/strong&gt; das 09h às 18h
-&lt;strong&gt;Local:&lt;/strong&gt; &lt;a rel=&quot;external&quot; title=&quot;Link para o local&quot; href=&quot;http://maps.google.com/maps?f=q&amp;amp;source=s_q&amp;amp;hl=en&amp;amp;q=R.+Teixeira+da+Silva,+647+-+Vila+Mariana,+S%C3%A3o+Paulo+-+SP,+04002-033,+Brazil&amp;amp;sll=-23.59426,-46.689743&amp;amp;sspn=0.008003,0.019312&amp;amp;g=R.+Funchal+411,+Itaim+Bibi,+S%C3%A3o+Paulo,+04551-060&amp;amp;ie=UTF8&amp;amp;cd=1&amp;amp;geocode=FUdNmP4dyC44_Q&amp;amp;split=0&amp;amp;ll=-23.57211,-46.647284&amp;amp;spn=0.008005,0.019312&amp;amp;z=16&quot;&gt;Century Flat Paulista&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Palestras / palestrantes que você verá por lá:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Carlos Brando&lt;/strong&gt; - Vai falar sobre testes, que é algo muito importante em projetos! Carlos é o criador da gem &lt;a rel=&quot;external&quot; title=&quot;Remarkable&quot; href=&quot;http://wiki.github.com/carlosbrando/remarkable&quot;&gt;Remarkable&lt;/a&gt; para integração de Shoulda e RSpec.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Vinicius Baggio&lt;/strong&gt; - Vai falar do seu projeto de Instant Messenger em Rails, e como foi a criação do mesmo, que parece ser bem interessante!&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Hugo Borges (agaelebe)&lt;/strong&gt; - Vai apresentar uma palestra sobre Ruby, Rails e empreendedorismo&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Marcelo Castellani&lt;/strong&gt; - Vai palestrar sobre Ruby Desktop, falando sobre Shoes, FXRuby e outros&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rodrigo Franco (caffo)&lt;/strong&gt; - Vai falar sobre Outsourcing, e como é o trabalho para empresas do exterior.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Maurício Leal&lt;/strong&gt; - Fará uma apresentação sobre escalabilidade utilizando GlassFish com Rails&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Fabio Kung&lt;/strong&gt; - Vai falar sobre análise de código com ParseTree&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Willian Molinari (PotHix)&lt;/strong&gt; - Sim... Esse rapaz é nada mais nada menos que....&lt;strong&gt;EU!&lt;/strong&gt; :)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Pretendo falar um pouco sobre o Rubylearning, qual é a vantagem de
-estudar junto a uma comunidade, comentar sobre as particularidades do
-curso core do Rubylearning, comentar sobre os novos cursos que estão
-aparecendo por lá, tirar algumas dúvidas do pessoal que ainda não
-conhece.&lt;/p&gt;
-&lt;p&gt;Espero ver o pessoal por lá prestigiando o evento. ;)&lt;/p&gt;
-&lt;p&gt;Qualquer dúvida pode postar nos comentários, e vou atualizando o post
-com as novidades do evento.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Update 13/02: Alterado o local do evento! ; )&lt;/strong&gt;&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Campus Party 2009</title>
-          <pubDate>Mon, 26 Jan 2009 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/campusparty2009/</link>
-          <guid>https://pothix.com/campusparty2009/</guid>
-          <description xml:base="https://pothix.com/campusparty2009/">&lt;p&gt;Como sabem eu estive na Campus Party nessa ultima semana, e consegui
-aproveitar bastante do evento, apesar do monte de coisas que estão
-acontecendo na minha vida e a correria toda de trabalho, curso e
-outras coisas.&lt;/p&gt;
-&lt;p&gt;Segue um pequeno resumo do que pude ver por lá:&lt;/p&gt;
-&lt;h3 id=&quot;segunda-feira-dia-19-01-2009&quot;&gt;Segunda-feira dia 19/01/2009&lt;/h3&gt;
-&lt;p&gt;Cheguei no evento mais ou menos as 15:00 e consegui entrar
-rapidinho... Já armei a minha barraca
-(&lt;a rel=&quot;external&quot; title=&quot;Fotos do dia na Campus Party&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090119Cparty?feat=directlink&quot;&gt;vide fotos&lt;/a&gt;)
-e deixei algumas coisas por lá para não ficar carregando, e fui
-conectar na internet que ainda estava bem precária que só funcionava
-em algumas mesas. Fiquei pouco tempo acessando a internet, pois tive
-que fazer a minha peregrinação diária de ir para a USP para fazer o
-curso de verão de tópicos de programação.&lt;/p&gt;
-&lt;p&gt;Voltando do curso (mais ou menos 23:00), após passar em casa volto
-para cá para ver como estão as coisas, e ainda consegui ver a abertura
-do evento, com direito a Serra, Kassab e o
-&lt;a rel=&quot;external&quot; title=&quot;Tim Berners Lee&quot; href=&quot;http://pt.wikipedia.org/wiki/Tim_Berners-Lee&quot;&gt;Tim Berners Lee&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;Após todas as festividades fiquei esperando as primeiras atividades
-que supostamente começariam 1:00, mas não vi nada de diferente e
-continuei na minha mesa até umas 2:30 mais ou menos quando resolvi me
-recolher para a minha barraca e dormir.&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090119Cparty?feat=directlink&quot;&gt;&lt;img src=&quot;/images/posts/campus_party_barracas.jpg&quot; alt=&quot;Foto de várias barracas azuis da campus party montadas&quot; title=&quot;Barracas da campus party&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;a rel=&quot;external&quot; title=&quot;Fotos do primeiro dia&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090119Cparty?feat=directlink&quot;&gt;Veja aqui as fotos do dia&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;h3 id=&quot;terca-feira-dia-20-01-2009&quot;&gt;Terça-feira dia 20/01/2009&lt;/h3&gt;
-&lt;p&gt;Acordei as 8 da manhã para ver a palestra do Fabio Akita sobre
-ecossistema RubyOnRails e até fui mencionado por ele quando ele falou
-sobre o &lt;a rel=&quot;external&quot; title=&quot;Rubylearning&quot; href=&quot;http://rubylearning.org/class/&quot;&gt;Rubylearning&lt;/a&gt;
-(obrigado Akita!). Foi uma palestra bem legal falando dos mitos do
-Rails, mostrando um pouco de código e tudo mais...para quem não
-conhece o Rails foi uma geral bem legal.&lt;/p&gt;
-&lt;p&gt;Depois da palestra fui conversar com o Fabio e ficamos um bom tempo
-batendo papo enquanto conhecia a equipe da Locaweb ( inclusive o
-&lt;a rel=&quot;external&quot; title=&quot;Locaweb Reply&quot; href=&quot;http://twitter.com/locaweb_reply&quot;&gt;@locaweb_reply&lt;/a&gt; !
-haha ). O pessoal da Locaweb estava com uma camiseta bem legal com os
-dizeres:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;1F U C4N R34D 7H15 U N33D 70 G37 4 L41D&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Tentei de toda forma ganhar uma, até por que era a camiseta de Linux
-da Locaweb, mas no fim das contas não consegui e fiquei somente com
-uma revista mesmo.&lt;/p&gt;
-&lt;p&gt;Consegui começar a aproveitar a internet, fazer uns downloads e ver
-uns vídeos! :)&lt;/p&gt;
-&lt;p&gt;Depois comecei a procurar (ou não) e encontrar uma galera legal, como o
-&lt;a rel=&quot;external&quot; title=&quot;Hugo Borges&quot; href=&quot;http://guru-sp.com/index.php/Usu%C3%A1rio:Agaelebe&quot;&gt;agaelebe&lt;/a&gt;
-e o &lt;a rel=&quot;external&quot; title=&quot;Mario Rinaldi&quot; href=&quot;http://rinaldi-rinaldi.info/&quot;&gt;Mario Rinaldi&lt;/a&gt;
-da fundação Mozilla no Brasil.&lt;/p&gt;
-&lt;p&gt;Sai na hora do almoço e fui para casa (sim, estou almoçando e tomando
-banho em casa, já que moro perto daqui, então estou apenas dormindo
-aqui por diversão), quando voltei ja era 16:00, e ainda consegui
-assistir a apresentação sobre Podcasts com
-&lt;a rel=&quot;external&quot; title=&quot;Maestro Billy&quot; href=&quot;http://www.maestrobilly.com/podcast/&quot;&gt;Maestro Billy&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Mellancia&quot; href=&quot;http://mellancia.com.br/site_2007/&quot;&gt;Mellancia&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;http://www.nerdcast.com.br&quot;&gt;Jovem Nerd, Azaghal&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Now café e Podcast IDGNOW&quot; href=&quot;http://idgnow.uol.com.br/podcast/&quot;&gt;Dani Brau e Guilherme Felliti&lt;/a&gt;,
-que por sinal foi bem interessante! No final ainda consegui tirar uma
-&lt;a rel=&quot;external&quot; title=&quot;Foto com o Jovem Nerd&quot; href=&quot;http://picasaweb.google.com/lh/photo/izJmVmftCJw3tdBZqLkrKw?feat=directlink&quot;&gt;foto com o Alottoni&lt;/a&gt;
-e &lt;a rel=&quot;external&quot; title=&quot;Foto com o Azaghal&quot; href=&quot;http://picasaweb.google.com/lh/photo/eLcO0OybfKq1v_C6EEGo3w?feat=directlink&quot;&gt;uma com o Azaghal&lt;/a&gt;
-( e nessas fotos estou comprovando que não sei sorrir. :))&lt;/p&gt;
-&lt;p&gt;Ahhh! Outra coisa legal que consegui foi além de conhecer o Karlisson,
-ainda consegui &lt;a rel=&quot;external&quot; title=&quot;Foto com o Karlisson&quot; href=&quot;http://picasaweb.google.com/lh/photo/bSUO6-VY709-pVsCG9qPBA?feat=directlink&quot;&gt;tirar uma foto&lt;/a&gt;
-com a celebridade criadora do &lt;a rel=&quot;external&quot; title=&quot;Nerdson&quot; href=&quot;http://www.nerdson.com&quot;&gt;nerdson.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Encontrei tambem meio que de passagem a
-&lt;a rel=&quot;external&quot; title=&quot;Griebeler&quot; href=&quot;http://griebeler.com/&quot;&gt;Bruna Griebeler&lt;/a&gt; quando eu estava
-chegando e ela saindo...Deu para conversar bastante ainda com o pouco
-tempo que tinha. :)&lt;/p&gt;
-&lt;p&gt;Chegando aqui tarde novamente, percebi que perdi a palestra sobre
-desenvolvimento de games com C++, que é uma das coisas que estou
-estudando... Tive 2 notícias, uma boa e outra ruim... A boa era que iam
-ter palestras de desenvolvimento de games a semana toda! (uhuuu) e a
-notícia ruim é que cai no horário do curso de verão (duuuhhh),
-portanto não vou conseguir assistir nenhuma.&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090120Cparty?feat=directlink&quot;&gt;&lt;img src=&quot;/images/posts/campus_party_rails.jpg&quot; alt=&quot;Foto com o Fabio Akita palestrando sobre Rails&quot; title=&quot;Fabio Akita&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;a rel=&quot;external&quot; title=&quot;Fotos do segundo dia&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090120Cparty?feat=directlink&quot;&gt;Veja aqui as fotos do dia&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;h3 id=&quot;quarta-feira-dia-21-01-2009&quot;&gt;Quarta-feira dia 21/01/2009&lt;/h3&gt;
-&lt;p&gt;Peguei um HD externo de 40Gb para fazer download de umas coisas para
-um colega meu, e descobri o
-&lt;a rel=&quot;external&quot; title=&quot;DC++&quot; href=&quot;http://ubuntuforums.org/showthread.php?t=193984&quot;&gt;DC++&lt;/a&gt; que o
-pessoal estava usando aqui internamente, o que deixa o
-compartilhamento de arquivos com uma velocidade monstruosa, e comecei
-a encher o meu HD que estava com 160GBs livres ( fora o HD externo de
-40 ).&lt;/p&gt;
-&lt;p&gt;Assisti uma palestra sobre SEO, que foi bem interessante apensar do
-som que estava horrível de ouvir por causa dos outros sons que estavam
-em volta e o volume do som dessa area que estava muito baixo.&lt;/p&gt;
-&lt;p&gt;Assisti a palestra do Luciano Ramalho ( presidente da
-&lt;a rel=&quot;external&quot; title=&quot;Associação Python Brasil&quot; href=&quot;http://associacao.pythonbrasil.org/&quot;&gt;associação Python Brasil&lt;/a&gt;)
-sobre Python (obviamente), que apesar de alguns problemas
-com o projetor, foi interessante e mostrou várias coisas
-diferentes. Após a palestra ainda consegui conversar com o Luciano um
-pouco (já fiz um curso de Python ministrado por ele na Impacta).&lt;/p&gt;
-&lt;p&gt;Assisti a ótima palestra do Manoel Lemos do
-&lt;a rel=&quot;external&quot; title=&quot;BlogBlogs&quot; href=&quot;http://blogblogs.com.br/&quot;&gt;Blogblogs&lt;/a&gt;, que falou sobre a
-infra-estrutura do blogblogs e do Brasigo (
-&lt;a rel=&quot;external&quot; title=&quot;Link das fotos&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090121Cparty?feat=directlink&quot;&gt;vide fotos&lt;/a&gt;),
-que foi crescendo aos poucos, assim mostrando um
-case de sucesso que começou simples e aos poucos foi crescendo com
-inteligencia. Na minha opinião essa palestra é ótima para
-desenvolvedores Rails (e não Rails também) que tem aplicações que
-podem crescer rápidamente e precisar de uma mudança de estrutura para
-continuar prestando um bom serviço.&lt;/p&gt;
-&lt;p&gt;No final da palestra apareceu um slide dizendo &quot;estamos contratando
-novos Jedis&quot;! Isso muito me interessa! ;)&lt;/p&gt;
-&lt;p&gt;Assisti no CPLabs uma apresentação sobre o OpenVC, que é uma
-biblioteca C++ para trabalhar com webcam, que é muito interessante! Dá
-para captar movimentos e fazer várias coisas divertidas! Na palestra
-foram apresentados vários vídeos legais.&lt;/p&gt;
-&lt;p&gt;O mais legal do dia foi ter cumprimentado e tirado&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/lh/photo/bwqkuJOFim3eswuZFNUnPw?feat=directlink&quot;&gt;uma foto com nada mais nada menos que John &quot;Maddog&quot; Hall&lt;/a&gt;!!
-Sim, ele mesmo, o  do software livre e diretor executivo da Linux International!&lt;/p&gt;
-&lt;p&gt;Finalmente hoje encontrei a &lt;a rel=&quot;external&quot; title=&quot;Griebeler&quot; href=&quot;http://griebeler.com/&quot;&gt;Bruna Griebeler&lt;/a&gt;
-novamente, mas como sempre na saída de um dos dois, mas dessa vez er a
-minha (estava saindo para almoçar em casa), mas após ficar batendo
-papo, aproveitamos para fazer inscrição para ganhar um &lt;a rel=&quot;external&quot; title=&quot;Novo domínio do PotHix&quot; href=&quot;http://willianmolinari.com&quot;&gt;domínio
-grátis&lt;/a&gt; por um
-ano no stand do IG! E acabei indo almoçar as 16....hahaha&lt;/p&gt;
-&lt;p&gt;Após voltar do curso da USP, tive que começar a me focar nos
-exercícios para entregar na quinta feira (sim...é amanhã), portanto
-fiquei até as 3 da manhã trabalhando nisso, e só não fiquei mais por
-que estava muuuuiiitooo frio, portanto preferi ir para a minha barraca
-quentinha. :P&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090121Cparty?feat=directlink&quot;&gt;&lt;img src=&quot;/images/posts/campus_party_day3.jpg&quot; alt=&quot;Foto das mesas com e pessoal sentado usando os computadores&quot; title=&quot;Campus party&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;a rel=&quot;external&quot; title=&quot;Fotos do terceiro dia&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090121Cparty?feat=directlink&quot;&gt;Veja aqui as fotos do dia &lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;h3 id=&quot;quinta-feira-dia-22-01-2009&quot;&gt;Quinta-feira dia 22/01/2009&lt;/h3&gt;
-&lt;p&gt;Acordei um pouco mais tarde e tirei o dia para mexer nos exercícios,
-portanto fiquei pouco na Campus Party.&lt;/p&gt;
-&lt;p&gt;Hoje, além do Mario Rinaldi que resolveu aparecer novamente (ele tem
-o poder de desaparecer... hahha ), o
-&lt;a rel=&quot;external&quot; title=&quot;Marcelo Castellani&quot; href=&quot;http://guru-sp.com/index.php/Usu%C3%A1rio:Admin&quot;&gt;Marcelo Castellani&lt;/a&gt;
-do &lt;a rel=&quot;external&quot; title=&quot;Guru-SP&quot; href=&quot;http://guru-sp.org&quot;&gt;guru-sp&lt;/a&gt; apareceu por
-aqui também, o que rendeu a
-&lt;a rel=&quot;external&quot; title=&quot;Castellani ali na direita&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090122Cparty?feat=directlink&quot;&gt;única foto do dia com uma qualidade horrível&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Conversando com o Rinaldi eu consegui pegar a minha camiseta do
-&lt;a rel=&quot;external&quot; title=&quot;Mozilla Firefox Browser&quot; href=&quot;http://getfirefox.com/&quot;&gt;Mozilla Firefox&lt;/a&gt; (
-melhor navegador do mundo! haaha ), e de quebra conheci outro cara da
-fundação Mozilla, que é o Bruno Magrini! :)&lt;/p&gt;
-&lt;p&gt;Depois disso tive que resolver uns problemas e terminar uns exercícios
-em casa para ir para USP.&lt;/p&gt;
-&lt;p&gt;Depois de resolver mais problemas volto ao campus party para escrever
-no blog até as 5 da manhã, estudar C para a USP (por que tenho prova
-na segunda feira) e baixar trecos legais! :)&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090122Cparty?feat=directlink&quot;&gt;&lt;img src=&quot;/images/posts/campus_party_day4.jpg&quot; alt=&quot;Foto escura de algumas pessoas mexendo no computador&quot; title=&quot;Castellani ali na direita. Qualidade bem ruim da foto&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;a rel=&quot;external&quot; title=&quot;Fotos do quarto dia&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090122Cparty?feat=directlink&quot;&gt;Veja aqui as fotos do dia &lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;h3 id=&quot;sexta-feira-dia-23-01-2009&quot;&gt;Sexta-feira dia 23/01/2009&lt;/h3&gt;
-&lt;p&gt;Sexta feira foi um dia legal por aqui! já menos preocupado com a lista
-de exercícios (mas preocupado com a prova de segunda), eu consegui
-fazer bastante coisa, conversar com várias pessoas, e tudo mais.&lt;/p&gt;
-&lt;p&gt;Encontrei o pessoal do &lt;a rel=&quot;external&quot; title=&quot;Guanabara.info&quot; href=&quot;http://guanabara.info&quot;&gt;Guanabara.info&lt;/a&gt;!&lt;/p&gt;
-&lt;p&gt;Conversamos com o Gustavo Guanabara, demos uma volta pela feira, vimos
-como são feitas as pautas do
-&lt;a rel=&quot;external&quot; title=&quot;Podcast
-Guanabara.info&quot; href=&quot;http://www.guanabara.info/?cat=1138&quot;&gt;Podcast&lt;/a&gt;, conhecemos o
-&lt;a rel=&quot;external&quot; title=&quot;Hostnet&quot; href=&quot;http://www.hostnet.com.br/&quot;&gt;Kaue Linden da HostNet&lt;/a&gt;
-(que por sinal é muito gente boa!), ganhei uma camiseita do
-Guanabara.info e uns adesivos!  Foi bem divertido encontrar essa
-galera e conhecer o Guanabara pessoalmente. :)&lt;/p&gt;
-&lt;p&gt;No fim das contas ainda fiquei pouco tempo por aqui (das 19:00 as
-22:00), mas valeu a pena!&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090123Cparty?feat=directlink&quot;&gt;&lt;img src=&quot;/images/posts/campus_party_guanabara.jpg&quot; alt=&quot;PotHix e gustavo guanabara&quot; title=&quot;PotHix e Gustavo Guanabara&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;a rel=&quot;external&quot; title=&quot;Fotos do quinto dia&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090123Cparty?feat=directlink&quot;&gt;Veja aqui as fotos do dia &lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;h3 id=&quot;sabado-dia-24-01-2009&quot;&gt;&lt;strong&gt;Sábado  dia 24/01/2009&lt;/strong&gt;&lt;/h3&gt;
-&lt;p&gt;Após ficar até as 4 da manhã estudando na casa de um amigo, durmi um pouco e vim direto para cá! :)&lt;/p&gt;
-&lt;p&gt;Encontrei o &lt;a rel=&quot;external&quot; title=&quot;Marcelo Castellani&quot; href=&quot;http://guru-sp.com/index.php/Usu%C3%A1rio:Admin&quot;&gt;Marcelo Castellani do guru-sp&lt;/a&gt;,
-e ficamos um bom tempo batendo papo com o &lt;a rel=&quot;external&quot; title=&quot;AkitaOnRails&quot; href=&quot;http://akitaonrails.com&quot;&gt;Fabio Akita&lt;/a&gt;,
-e isso se tornou o segundo encontro do guru-sp ( que estava marcado aqui na Campus Party)! :)&lt;/p&gt;
-&lt;p&gt;Após as conversas eu peguei minha camiseta do Guru-sp com o Marcelo e
-fiquei com as camisetas do pessoal que talvez iria aparecer por aqui,
-e consegui entregar uma para o
-&lt;a rel=&quot;external&quot; title=&quot;Ricardo Yasuda&quot; href=&quot;http://blog.shadowmaru.org/&quot;&gt;Ricardo Yasuda ( Shadow11)&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Assisti um pedaço da palestra do Karlisson sobre quadrinhos, onde ele
-mostrou algumas particularidades das imagens, e fez uma tirinha
-durante a palestra ( infelizmente cheguei tarde para ver essa parte ).&lt;/p&gt;
-&lt;p&gt;Assisti um pedaço da palestra sobre app engine do pessoal do
-&lt;a rel=&quot;external&quot; title=&quot;Grupo de usuários Python de São Paulo&quot; href=&quot;http://www.pythonbrasil.com.br/moin.cgi/GrupySP&quot;&gt;GruPy&lt;/a&gt;,
-que foi bem interessante! Eles trouxeram palestrantes internacionais
-para falar sobre app engine, e o assunto foi bem legal para quem não
-conhece o app, está afim de brincar com Python e quer uma boa
-estrutura para deixar sua aplicação gratuitamente! :)&lt;/p&gt;
-&lt;p&gt;E teve várias outras palestras legais que eu gostaria de assistir, mas
-infelizmente eu só posso estar em um lugar ao mesmo tempo ( acho que
-eu preciso da filosofia &quot;Fork you&quot; do GitHub...haha ), portanto não
-pude assistir outras como a de Desenvolvimento de games com C++...&lt;/p&gt;
-&lt;p&gt;Tinha planejado ir para casa e depois ir para a casa de um amigo
-estudar a madrugada toda novamente, mas no fim das contas acabei
-ficando na Campus Party mesmo por vários motivos, e foi bem divertido
-ficar lá papeando e se divertindo com o Pessoal da
-&lt;a rel=&quot;external&quot; title=&quot;Mozilla Brasil&quot; href=&quot;http://www.mozillabrasil.org/&quot;&gt;Moz-br&lt;/a&gt;
-(Clauber-halic, &lt;a rel=&quot;external&quot; title=&quot;Griebeler&quot; href=&quot;http://griebeler.com/&quot;&gt;Bruna Griebeler&lt;/a&gt;,
-Hermano Silva e &lt;a rel=&quot;external&quot; href=&quot;http://rinaldi-rinaldi.info/&quot;&gt;Mario Rinaldi&lt;/a&gt;,
-o &lt;a rel=&quot;external&quot; title=&quot;Nerdson não vai a escola&quot; href=&quot;http://nerdson.com&quot;&gt;Karlisson&lt;/a&gt;
-e o &lt;a rel=&quot;external&quot; title=&quot;InFog&quot; href=&quot;http://infog.casoft.info/&quot;&gt;InFog&lt;/a&gt;
-(&lt;a rel=&quot;external&quot; title=&quot;Fotos&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090124Cparty?feat=directlink&quot;&gt;vejam nas fotos&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;Teve uma coisa que precisa ser comentada! Teve dois caras correndo
-pela Campus Party nesse dia, um vestido de PacMan e o outro vestido de
-fantasma com uma sirene! hahahaha! Parabens ao cara que pensou nisso,
-por que foi muito criativo, pena que não tenho as fotos.&lt;/p&gt;
-&lt;p&gt;Desmontei minha barraca e saí de lá as 6 da manhã mais ou menos. ;)&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090124Cparty?feat=directlink&quot;&gt;&lt;img src=&quot;/images/posts/campus_party_gurusp.jpg&quot; alt=&quot;Akita, Castellani e PotHix&quot; title=&quot;Akita, Castellani e PotHix&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;a rel=&quot;external&quot; title=&quot;Fotos do ultimo dia&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/20090124Cparty?feat=directlink&quot;&gt;Veja aqui as fotos do dia &lt;/a&gt;&lt;/em&gt;&lt;/p&gt;
-&lt;h3 id=&quot;consideracoes-finais&quot;&gt;Considerações finais&lt;/h3&gt;
-&lt;p&gt;A Campus Party para mim terminou no Sábado, mas domingo a area Expo
-ainda estava aberta para visitas, mas resolvi não aparecer por lá já
-que na area Expo não tinha muita coisa.&lt;/p&gt;
-&lt;p&gt;Gostei bastante do evento! Considerei como uma aventura, passar uma
-semana dormindo fora ( durmindo pouquíssimo e sem horário certo hehe
-), acessando a internet rapidíssima, comendo pouco, estudando, fazendo
-networking e se divertindo!&lt;/p&gt;
-&lt;p&gt;Conheci muitas pessoas legais (e outras que pensei que fossem legais
-e nem são), me diverti bastante, tirei fotos legais, preparei caminho
-para o futuro ( se acontecer algo eu postarei ), baixei muita coisa (
-200GB), gastei uma graninha com estacionamento e refeição e estou bem
-mais tranquilo para voltar ao trabalho depois de uma semana fazendo
-coisas que eu adoro (programar, conversar sobre tecnologia, acessar a
-internet).&lt;/p&gt;
-&lt;p&gt;Tiveram coisas bem legais acontecendo por lá e outras que não foram
-tão legais, mas é claro que todos os eventos tem seus defeitos, e esse
-evento para mim foi muito bom!&lt;/p&gt;
-&lt;p&gt;No fim das contas...pretendo voltar lá ano que vem! :D&lt;/p&gt;
-</description>
-      </item>
-      <item>
-          <title>Rails Summit Latin America (Day 2)</title>
-          <pubDate>Wed, 22 Oct 2008 00:00:00 +0000</pubDate>
-          <author>Unknown</author>
-          <link>https://pothix.com/railssummit-day2/</link>
-          <guid>https://pothix.com/railssummit-day2/</guid>
-          <description xml:base="https://pothix.com/railssummit-day2/">&lt;p&gt;Para quem não viu o meu post sobre o primeiro dia da Rails Summit,
-veja &lt;a rel=&quot;external&quot; href=&quot;http://pothix.com/blog/rails/rails-summit-latin-america&quot;&gt;aqui&lt;/a&gt;! ;)
-E agora vamos ao segundo post sobre a Rails Summit! :)&lt;/p&gt;
-&lt;p&gt;Começamos o segundo dia de Rails Summit as 8:00, e logo no começo do
-dia tivemos alguns probleminhas técnicos com energia elétrica que logo
-foi contornado com um gerador ( esse evento escala! ). Tivemos a
-abertura do dia com o &lt;a rel=&quot;external&quot; href=&quot;http://akitaonrails.com&quot;&gt;Fabio akita&lt;/a&gt;
-comentando sobre as palestras e dando recados gerais.&lt;/p&gt;
-&lt;p&gt;A primeira palestra foi dos caras da &lt;a rel=&quot;external&quot; href=&quot;http://phusion.nl&quot;&gt;Phusion&lt;/a&gt;,
-&lt;strong&gt;Hong Li Lai&lt;/strong&gt; e &lt;strong&gt;Ninh Bui&lt;/strong&gt;, que deram uma palestra muito engraçada
-e explicativa sobre o &lt;a rel=&quot;external&quot; href=&quot;http://www.modrails.com/&quot;&gt;Phusion Passenger&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Eles usaram animações, brincadeiras com a foto do Fabio Akita o que
-deixou a palestra muito divertida de ser acompanhada. Também
-comentaram sobre como é programar em Rails com várias brincadeiras com
-outras linguagens ( cofPHPcof ), comentaram sobre escalabilidade e
-outras coisas bem interessantes.&lt;/p&gt;
-&lt;p&gt;Tudo isso fora o
-&lt;a rel=&quot;external&quot; href=&quot;http://picasaweb.google.com/Willian.molinari/RailsSummit#5259262232498871314&quot;&gt;Ninh Bui vestido de Darth Vader&lt;/a&gt;. :D&lt;/p&gt;
-&lt;p&gt;Após isso tivemos a palestra por vídeo conferência do
-&lt;a rel=&quot;external&quot; href=&quot;http://blog.headius.com/&quot;&gt;Charles Nutter&lt;/a&gt; e do
-&lt;a rel=&quot;external&quot; href=&quot;http://www.bloglines.com/blog/ThomasEEnebo&quot;&gt;Thomas Enebo&lt;/a&gt; sobre Jruby.&lt;/p&gt;
-&lt;p&gt;Infelizmente tivemos alguns problemas técnicos de conexão o que deixou
-o nosso audio com um pouco de lag, e cortava um pouco a voz dependendo
-do momento, e isso fez com que minha atenção se dispersasse a todo
-momento, portanto não tenho muitos comentários para fazer sobre essa
-palestra. Mas foi bem interessante, com direito a um pequeno joguinho
-com OpenGl rodando.&lt;/p&gt;
-&lt;p&gt;A partir daqui começa o momento test no Rails Summit, pois a grande
-maioria das palestras são sobre tests, o que não é nada mal! :)&lt;/p&gt;
-&lt;p&gt;Primeiro temos a palestra do &lt;a rel=&quot;external&quot; href=&quot;http://blog.jayfields.com/&quot;&gt;Jay Fields&lt;/a&gt;
-sobre tests e selenium, onde ele fala bastante sobre a importancia
-dos tests para se proteger de antigos bugs que podem voltar ou novos
-bugs que podem aparecer quando se implementam novas features.  Ele
-comenta um pouco sobre selenium e outras coisas...Eu recomendo o post do
-&lt;a rel=&quot;external&quot; href=&quot;http://mergulhao.info/2008/10/16/rails-summit-dia-16-jay-fields&quot;&gt;Sylvestre Mergulhão&lt;/a&gt;
-sobre essa palestra.&lt;/p&gt;
-&lt;p&gt;Agora temos duas palestras consecutivas do
-&lt;a rel=&quot;external&quot; href=&quot;http://blog.davidchelimsky.net/&quot;&gt;David Chelimsky&lt;/a&gt;
-(mantenedor do Rspec) no auditório principal enquanto na outra sala
-temos &lt;a rel=&quot;external&quot; href=&quot;http://blogblogs.com.br&quot;&gt;Manuel Lemos&lt;/a&gt; e
-&lt;a rel=&quot;external&quot; href=&quot;http://www.improveit.com.br/empresa/vinicius&quot;&gt;Vinucius Teles&lt;/a&gt; palestrando
-sobre &quot;Os desafios de criar um caso de sucesso no Brasil&quot; e
-&quot;Empreendedorismo com RubyOnRails&quot; respectivamente.  Tinha que
-escolher novamente e preferi escolher as palestrar sobre testes e
-assisti as 2 do Chelimsky&lt;/p&gt;
-&lt;p&gt;O Chelimsky tem uma namorada brasileira, portanto ele consegue falar
-um pouco de português, mas ele decidiu dar a palestra em inglês por
-não ter fluência.  Na primeira palestra tivemos o conceito de
-&lt;a rel=&quot;external&quot; href=&quot;http://en.wikipedia.org/wiki/Behavior_driven_development&quot;&gt;BDD&lt;/a&gt;,
-onde você escreve primeiramente os seus testes e eles vão &quot;te
-lembrando&quot; como continuar escrevendo o seu código. Os exemplos dados
-pelo Chelimsky foram bem didáticos e interessantes. Vimos User
-Stories, e uns exemplos na pratica utilizando Rspec.  Foi passado um
-&quot;conceito&quot; de como fazer testes: Escrever um teste que falha, fazer o
-teste passar, refatorar o código procurando pelos famosos &quot;Maus
-cheiros&quot;. Já na segunda palestra ele extendeu a primeira e agora
-começou a falar mais sobre o
-&lt;a rel=&quot;external&quot; href=&quot;http://blog.davidchelimsky.net/2008/9/22/cucumber&quot;&gt;cucumber&lt;/a&gt;, que
-parece muito interessante para usar!&lt;/p&gt;
-&lt;p&gt;Para mudar um pouco eu resolvi ir numa palestra sobre testes ( hehe )
-dessa vez foi a palestra do &lt;a rel=&quot;external&quot; href=&quot;https://www.dtsato.com/&quot;&gt;Danilo Sato&lt;/a&gt; sobre
-&quot;testes automatizados -
-&lt;a rel=&quot;external&quot; href=&quot;http://en.wikipedia.org/wiki/Test-driven_development&quot;&gt;TDD&lt;/a&gt;&quot;, onde
-ele mostrou algumas ferramentas e deu algumas dicas sobre como ele
-começou com testes, sobre dificuldades, vantagens de testar, alguns
-problemas que você pode se deparar e possíveis soluções para os
-mesmos, comentou sobre os &quot;maus cheiros&quot; dos testes, fez algumas
-recomendações bibliográficas interessante alem de comentar tambem
-sobre &lt;a rel=&quot;external&quot; href=&quot;http://en.wikipedia.org/wiki/Mock_Object&quot;&gt;MOCK&lt;/a&gt; e
-&lt;a rel=&quot;external&quot; href=&quot;http://synthesis.rubyforge.org/&quot;&gt;Synthesis&lt;/a&gt; tambem.&lt;/p&gt;
-&lt;p&gt;Agora tivemos a palestra do&lt;a rel=&quot;external&quot; href=&quot;http://rubyforge.org/projects/rubyinstaller/&quot;&gt; Luis Lavena que é o criador do
-One-click-installer para
-windows&lt;/a&gt;, que veio
-falar sobre produtividade trabalhando em rails com windows e outras
-questões tendo o windows como base.&lt;/p&gt;
-&lt;p&gt;Enquanto isso tínhamos uma palestra sobre Jruby com o
-&lt;a rel=&quot;external&quot; href=&quot;http://fabiokung.com/&quot;&gt;Fabio Kung&lt;/a&gt; na outra sala.&lt;/p&gt;
-&lt;p&gt;Nesse momento eu decidi não participar de nenhuma das duas e fiquei
-conversando com os Railers que estavam reunidos lá fora prontos para
-gravar um vídeo-cast que no fim das contas após mais de 30 minutos de
-&quot;gravação&quot; descobrimos que não estava gravando, portanto a única parte
-do vídeo que temos é a apresentação da galera. ¬¬ Mesmo com esse
-pequeno problema com a não gravação do vídeo, foi muito interessante
-interagir com os Railers e conhecer pessoalmente toda essa galera que
-eu só conhecia por nickname ou e-mail.&lt;/p&gt;
-&lt;p&gt;Tivemos agora uma propaganda da &lt;a rel=&quot;external&quot; href=&quot;http://br.sun.com/&quot;&gt;Sun&lt;/a&gt; (que é
-um dos patrocinadores do evento) sobre Open Souce comentando sobre a
-plataforma &lt;a rel=&quot;external&quot; href=&quot;http://java.com&quot;&gt;Java&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;http://opensolaris.org/os/&quot;&gt;OpenSolaris&lt;/a&gt;
-e outras questões ligadas a Open Souce, que não deixou de ser
-interessante! :)&lt;/p&gt;
-&lt;p&gt;Chegamos ao momento da ultima palestra do evento, dada pelo
-&lt;a rel=&quot;external&quot; href=&quot;http://obiefernandez.com/&quot;&gt;Obie Fernandez&lt;/a&gt; (que lembra bastante o
-&lt;a href=&quot;/images/posts/rails_summit_day2_jack_black.jpg&quot;&gt;Jack Black&lt;/a&gt; nas fotos),
-que foi &lt;strong&gt;muito interessante&lt;/strong&gt; !!&lt;/p&gt;
-&lt;p&gt;O Obie comentou sobre a &lt;a rel=&quot;external&quot; href=&quot;http://www.hashrocket.com/&quot;&gt;HashRocket&lt;/a&gt; e
-seus meios de trabalho. Explicou os métodos de desenvolvimento ágil
-que eles utilizam, como funcionam os seus meios de negócio, seus meios
-de contratação e suas diversões!&lt;/p&gt;
-&lt;p&gt;Achei muito interessante o meio que ele diz usar para contratar, que é
-chamar a pessoa para trabalhar na empresa por uma semana e assim
-descobrir se ela é boa mesmo para trabalhar lá ou não. Achei muito
-interessante e gostaria que coisas desse tipo tambem funcionasse aqui
-no Brasil, mas infelizmente as coisas são bem diferentes por aqui,
-tanto por questões contratuais como por outras questões tambem.&lt;/p&gt;
-&lt;p&gt;Outra coisa que ele comentou que eu achei muito interessante foi o
-enfoque em &lt;strong&gt;se divertir&lt;/strong&gt; apesar de estar no trabalho, estamos
-fazendo o que gostamos e temos que ter bons momentos! Achei legal as
-fotos das festas com todo mundo pulando na piscina e tal, acho que
-isso que realmente faz uma equipe motivada!&lt;/p&gt;
-&lt;p&gt;Realmente o Obie fechou com chave de ouro o Rails Summit 2008! :)&lt;/p&gt;
-&lt;h3 id=&quot;consideracoes-final-da-rails-summit&quot;&gt;Considerações final da Rails Summit&lt;/h3&gt;
-&lt;p&gt;O evento terminou rendendo um &lt;a rel=&quot;external&quot; href=&quot;http://github.com/railssummit/morena_opensource/tree/master&quot;&gt;projeto no
-GitHub&lt;/a&gt;
-que já tem várias contribuições! :P&lt;/p&gt;
-&lt;p&gt;Espero que seja o primeiro de muitos e que eu possa estar presente em
-todos os subsequentes!&lt;/p&gt;
-&lt;p&gt;Meus parabéns ao &lt;a rel=&quot;external&quot; href=&quot;http://akitaonrails.com&quot;&gt;Fabio akita&lt;/a&gt; que foi o
-organizador principal do evento e correu bastante para que tudo isso
-se tornasse realidade!
-E parabens a &lt;a rel=&quot;external&quot; href=&quot;http://www.locaweb.com.br&quot;&gt;Locaweb&lt;/a&gt; por contribuir
-para esse projeto!&lt;/p&gt;
 </description>
       </item>
     </channel>
