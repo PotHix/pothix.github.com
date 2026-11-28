@@ -7,7 +7,7 @@ aliases=[
 ]
 
 [taxonomies]
-tags = ["english"," tech"]
+tags = ["english","tech"]
 +++
 I was playing with Archlinux in the last 3 or 4 years and last year I decided to
 reboot my configuration files and start using Xfce.
