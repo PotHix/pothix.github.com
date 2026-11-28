@@ -23,7 +23,7 @@ evitando colocar código.
 
 Os slides da palestra foram esses:
 
-<iframe src="http://www.slideshare.net/slideshow/embed_code/8069932"
+<iframe loading="lazy" src="https://www.slideshare.net/slideshow/embed_code/8069932"
 width="425" height="355" frameborder="0" marginwidth="0"
 marginheight="0" scrolling="no"></iframe>
 
@@ -34,7 +34,7 @@ que falar do Akihabara e para os amigos da
 
 Um amigo que estava assistindo a palestra fez o favor de gravar para mim:
 
-<iframe src="http://player.vimeo.com/video/24100947?title=0&amp;byline=0&amp;portrait=0" width="400" height="300" frameborder="0"></iframe>
+<iframe loading="lazy" src="https://player.vimeo.com/video/24100947?title=0&amp;byline=0&amp;portrait=0" width="400" height="300" frameborder="0"></iframe>
 
 Vou colocar mais exemplos e código para as próximas apresentações desse tema.
 Sugestões e críticas construtivas são bem vindas! ;)

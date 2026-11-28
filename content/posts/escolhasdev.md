@@ -30,7 +30,7 @@ palestra é mostrar as opções que temos para cada uma dessas etapas.
 
 Esses são os slides da palestra:
 
-<iframe src="http://www.slideshare.net/PotHix/slideshelf" width="490px" height="470px" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:none;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe>
+<iframe loading="lazy" src="https://www.slideshare.net/PotHix/slideshelf" width="490px" height="470px" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:none;" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe>
 
 Demorei para publicar esse post porque o encontro Locaweb de São Paulo
 foi gravado e eu estava esperando liberarem os vídeos para eu poder

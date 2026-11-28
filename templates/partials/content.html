@@ -1,0 +1,16 @@
+{#- The page content with width/height added to local images, so the browser
+    reserves their space before they load: the page doesn't jump as images
+    arrive, and lazy loading only fetches the ones near the screen. -#}
+{%- for part in page.content | split(pat='<img src="') -%}
+    {%- if loop.first -%}
+        {{ part | safe }}
+    {%- else -%}
+        {%- set src = part | split(pat='"') | first -%}
+        {%- if src is starting_with(pat="/") -%}
+            {%- set meta = get_image_metadata(path=src, allow_missing=true) -%}
+        {%- else -%}
+            {%- set meta = false -%}
+        {%- endif -%}
+        <img {% if meta %}width="{{ meta.width }}" height="{{ meta.height }}" {% endif %}src="{{ part | safe }}
+    {%- endif -%}
+{%- endfor -%}

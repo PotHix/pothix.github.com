@@ -29,7 +29,7 @@ minha solução para isso foi preparar os slides de uma forma que eu
 conseguisse falar mais ou menos de determinados assuntos baseado no
 conhecimento do pessoal. Os slides que saíram foram esses:
 
-<iframe src="//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe>
+<iframe loading="lazy" src="//www.slideshare.net/slideshow/embed_code/key/bCel8ASrPtnGEv" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe>
 
 Quando perguntei para o pessoal quem já utilizava, quem nunca abriu
 (ou não conseguiu sair...heheh) e que usa como editor principal, eu
@@ -38,7 +38,7 @@ descobri que estava equilibrado. Portanto segui uma linha mais comum.
 Tive a sorte do [agaelebe](http://www.agaelebe.com.br) gravar (valeu
 Hugo!), e portanto temos o vídeo tambem:
 
-<iframe width="420" height="315" src="https://www.youtube.com/embed/uhYqwZh61yQ" frameborder="0" allowfullscreen></iframe>
+<iframe loading="lazy" width="420" height="315" src="https://www.youtube.com/embed/uhYqwZh61yQ" frameborder="0" allowfullscreen></iframe>
 
 Qualquer dúvida, comentário ou sugestão é só postar aqui! :)
 

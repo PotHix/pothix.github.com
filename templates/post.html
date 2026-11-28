@@ -14,7 +14,7 @@
     <details open><summary>Table of Contents</summary>{{< toc.list items={page.toc} />}}</details>
     <hr>
     {% endif %}
-    {{ page.content | safe }}
+    {% include "partials/content.html" %}
 </article>
 <hr>
 <div class="meta">{% include "partials/tags.html" %}</div>

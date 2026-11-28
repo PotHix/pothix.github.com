@@ -12,6 +12,7 @@ taxonomies = [
 ]
 
 [markdown]
+lazy_async_image = true
 
 [markdown.highlighting]
 theme = "one-dark-pro"

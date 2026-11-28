@@ -23,9 +23,9 @@ etc).
 Vou descrever um pouco do que fizemos e como organizamos, mas vai ser apenas um
 resumo do que falamos na nossa palestra no Guru-SP:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/J2yDMOHCYak" frameborder="0" allowfullscreen></iframe>
+<iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/J2yDMOHCYak" frameborder="0" allowfullscreen></iframe>
 
-<iframe src="http://www.slideshare.net/slideshow/embed_code/15490608" width="427" height="356" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px" allowfullscreen webkitallowfullscreen mozallowfullscreen> </iframe>
+<iframe loading="lazy" src="https://www.slideshare.net/slideshow/embed_code/15490608" width="427" height="356" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px" allowfullscreen webkitallowfullscreen mozallowfullscreen> </iframe>
 
 Obrigado pelo vídeo Agaelebe!
 

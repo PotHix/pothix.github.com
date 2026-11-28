@@ -8,7 +8,7 @@
     <details open><summary>Table of Contents</summary>{{< toc.list items={page.toc} />}}</details>
     <hr>
     {% endif %}
-    {{ page.content | safe }}
+    {% include "partials/content.html" %}
 </article>
 {% if page.taxonomies.tags is defined %}
 <hr>
