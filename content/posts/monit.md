@@ -54,7 +54,7 @@ o que o monit deve monitorar e quais critérios deve usar.
 
 Você pode pegar alguns exemplos de arquivos
 [como o do pessoal do mongrel](https://web.archive.org/web/20090227032935/http://mongrel.rubyforge.org:80/browser/trunk/examples/monitrc "Arquivo do pessoal do mongrel"),
-ou até mesmo [da documentação oficial do monit](http://mmonit.com/monit/documentation/monit.html#how_to_monitor ".monitrc exemplo na documentação oficial")
+ou até mesmo [da documentação oficial do monit](https://mmonit.com/monit/documentation/monit.html#CONFIGURATION-EXAMPLES ".monitrc exemplo na documentação oficial")
 e criar o seu baseado nele. A syntax desse arquivo é de fácil
 entendimento. :)
 
@@ -67,7 +67,7 @@ Com todas as configurações arrumadas o monit já pode ser iniciado:
     monit
 
 E agora você já tem vários comandos para utilizar, é só dar uma lida na
-[documentação do monit para ver o que é possível fazer](http://mmonit.com/monit/documentation/monit.html#general_operation "Comandos do monit").
+[documentação do monit para ver o que é possível fazer](https://mmonit.com/monit/documentation/monit.html#Arguments "Comandos do monit").
 
 Espero que seja útil para quem ainda não usa nenhuma ferramente de
 monitoração e gostou do monit. :)

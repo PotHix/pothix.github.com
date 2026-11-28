@@ -96,7 +96,7 @@ it's not like other projects I tried and gave up quickly, it shows/points to
 everything you need to know.
 
 If we refer to [the build system
-section](https://github.com/rust-lang/rust/blob/master/CONTRIBUTING.md#the-build-system),
+section](https://github.com/rust-lang/rust/blob/1d2a314ef5d0337386b7a6f45eaccba5ef898623/CONTRIBUTING.md#the-build-system),
 we will be quickly introduced to the build script (`x.py`) and to [a complete
 guide about how the compiler
 works](https://rust-lang.github.io/rustc-guide/building/how-to-build-and-run.html)!
@@ -218,7 +218,7 @@ for this particular case I was trying to solve.
 ### Creating the pull request
 
 [To create a Pull Request, we can refer to this section in the Rust
-documentation](https://github.com/rust-lang/rust/blob/master/CONTRIBUTING.md#pull-requests).
+documentation](https://github.com/rust-lang/rust/blob/1d2a314ef5d0337386b7a6f45eaccba5ef898623/CONTRIBUTING.md#pull-requests).
 I used that to create mine and mention Esteban.
 
 There are some bots to help the community to take care of managing the PRs, so

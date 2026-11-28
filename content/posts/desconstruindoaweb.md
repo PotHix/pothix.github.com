@@ -125,7 +125,7 @@ incomunicável por algumas horas. Durante as próximas 2-3 horas, não haiva
 comunicador, e-mail, celular ou qualquer outra coisa que pudesse tirar a minha
 atenção.
 
-Eu tenho uma _playlist_ no [Google Music](https://play.google.com/music) só com
+Eu tenho uma _playlist_ no [Google Music](https://music.youtube.com) só com
 músicas que me ajudam na concentração. Quando não estava usando essa _playlist_,
 eu usava apenas barulho de chuva com o site
 [rain.today](http://rain.today/). Quem me conhece sabe que eu não sou de comprar

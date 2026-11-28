@@ -20,7 +20,7 @@ básicas, mas que são bem úteis quando você estiver usando o Git
 ativamente!
 
 Antes de mais nada precisamos instalar o Git, portanto é só baixar ele
-no [repositório oficial](http://git.or.cz/#download) e fazer a
+no [repositório oficial](https://git-scm.com/downloads) e fazer a
 instalação referente ao seu sistema operacional.
 
 * No meu Slackware já veio o Git instalado belezinha, portanto foi moleza! No máximo eu atualizei com o SlackPkg.
