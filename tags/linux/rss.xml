@@ -571,7 +571,7 @@ processo, sempre tinha que ficar pesquisando para ver se achava algo
 relacionado a isso, e nunca funcionava.&lt;/p&gt;
 &lt;p&gt;Quando se pesquisa no Google sobre configurar o Pidgin para usar o IM
 do seu Google Apps, você geralmente cai
-&lt;a rel=&quot;external&quot; title=&quot;Google Apps Gtalk on Pidgin&quot; href=&quot;http://www.google.com/support/a/bin/answer.py?hl=en&amp;amp;answer=49147&quot;&gt;nessa página&lt;/a&gt;,
+&lt;a rel=&quot;external&quot; title=&quot;Google Apps Gtalk on Pidgin&quot; href=&quot;https://web.archive.org/web/20090324094149/http://www.google.com/support/a/bin/answer.py?answer=49147&quot;&gt;nessa página&lt;/a&gt;,
 onde está errado...&lt;/p&gt;
 &lt;p&gt;As configurações corretas para se usar são as seguintes:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    Aba &amp;quot;Basic&amp;quot;:&lt;/span&gt;&lt;/span&gt;
@@ -1160,7 +1160,7 @@ para ver algo em algum dos servidores prefiro configurar desse modo.&lt;/p&gt;
 exemplo &quot;ssh server&quot;), Hostname é o IP do server, User é o usuário no
 servidor e ForwardAgent para usar o nosso ssh-agent.&lt;/p&gt;
 &lt;p&gt;Tem um totorial bem legal sobre
-&lt;a rel=&quot;external&quot; href=&quot;http://www.guiadohardware.net/tutoriais/dominando-ssh/pagina3.html&quot;&gt;configuração de SSH no guia do Hardware&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20090524175550/http://www.guiadohardware.net:80/tutoriais/dominando-ssh/pagina3.html&quot;&gt;configuração de SSH no guia do Hardware&lt;/a&gt;
 que explica algumas opções.&lt;/p&gt;
 &lt;p&gt;Vamos agora configurar o nosso ssh-agent, que é um agente de
 autenticação que gerencia as nossas conexões ssh na sua seção de
