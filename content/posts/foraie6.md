@@ -13,7 +13,7 @@ tags = ["tech"]
 +++
 Já está mais do que na hora de eu fazer um post sobre isso, e acho que
 não há momento mais propício do que esse afinal, até o Google já está
-dando alertas[sobre isso no Gmail](http://www.tgdaily.com/html_tmp/content-view-40785-140.html "Google corta o suporte ao IE6 no Gmail").
+dando alertas[sobre isso no Gmail](https://web.archive.org/web/20090116092854/http://tgdaily.com:80/html_tmp/content-view-40785-140.html "Google corta o suporte ao IE6 no Gmail").
 Sabemos que o Gmail é não é o serviço mais acessado do Google, mas
 isso já é uma grande ajuda para alertar os desavisados que esse
 navegador já passou da hora de deixar de existir, e quem sabe num
@@ -22,8 +22,8 @@ resolva fazer algo parecido com o Orkut! :)
 
 Há muito na internet sobre o quanto o IE6 é ruim, e minha opinião não
 difere muito da opinião dita em posts como o do
-[Fabio Akita](http://www.akitaonrails.com/2009/1/5/off-topic-abaixo-ie-6 "Abaixo o IE6"),
-ou do [Canha](http://digitalpaperweb.com.br/ezine/development/campanha-pare-o-ie6 "Campanha pare o IE6")
+[Fabio Akita](https://web.archive.org/web/20090119120853/http://akitaonrails.com:80/2009/1/5/off-topic-abaixo-ie-6 "Abaixo o IE6"),
+ou do [Canha](https://web.archive.org/web/20090123023012/http://digitalpaperweb.com.br:80/ezine/development/campanha-pare-o-ie6 "Campanha pare o IE6")
 por exemplo ( O logo ao lado foi tirado do blog do
 [Fabio Akita](http://akitaonrails.com "AkitaOnRails") todos os
 créditos para ele! ).
@@ -49,7 +49,7 @@ Já ouvi argumentos de pessoas que gostam do visual do IE6, que é
 totalmente aceitável, afinal, qualquer pessoa pode usar o que acha
 mais legal, bonito, fácil.,ou sei lá o que consideram, mas se for
 somente por isso você pode seguir a
-[dica que o canha deu no post dele](http://digitalpaperweb.com.br/ezine/development/campanha-pare-o-ie6 "Tema do IE6 para o Firefox"):
+[dica que o canha deu no post dele](https://web.archive.org/web/20090123023012/http://digitalpaperweb.com.br:80/ezine/development/campanha-pare-o-ie6 "Tema do IE6 para o Firefox"):
 
 > No Firefox, inclusive há um [tema que se parece com o IE6](https://addons.mozilla.org/pt-BR/firefox/addon/7944 "") para você não se sentir perdido. E o melhor: todos estes navegadores possuem versão em português.
 

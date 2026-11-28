@@ -26,7 +26,7 @@ as métricas que eu coletei.
 ### Como começou
 
 Há muito tempo atrás, por volta de 2010, eu participei do
-[DevInSampa](http://devinsampa.com.br/). Esse era um evento muito legal que não
+[DevInSampa](https://web.archive.org/web/20150731131810/http://devinsampa.com.br:80/). Esse era um evento muito legal que não
 era focado em uma tecnologia específica e tinha como única finalidade trazer
 vários assuntos legais da área de desenvolvimento.
 
@@ -38,7 +38,7 @@ tanto que o DevInSampa morreu no meio do caminho. :(
 
 A procrastinação durou até o meio do ano de 2015, quando o
 [Bruno Costa](https://twitter.com/brunoadacosta) me chamou para
-palestrar no [DevInSantos](http://www.devinsantos.com.br/)! Até o nome
+palestrar no [DevInSantos](https://web.archive.org/web/20161014014233/http://www.devinsantos.com.br/)! Até o nome
 do evento era parecido, era uma segunda chance para fazer a palestra
 perdida.
 
@@ -216,8 +216,8 @@ de código.
 
 Revisão é uma parte importante do processo e consumiu **25%** do tempo total. Eu
 chamei 4 revisores técnicos competentes para me ajudar no processo (obrigado
-novamente [Milhouse](http://milhouseonsoftware.com/),
-[Daniel Sousa](https://www.broota.com.br/quem-somos),
+novamente [Milhouse](https://web.archive.org/web/20161004092522/http://milhouseonsoftware.com/),
+[Daniel Sousa](https://web.archive.org/web/20160323063357/http://www.broota.com.br:80/quem-somos),
 [Mateus Linhares](https://twitter.com/mateuslinhares) e
 [Vinibaggio](https://twitter.com/vinibaggio)) que sempre me davam suas opiniões
 sinceras sobre o conteúdo. Além disso eu contei também com uma revisora da casa

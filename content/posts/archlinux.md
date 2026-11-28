@@ -73,7 +73,7 @@ tiling in a different way.
 It's possible to use configuration managers for this task (like
 [Salt](https://saltstack.com/),
 [Ansible](https://www.ansible.com/),
-[Chef solo](https://docs.chef.io/chef_solo.html) and so on) but I preferred to
+[Chef solo](https://web.archive.org/web/20170707221343/https://docs.chef.io/chef_solo.html) and so on) but I preferred to
 use a simpler way.
 
 All configurations to recreate this environment is available in
@@ -100,7 +100,7 @@ of my time, I decided to give it a break for some time.
 But the best one until now is
 the [linux-ck](https://wiki.archlinux.org/index.php/linux-ck). It is the Linux
 kernel with the patches
-from [Con Kolivas](http://users.on.net/~ckolivas/kernel/). There is a different
+from [Con Kolivas](https://web.archive.org/web/20170805164252/http://users.on.net:80/~ckolivas/kernel/). There is a different
 scheduler running and some other improvements. It was made with desktop
 performance in mind (just like `linux-zen`, that uses the same scheduler from
 `linux-ck`).

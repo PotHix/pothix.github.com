@@ -16,7 +16,7 @@ describe how I'm dealing with it in 2021.
 
 ## Tool
 
-As you probably know, [I work for Doist](/post/doist) for some time now,
+As you probably know, [I work for Doist](/doist/) for some time now,
 and I'm a Todoist user since 2007, so the my tool of choice is quite obvious.
 
 I love how [Todoist](https://Todoist.com) brings simplicity to creating and

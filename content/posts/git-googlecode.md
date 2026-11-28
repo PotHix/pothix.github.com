@@ -16,7 +16,7 @@ projeto do
 [vimbook](http://code.google.com/p/vimbook "Projeto do VimmBook no Google Code"),
 que está no Google Code.
 
-Como o Google Code só usa [Subversion](http://subversion.tigris.org/ "Subversion Main Page")
+Como o Google Code só usa [Subversion](https://web.archive.org/web/20090420115121/http://subversion.tigris.org:80/ "Subversion Main Page")
 (infelizmente) e eu sou do mundo [Git](http://git.or.cz/index.html),
 resolvi usar a ferramenta Git para lidar com SVN, o
 [git-svn](http://www.kernel.org/pub/software/scm/git/docs/git-svn.html)!
@@ -32,7 +32,7 @@ para o Wordpress. No fim das contas, depois desse problema com o
 Wordpress eu só tinha abominado o git-svn, mas agora eu estou
 começando a descobrir o seu valor.
 
-Meus agradecimentos ao [Carlan Calazans](http://carlancalazans.com/)
+Meus agradecimentos ao [Carlan Calazans](https://web.archive.org/web/20090405212129/http://carlancalazans.com:80/)
 que me deu umas dicas de Git-svn quando eu comecei a
 tentar usar no projeto do plugin, que naquele momento não me fora de
 grande serventia, mas depois ajudaram bastante! ;)

@@ -33,9 +33,9 @@ patrocinar o projeto entre em contato com os responsáveis pela
 Parabéns a todos envolvidos no projeto. 😉
 
 [Ruby Inside Brasil]: <http://www.rubyinside.com.br/> "Ruby Inside Brasil"
-[promoção que eles fizeram]: <http://www.rubyinside.com.br/concorra-a-dois-workshops-mao-na-massa-ruby-e-rails-tempo-real-885> "Concorra a dois Workshops de Ruby"
+[promoção que eles fizeram]: <https://web.archive.org/web/20090331053144/http://www.rubyinside.com.br:80/concorra-a-dois-workshops-mao-na-massa-ruby-e-rails-tempo-real-885> "Concorra a dois Workshops de Ruby"
 [Ruby Inside]: <http://www.rubyinside.com/> "Ruby Inside"
 [Peter Cooper]: <http://www.workingwithrails.com/person/5159-peter-cooper> "Peter Cooper"
-[Carlos Brando]: <http://nomedojogo.com> "Nome do Jogo"
-[vários outros colaboradores]: <http://www.rubyinside.com.br/sobre-nos> "Colaboradores do projeto"
+[Carlos Brando]: <https://web.archive.org/web/20081023054344/http://www.nomedojogo.com:80/> "Nome do Jogo"
+[vários outros colaboradores]: <https://web.archive.org/web/20090221025412/http://www.rubyinside.com.br:80/sobre-nos> "Colaboradores do projeto"
 [página de contato]: <http://www.rubyinside.com.br/contato> "Contato"

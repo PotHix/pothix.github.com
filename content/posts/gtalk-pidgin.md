@@ -12,7 +12,7 @@ date = "2009-05-09"
 tags = ["tech","linux"]
 +++
 Resolvi postar sobre isso depois de passar por 3 empresas que usam o
-[Google Apps for your Domain](http://www.google.com/apps/intl/en/business/index.html "Google Apps")
+[Google Apps for your Domain](https://web.archive.org/web/20090522183405/http://www.google.com/apps/intl/en/business/index.html "Google Apps")
 e eu sempre esbarrar com o maldito probleminha ao se configurar o Pidgin.
 
 Pensei que isso era burrice minha de não ver a configuração correta,

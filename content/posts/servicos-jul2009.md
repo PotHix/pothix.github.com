@@ -18,7 +18,7 @@ tempo )
 
 #### Wakoopa
 
-O [Wakoopa](http://wakoopa.com/pothix "Wakoopa") é um software que
+O [Wakoopa](https://web.archive.org/web/20090615153143/http://wakoopa.com:80/PotHix "Wakoopa") é um software que
 você instala em seu computador e ele lhe dá estatísticas do que você
 mais usa, entre aplicações desktop e webapps! Mas isso não é o melhor
 disso tudo! O melhor é que ele se integra com uma conta que você tem

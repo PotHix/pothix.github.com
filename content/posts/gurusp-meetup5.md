@@ -14,7 +14,7 @@ tags = ["events","ruby","tech"]
 [![Foto do pessoal reunido com seus notebooks no encontro](/images/posts/5_encontro_guru.jpg "Quinto encontro do Guru-sp")](/images/posts/5_encontro_guru.jpg "")
 
 Nesse sábado aconteceu o
-[quinto encontro do Guru-sp](http://guru-sp.com/index.php/Quinto_Encontro "Quinto encontro do Guru-sp")! :)
+[quinto encontro do Guru-sp](https://web.archive.org/web/20090725100651/http://guru-sp.com:80/index.php/Quinto_Encontro "Quinto encontro do Guru-sp")! :)
 
 O encontro estava marcado para as 10 da manhã com uma seção para
 iniciantes e começou as 10:30 ( sempre atrasa um pouquinho né? hehe ),
@@ -37,7 +37,7 @@ e mais algumas outras coisas bem interessantes que fomentaram uma
 ótima discussão sobre quais os melhores padrões para se seguir quando
 se constrói uma aplicação Rails (sim, falamos tomando como base uma
 aplicação Rails), como utilizar plugins como o
-[ResourceController](http://github.com/giraffesoft/resource_controller/tree/master "ResourceController on GitHub")
+[ResourceController](https://web.archive.org/web/20090713225802/http://github.com:80/giraffesoft/resource_controller/tree/master "ResourceController on GitHub")
 (que tem seus prós e contras), manter seus scripts num lugar diferente
 da pasta scripts, que é a pasta padrão para scripts "internos" do
 Rails e tentar centralizar em uma pasta dentro de lib, além de usar
@@ -50,7 +50,7 @@ programadores para comer a bater papo! :)
 #### DataMapper
 
 Após o almoço tivemos a palestra sobre
-[DataMapper](http://datamapper.org/doku.php "DataMapper") do
+[DataMapper](https://web.archive.org/web/20090803025451/http://datamapper.org/doku.php "DataMapper") do
 [@rafaelrosafu](http://www.rafaelrosafu.com "Rafael Rosa") (olha ele
 aí novamente!) que explicou muito bem dando várias referências sobre
 o seu blog pessoal e como ele fez para utilizar o DataMapper ao invés

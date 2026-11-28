@@ -53,7 +53,7 @@ Agora você deve criar o seu próprio arquivo de configuração dizendo
 o que o monit deve monitorar e quais critérios deve usar.
 
 Você pode pegar alguns exemplos de arquivos
-[como o do pessoal do mongrel](http://mongrel.rubyforge.org/browser/trunk/examples/monitrc "Arquivo do pessoal do mongrel"),
+[como o do pessoal do mongrel](https://web.archive.org/web/20090227032935/http://mongrel.rubyforge.org:80/browser/trunk/examples/monitrc "Arquivo do pessoal do mongrel"),
 ou até mesmo [da documentação oficial do monit](http://mmonit.com/monit/documentation/monit.html#how_to_monitor ".monitrc exemplo na documentação oficial")
 e criar o seu baseado nele. A syntax desse arquivo é de fácil
 entendimento. :)

@@ -50,7 +50,7 @@ If you're reading this the probability that you asked me "WTF PotHix
 means" is really high, so I redirected you to this page where I tried
 to explain the reason of that silly nickname.
 
-Back when [Diablo II](http://us.blizzard.com/en-us/games/d2/) was a
+Back when [Diablo II](https://web.archive.org/web/20190406024250/http://us.blizzard.com/en-us/games/d2/) was a
 hit I had a [Paladin](http://diablo.gamepedia.com/Paladin_(Diablo_II))
 char and was playing Diablo a lot with my friends. In the same time I
 found that was really boring to create new accounts on some websites

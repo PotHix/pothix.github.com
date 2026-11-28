@@ -12,11 +12,11 @@ date = "2009-01-07"
 tags = ["english","linux","ruby","tech"]
 +++
 I writing this post to help my friends of
-[Rubylearning](http://rubylearning.org/class/ "Rubylearning.org") with
-a little [Merb](http://merbivore.com/ "Merb Official Home Page")
+[Rubylearning](https://web.archive.org/web/20090105215626/http://rubylearning.org/class/ "Rubylearning.org") with
+a little [Merb](https://web.archive.org/web/20090126202810/http://merbivore.com:80/? "Merb Official Home Page")
 application deployment on [Locaweb](http://www.locaweb.com.br "Locaweb").
 I'm just translating some informations that you can find
-[here](http://prodblog.locaweb.com.br/2008/11/11/suporte-a-merb-10-na-hospedagem-compartilhada-linux/ "Merb on Linux Share Host (in portuguese )") in portuguese.
+[here](https://web.archive.org/web/20081226124231/http://prodblog.locaweb.com.br:80/2008/11/11/suporte-a-merb-10-na-hospedagem-compartilhada-linux/ "Merb on Linux Share Host (in portuguese )") in portuguese.
 
 Lets get started! :D
 

@@ -43,7 +43,7 @@ maquina, pois eu descobri que o Kurumin 4.2 funcionava com meu moden
 Intel537Ep.
 
 Posteriormente quando comecei a fazer
-[ETE](http://www.centropaulasouza.sp.gov.br/Ete/Escolas/Metrop_Sao_Paulo/Diadema_ETEC_Diadema.html),
+[ETE](https://web.archive.org/web/20081223054718/http://www.centropaulasouza.sp.gov.br:80/Ete/Escolas/Metrop_Sao_Paulo/Diadema_ETEC_Diadema.html),
 e lá eu tinha matérias como C# e VB.net onde eu tinha que usar o
 [Visual Studio](http://msdn.microsoft.com/en-us/vstudio/default.aspx),
 portanto precisava do Windows instalado novamente, e

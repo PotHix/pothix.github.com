@@ -22,7 +22,7 @@ que é o programinha vai ativar o num facilmente.
 
 Podemos instalar
 [ele](http://slackbuilds.org/repository/12.1/system/numlockx/) via
-[SlackBuilds](http://pothix.com/blog/slackware/facilitando-a-instalacao-no-slackware)
+[SlackBuilds](/slackware-pacotes/)
 que eu uso muito!
 
 Após baixar o `numlockx.tar.gz` e o numlockx-.version.tar.gz`

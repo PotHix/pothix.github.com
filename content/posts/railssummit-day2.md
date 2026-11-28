@@ -13,7 +13,7 @@ tags = ["events","ruby","tech"]
 series = ["Rails Summit"]
 +++
 Para quem não viu o meu post sobre o primeiro dia da Rails Summit,
-veja [aqui](http://pothix.com/blog/rails/rails-summit-latin-america)! ;)
+veja [aqui](/railssummit-day1/)! ;)
 E agora vamos ao segundo post sobre a Rails Summit! :)
 
 Começamos o segundo dia de Rails Summit as 8:00, e logo no começo do
@@ -38,7 +38,7 @@ Tudo isso fora o
 
 Após isso tivemos a palestra por vídeo conferência do
 [Charles Nutter](http://blog.headius.com/ "") e do
-[Thomas Enebo](http://www.bloglines.com/blog/ThomasEEnebo "") sobre Jruby.
+[Thomas Enebo](https://web.archive.org/web/20081028104800/http://www.bloglines.com:80/blog/ThomasEEnebo "") sobre Jruby.
 
 Infelizmente tivemos alguns problemas técnicos de conexão o que deixou
 o nosso audio com um pouco de lag, e cortava um pouco a voz dependendo
@@ -62,7 +62,7 @@ Agora temos duas palestras consecutivas do
 [David Chelimsky](http://blog.davidchelimsky.net/ "")
 (mantenedor do Rspec) no auditório principal enquanto na outra sala
 temos [Manuel Lemos](http://blogblogs.com.br "") e
-[Vinucius Teles](http://www.improveit.com.br/empresa/vinicius "") palestrando
+[Vinucius Teles](https://web.archive.org/web/20080926102228/http://www.improveit.com.br:80/empresa/vinicius "") palestrando
 sobre "Os desafios de criar um caso de sucesso no Brasil" e
 "Empreendedorismo com RubyOnRails" respectivamente.  Tinha que
 escolher novamente e preferi escolher as palestrar sobre testes e
@@ -80,7 +80,7 @@ Stories, e uns exemplos na pratica utilizando Rspec.  Foi passado um
 teste passar, refatorar o código procurando pelos famosos "Maus
 cheiros". Já na segunda palestra ele extendeu a primeira e agora
 começou a falar mais sobre o
-[cucumber](http://blog.davidchelimsky.net/2008/9/22/cucumber ""), que
+[cucumber](https://web.archive.org/web/20081019194159/http://blog.davidchelimsky.net:80/2008/9/22/cucumber ""), que
 parece muito interessante para usar!
 
 Para mudar um pouco eu resolvi ir numa palestra sobre testes ( hehe )
@@ -93,11 +93,11 @@ problemas que você pode se deparar e possíveis soluções para os
 mesmos, comentou sobre os "maus cheiros" dos testes, fez algumas
 recomendações bibliográficas interessante alem de comentar tambem
 sobre [MOCK](http://en.wikipedia.org/wiki/Mock_Object "") e
-[Synthesis](http://synthesis.rubyforge.org/ "") tambem.
+[Synthesis](https://web.archive.org/web/20080920071238/http://synthesis.rubyforge.org:80/ "") tambem.
 
 Agora tivemos a palestra do[ Luis Lavena que é o criador do
 One-click-installer para
-windows](http://rubyforge.org/projects/rubyinstaller/ ""), que veio
+windows](https://web.archive.org/web/20081024015634/http://rubyforge.org:80/projects/rubyinstaller/ ""), que veio
 falar sobre produtividade trabalhando em rails com windows e outras
 questões tendo o windows como base.
 
@@ -115,13 +115,13 @@ eu só conhecia por nickname ou e-mail.
 
 Tivemos agora uma propaganda da [Sun](http://br.sun.com/ "") (que é
 um dos patrocinadores do evento) sobre Open Souce comentando sobre a
-plataforma [Java](http://java.com ""), [OpenSolaris](http://opensolaris.org/os/ "")
+plataforma [Java](http://java.com ""), [OpenSolaris](https://web.archive.org/web/20081108005950/http://www.opensolaris.org/os/ "")
 e outras questões ligadas a Open Souce, que não deixou de ser
 interessante! :)
 
 Chegamos ao momento da ultima palestra do evento, dada pelo
 [Obie Fernandez](http://obiefernandez.com/ "") (que lembra bastante o
-[Jack Black](/images/posts/rails_summit_day2_jack_black.jpg) nas fotos),
+[Jack Black](https://en.wikipedia.org/wiki/Jack_Black) nas fotos),
 que foi **muito interessante** !!
 
 O Obie comentou sobre a [HashRocket](http://www.hashrocket.com/ "") e
@@ -147,7 +147,7 @@ Realmente o Obie fechou com chave de ouro o Rails Summit 2008! :)
 ### Considerações final da Rails Summit
 
 O evento terminou rendendo um [projeto no
-GitHub](http://github.com/railssummit/morena_opensource/tree/master)
+GitHub](https://web.archive.org/web/20081023211652/http://github.com:80/railssummit/morena_opensource/tree/master)
 que já tem várias contribuições! :P
 
 Espero que seja o primeiro de muitos e que eu possa estar presente em

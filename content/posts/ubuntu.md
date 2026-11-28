@@ -151,9 +151,9 @@ realmente acontecer faça um favor para toda a internet e envie um
 e-mail para o criador desse site reclamando dos seus problemas, pois
 pelo visto ele não está nem pensando em muitas pessoas.
 
-Precisa usar o MSN? Moleza! Só usar o [Kopete](http://kopete.kde.org/),
+Precisa usar o MSN? Moleza! Só usar o [Kopete](https://web.archive.org/web/20081204041853/http://kopete.kde.org:80/),
 o [Pidgin](http://www.pidgin.im/ "Pidgin"), o
-[aMSN](http://www.amsn-project.net/ "aMSN") ou qualquer um dos outros
+[aMSN](https://web.archive.org/web/20081202031126/http://www.amsn-project.net:80/ "aMSN") ou qualquer um dos outros
 vários que tem para esse serviço! Mas...Quer uma dica? Use outros
 serviços bem mais interessantes como o do Gtalk (que pode ser
 configurado no Pidgin e no Kopete) ou até mesmo o
@@ -186,7 +186,7 @@ esperando, pois você não vai encontrar o seu
 
 [GTA San
 Andreas](http://www.rockstargames.com/sanandreas/),
-[The Sims](http://thesims.ea.com/ "The Sims"),
+[The Sims](https://web.archive.org/web/20081117172217/http://thesims.ea.com/ "The Sims"),
 [Spore](http://www.spore.com/ftl "Spore") (ou seja lá o que for que
 você jogue em outro sistema operacional) em versão oficial para
 Linux. Até podem existir versões portadas dos seus jogos para Linux ou
@@ -196,7 +196,7 @@ Linux, mas o Wine ainda não está perfeito e não vai ser qualquer jogo
 que vai rodar facilmente com ele...:/
 
 Em compensação o Linux tem
-[alguns jogos nativos](http://pt.wikipedia.org/wiki/Jogos_Linux "Jogos para Linux")
+[alguns jogos nativos](https://web.archive.org/web/20080221131747/http://pt.wikipedia.org:80/wiki/Jogos_Linux "Jogos para Linux")
 que são legais, obviamente não tanto quando outros jogos e não em
 maior quantidade, mas eles existem! :)
 

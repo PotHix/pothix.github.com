@@ -33,13 +33,13 @@ Algumas palestras:
 
 * A palestra do **Jim Weiric** sobre SOLID Ruby foi fantástica! Além dele ser um ótimo orador, muito divertido, mostrou conceitos bem interessante e algumas comparações com outras linguagens. Uma das melhores palestras do evento.
 
-* O [tenderlove](http://github.com/tenderlove) mandou muito bem na sua palestra sobre Fibers e ruby 1.9. Além das corriqueiras brincadeiras com fotos sobre a suposta criação da palestra, ele mostrou um conteúdo muito interessante, com muitos exemplos préviamente contruídos para demonstrar o conceito de Fibers. Uma palestra densa mas muito boa! :)
+* O [tenderlove](https://github.com/tenderlove) mandou muito bem na sua palestra sobre Fibers e ruby 1.9. Além das corriqueiras brincadeiras com fotos sobre a suposta criação da palestra, ele mostrou um conteúdo muito interessante, com muitos exemplos préviamente contruídos para demonstrar o conceito de Fibers. Uma palestra densa mas muito boa! :)
 
-* O [José Valim](http://github.com/josevalim) palestrou sobre Rails 3 e mostrou algumas das novas funcionalidades e também o que estar por vir, e como sempre deixou a dica para a galera contribuir, "as próximas features depende de vocês" :)
+* O [José Valim](https://github.com/josevalim) palestrou sobre Rails 3 e mostrou algumas das novas funcionalidades e também o que estar por vir, e como sempre deixou a dica para a galera contribuir, "as próximas features depende de vocês" :)
 
-* O [Yehuda Katz](http://github.com/wycats) fez uma palestra bem interessante sobre como melhorar a performance da sua aplicação movendo muito de sua lógica para o cliente, e apresentou um projeto que ele está trabalhando atualmente. Gostei do conceito, mesmo pensando que não é um conceito para aplicar para qualquer aplicação web, mas para um aplicação com muitos acessos faz muitos sentido e o modelo parece bom. :)
+* O [Yehuda Katz](https://github.com/wycats) fez uma palestra bem interessante sobre como melhorar a performance da sua aplicação movendo muito de sua lógica para o cliente, e apresentou um projeto que ele está trabalhando atualmente. Gostei do conceito, mesmo pensando que não é um conceito para aplicar para qualquer aplicação web, mas para um aplicação com muitos acessos faz muitos sentido e o modelo parece bom. :)
 
-* O pessoal da Caelum [Anderson Leite](http://github.com/andersonleite) e [Guilherme Silveira](http://github.com/guilhermesilveira) apresentaram sobre como utilizar uma Ruby funcionalmente, e a palestra foi muito boa, apesar de ser bem densa e os dois falarem rápido
+* O pessoal da Caelum [Anderson Leite](https://github.com/andersonleite) e [Guilherme Silveira](https://github.com/guilhermesilveira) apresentaram sobre como utilizar uma Ruby funcionalmente, e a palestra foi muito boa, apesar de ser bem densa e os dois falarem rápido
 
 Tiveram outras ótimas palestras, sobre encoding do Ruby (que é bizarro
 assim como qualquer outra implementação de encoding), integração de
@@ -57,15 +57,15 @@ divertido também!
 
 Além de tudo isso ainda temos que contar o networking com a galera que
 foi fantástico, rever velhos amigos que quase nunca vemos (a galera da
-[Fande](http://www.fande.com.br) e do Ikwa
-([@mateuslinhares](http://twitter.com/mateuslinhares),
-[@danielaltman](http://twitter.com/danielaltman),
-[@jorge_silveira](http://twitter.com/jorge_silveira),
-[@willian](http://twitter.com/willian),
-[@_bojak](http://twitter.com/_bojak),
-[@rafaeltimbo](http://twitter.com/rafaeltimbo) e
-[@vitormateus](http://twitter.com/vitormateus)) por exemplo),
-reencontrar o pessoal do [Guru-SP](http://www.guru-sp.org) que apesar
+[Fande](https://web.archive.org/web/20101030105634/http://fande.com.br:80/) e do Ikwa
+([@mateuslinhares](https://twitter.com/mateuslinhares),
+[@danielaltman](https://twitter.com/danielaltman),
+[@jorge_silveira](https://twitter.com/jorge_silveira),
+[@willian](https://twitter.com/willian),
+[@_bojak](https://twitter.com/_bojak),
+[@rafaeltimbo](https://twitter.com/rafaeltimbo) e
+[@vitormateus](https://twitter.com/vitormateus)) por exemplo),
+reencontrar o pessoal do [Guru-SP](https://web.archive.org/web/20100528133732/http://www.guru-sp.org:80/) que apesar
 de encontrar sempre é legal reunir toda a galera e foi mais um
 encontro :), e ainda tem mais um monte de gente que encontrei por lá,
 e isso fora as pessoas que conheci! Enfim...Networking #FTW! :).
@@ -110,10 +110,10 @@ Novamente, teve outras palestras legais, mas essas são as que eu
 lembro, e aproveitei! :)
 
 Nesse evento também encontrei velhos amigos como o [Rubens
-Altimari](http://twitter.com/dalembertian) da
+Altimari](https://twitter.com/dalembertian) da
 [Whitehat](http://www.whitehat.com.br) empresa que eu já tive o prazer
 de trabalhar, e meu amigo [Bruno
-Assis](http://www.twitter.com/brunoassis) que sempre marcamos de
+Assis](https://www.twitter.com/brunoassis) que sempre marcamos de
 conversar e nunca nos encontramos :P.
 
 [Minhas fotos do evento](http://picasaweb.google.com/Willian.molinari/20101029GoogleDevelopersDay2010?feat=directlink)

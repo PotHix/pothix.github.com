@@ -35,11 +35,11 @@ que lhe faça arrancar os cabelos ;)
 
 Primeiramente instale o
 [fuse](http://slackbuilds.org/repository/12.0/system/fuse/) no
-[velho esquema SlackBuilds](http://pothix.com/blog/slackware/facilitando-a-instalacao-no-slackware "Facilitando a instalação no Slackware")
+[velho esquema SlackBuilds](/slackware-pacotes/ "Facilitando a instalação no Slackware")
 (ou outro se preferir).
 
 Depois instale o
-[sshfs](http://www.linuxpackages.net/search_view.php?by=name&amp;name=sshfs&amp;ver=12.1)
+[sshfs](https://www.linuxpackages.net/search_view.php?by=name&amp;name=sshfs&amp;ver=12.1)
 (dessa vez do Linux Packages para mudar um pouco)
 
 ### Utilização

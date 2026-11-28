@@ -25,7 +25,7 @@ Primeiro instale o nrg2iso
 
 #### No Slackware
 
-Baixando o [pacote no Linux Packages](http://www.linuxpackages.net/pkg_details.php?id=12493)
+Baixando o [pacote no Linux Packages](https://www.linuxpackages.net/pkg_details.php?id=12493)
 e instalando normalmente com:
 
     # installpkg nrg2iso-versao.tgz

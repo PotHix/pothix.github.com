@@ -11,8 +11,8 @@ date = "2010-12-29"
 [taxonomies]
 tags = ["tech"]
 +++
-Fui convidado pelo [@jtadeulopes](http://twitter.com/#!/jtadeulopes) e
-pelo [@qmx](http://twitter.com/#!/qmx) para participar do meme sobre
+Fui convidado pelo [@jtadeulopes](https://twitter.com/#!/jtadeulopes) e
+pelo [@qmx](https://twitter.com/#!/qmx) para participar do meme sobre
 ambientes de desenvolvimento, então estou fazendo esse post para falar
 um pouco mais sobre o meu.
 
@@ -121,9 +121,9 @@ Tem várias outras coisas que uso (como o Notecase para tomar notas por
 exemplo) mas acho que isso ae já é uma visão geral :D
 
 Agora eu passo a bola para o
-[@dlibanori](http://twitter.com/#!/dlibanori),
-[@crocidb](http://twitter.com/#!/crocidb) e
-[@sceadugenga](http://twitter.com/#!/bbcoimbra)
+[@dlibanori](https://twitter.com/#!/dlibanori),
+[@crocidb](https://twitter.com/#!/crocidb) e
+[@sceadugenga](https://twitter.com/#!/bbcoimbra)
 
 
 

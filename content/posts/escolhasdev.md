@@ -37,7 +37,7 @@ foi gravado e eu estava esperando liberarem os vídeos para eu poder
 publicar junto com o post.
 
 Para assistir é só se increver no
-[grupo do encontro Locaweb na eventials](https://www.eventials.com/locaweb/groups/17o-encontro-locaweb-de-profissionais-de-internet/)
+[grupo do encontro Locaweb na eventials](https://web.archive.org/web/20151023082012/https://www.eventials.com/locaweb/groups/17o-encontro-locaweb-de-profissionais-de-internet/)
 e assistir
 [nesse link](https://www.eventials.com/locaweb/as-escolhas-do-desenvolvedor-com-willian-molinari-a-k-a-pothix/).
 

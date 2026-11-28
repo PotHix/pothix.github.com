@@ -12,7 +12,7 @@ tags = ["tech"]
 +++
 Hoje é o dia em que o pessoal da Opera falou que iria reinventar a
 web, e o que eles fizeram foi lancar o [Opera
-Unite](http://unite.opera.com/ "Opera unite")!
+Unite](https://web.archive.org/web/20090618010520/http://unite.opera.com:80/ "Opera unite")!
 
 A idéia do Opera Unite é tornar a internet mais interligada, fazendo
 com que você consiga compartilhar arquivos, conversar com amigos e

@@ -13,7 +13,7 @@ date = "2009-06-12"
 tags = ["tech","services"]
 series = ["Cool services"]
 +++
-Depois de conhecer alguns serviços legais na internet resolvi postar sobre eles aqui.  Gostaria de fazer um post desse tipo mensalmente ( assim como o [Ronaldo Ferraz faz no seu blog](http://logbr.reflectivesurface.com "Blog do Ronaldo Ferraz") sobre o balanço cultural, que eu acho bem legal ), mas pelo menos dessa vez quero postar algumas coisas legais, e se possível eu posto periódicamente o que eu tenho feito / encontrado de divertido. ;)
+Depois de conhecer alguns serviços legais na internet resolvi postar sobre eles aqui.  Gostaria de fazer um post desse tipo mensalmente ( assim como o [Ronaldo Ferraz faz no seu blog](https://web.archive.org/web/20090629045927/http://logbr.reflectivesurface.com:80/ "Blog do Ronaldo Ferraz") sobre o balanço cultural, que eu acho bem legal ), mas pelo menos dessa vez quero postar algumas coisas legais, e se possível eu posto periódicamente o que eu tenho feito / encontrado de divertido. ;)
 
 #### Dropbox
 
@@ -56,7 +56,7 @@ uma arrumada no layout do blog.
 
 Apesar de não gostar muito de redes sociais (para mim fica tudo como
 redes anti-sociais) eu achei legal a iniciativa de uma
-[rede social para software livre](http://softwarelivre.org/pothix "Software Livre")!
+[rede social para software livre](https://web.archive.org/web/20090606050952/http://softwarelivre.org:80/pothix "Software Livre")!
 Seria legal se a grande massa da comunidade estivesse por lá!
 :)
 

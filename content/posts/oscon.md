@@ -17,7 +17,7 @@ impressions about the conference. I spoke at Locaweb Tech-Talks about it and
 here](https://docs.google.com/presentation/d/1yR7aEIVJdznAASNvaNW0AjUDmgA5qvOstOHhSP1JLDM/pub?start=false&loop=false&delayms=3000)
 (in portuguese).
 
-[OSCON (Open Source Conference)](http://oscon.com) is one of the most
+[OSCON (Open Source Conference)](https://web.archive.org/web/20150715202300/http://www.oscon.com/open-source-2015) is one of the most
 important open source conferences of our time and happened in Portland
 this year as usual.  Portland is a great city, the one I liked the
 most until now, it doesn't have high car traffic, MAX (the train) took
@@ -91,7 +91,7 @@ really cool to follow.
 The speaker for this talk is
 [Graeme Mathieson](https://twitter.com/mathie). I was planning to
 spoke about it before de last edition of
-[DevInSampa](http://devinsampa.com.br/) (2012? Btw, it could happen
+[DevInSampa](https://web.archive.org/web/20150731131810/http://devinsampa.com.br:80/) (2012? Btw, it could happen
 again...) but didn't had the guts to make it yet and there it is,
 someone made it before me. The pace of the presentation was not good
 but the content was cool (it was his first presentation). At least it

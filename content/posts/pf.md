@@ -99,7 +99,7 @@ de pensar em PJ.
 Eu adoraria recomendar as pessoas a utilizarei MEI, mas infelizmente, MEI **não
 atende** a nossa profissão. [Achei esse artigo da agilize que fala um pouco
 mais sobre
-isso](https://agilize.com.br/blog/empreendedorismo/desenvolvedor/#Por-que-desenvolvedores-de-software-n%C3%A3o-podem-se-enquadrar-como-MEI) e não vou escrever muito mais, dado que há bastante informação na internet.
+isso](https://web.archive.org/web/20201019205302/https://agilize.com.br/blog/empreendedorismo/desenvolvedor/) e não vou escrever muito mais, dado que há bastante informação na internet.
 Há [um projeto no
 Senado](https://www25.senado.leg.br/web/atividade/materias/-/materia/133127)
 para permitir MEI para programadores, mas o Senador responsável pelo projeto

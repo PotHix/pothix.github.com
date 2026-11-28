@@ -12,8 +12,8 @@ date = "2009-01-13"
 tags = ["tech"]
 +++
 Primeiramente quero parabenizar o
-[Diogo Santos](http://blog.diogosantos.com/2009/01/acesse-o-vivo-online-com-avoi-um-complemento-para-firefox/)
-pelo seu [add-on para Firefox](http://diogosantos.com/avoi/ "AVOI"),
+[Diogo Santos](https://web.archive.org/web/20090129144845/http://blog.diogosantos.com:80/2009/01/acesse-o-vivo-online-com-avoi-um-complemento-para-firefox/)
+pelo seu [add-on para Firefox](https://web.archive.org/web/20090129144840/http://diogosantos.com:80/avoi/ "AVOI"),
 que faz com que o botão "entrar" do site da Vivo funcione sem que você
 tenha que usar javascript para manipular pela barra de
 endereços. Parabéns Diogo, é uma ótima contribuição para a comunidade.
@@ -46,7 +46,7 @@ qualidade.
 
 Fica aí a minha crítica a
 [VIVO](http://www.vivo.com.br "Site de má qualidade da VIVO")
-e a parabenização ao [Diogo](http://diogosantos.com/ "Site do Diogo")!
+e a parabenização ao [Diogo](https://web.archive.org/web/20090124234310/http://diogosantos.com:80/ "Site do Diogo")!
 
 
 

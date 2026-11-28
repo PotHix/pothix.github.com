@@ -31,7 +31,7 @@ Primeiramente vamos instalar as dependencias:
     sudo apt-get install bzr scons build-essential libgtk2.0-dev libglade2-dev zlib1g-dev libbz2-dev libssl-dev
 
 Como é possível notar acima, estamos instalando tambem o
-[Bazaar](http://bazaar-vcs.org/ "Bazaar version control"), que é o
+[Bazaar](https://web.archive.org/web/20090211154419/http://bazaar-vcs.org:80/ "Bazaar version control"), que é o
 software de controle de versão que o DC++ utiliza, infelizmente ainda
 não tem os binarios para nenhuma distribuição por que ele ainda está
 em alpha, por isso temos que fazer o download direto pelo Bazaar!
@@ -57,7 +57,7 @@ E pronto!
 Agora é só clicar no botão connect e conectar ao endereço de
 compartilhamento e já era! :)
 
-No [site que tirei essas dicas](http://ubuntuforums.org/showthread.php?t=193984 "How to install DC++ on Ubuntu")
+No [site que tirei essas dicas](https://web.archive.org/web/20081223081323/http://ubuntuforums.org:80/showthread.php?t=193984 "How to install DC++ on Ubuntu")
 eles falam que é bom desabilitar o "Assistive Technology Support" por
 que deixa o DC++ muito lento. É só ir em: **Sistema > Preferencias > ATS**
 

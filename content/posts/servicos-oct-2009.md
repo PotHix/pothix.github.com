@@ -25,18 +25,18 @@ O caike que me mostrou no ultimo post quando eu tinha mencionado sobre criação
 #### Gliffy
 
 Continuando em diagramas e UML temos o
-[Gliffy](http://www.gliffy.com/examples/SWOT/ "Gliffy") que também faz
+[Gliffy](https://web.archive.org/web/20090930191556/http://www.gliffy.com:80/examples/SWOT/ "Gliffy") que também faz
 uma grande quantidade de diagramas diferentes.
 
-Esse quem me mostrou foi a [Suelen](http://twitter.com/suelengc
+Esse quem me mostrou foi a [Suelen](https://twitter.com/suelengc
 "Suelen no Twitter")! Valeu Suelen! =*
 
 #### Pivotal Tracker
 
 Para quem não connhece, o
-[PivotalTracker](http://www.pivotaltracker.com/ "Pivotal Tracker") é
+[PivotalTracker](https://web.archive.org/web/20091003200255/http://www.pivotaltracker.com:80/ "Pivotal Tracker") é
 uma ferramenta para gestão de projetos utilizando
-[Scrum](http://en.wikipedia.org/wiki/Scrum_(development) "Scrum na
+[Scrum](https://web.archive.org/web/20080917135243/http://en.wikipedia.org:80/wiki/Scrum_(development) "Scrum na
 Wikipedia")! Ele utiliza várias ferramentas que são muito úteis quando
 se tem uma equipe que está aplicando a metodologia Scrum, como gráfico
 burndown, média automática de pontos por semana, agendamento
@@ -46,7 +46,7 @@ utilizando o Pivotal e recomendo!
 
 #### Scrumy
 
-O [Scrumy](http://scrumy.com "Scrumy") é outra ferramenta muito
+O [Scrumy](https://web.archive.org/web/20090926173409/http://scrumy.com:80/ "Scrumy") é outra ferramenta muito
 interessante e bem simples para se trabalhar com Scrum, principalmente
 para equipes remotas. Ele cria um kanban board virtual, onde você pode
 arrastar os post-its para as próximas áreas ( todo, wip, verify, done

@@ -54,9 +54,9 @@ tempo da noite e a cabeça menos preocupada:
 #### Open Source
 
 * Incluí mais uma funcionalidade no meu [plugin do Wordpress](http://pothix.com/blog/anti-ie6-army "Anti IE6 Army")
-* Fiz algumas [traduções para o Git Ready](http://pt-br.gitready.com/avancado/2009/01/15/piecemeal-staging.html "Uma das traduções")
+* Fiz algumas [traduções para o Git Ready](https://web.archive.org/web/20090729122625/http://pt-br.gitready.com:80/avancado/2009/01/15/piecemeal-staging.html "Uma das traduções")
 * Escrevi um pouco para o [vimbook](http://code.google.com/p/vimbook/ "Projeto Vimbook")
-* Contribui para o plugin [remarkable_paperclip](http://github.com/dcrec1/remarkable_paperclip/tree/master "Remarkable Paperclip no GitHub") do Diego Carrion
+* Contribui para o plugin [remarkable_paperclip](https://github.com/dcrec1/remarkable_paperclip/tree/master "Remarkable Paperclip no GitHub") do Diego Carrion
 
 ####  Game Develo
 

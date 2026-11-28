@@ -11,9 +11,9 @@ date = "2009-06-13"
 [taxonomies]
 tags = ["tech","linux"]
 +++
-Após receber um modem Claro da [empresa que eu trabalho atualmente](http://www.ikwa.com.br "Ikwa Orientação Profissional")
+Após receber um modem Claro da [empresa que eu trabalho atualmente](https://web.archive.org/web/20090318132918/http://ikwa.com.br:80/ "Ikwa Orientação Profissional")
 eu fui fazer o processo de instalação no Ubuntu. Já tinha recebido a
-informação de um [colega de trabalho](http://github.com/mateuslinhares)
+informação de um [colega de trabalho](https://github.com/mateuslinhares)
 de como fazer, e obviamente não foi nada difícil (o que que é difícil
 no Ubuntu? :)).
 

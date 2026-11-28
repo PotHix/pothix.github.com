@@ -29,7 +29,7 @@ precisava testar).
 
 Depois de ter feito uma viagem sozinho é a hora de procurar uma viagem em grupo!
 Para isso estava acompanhando o fórum dos (novos) amigos do
-[DragstarOnline](http://dragstaronline.livreforum.com/forum), do qual faço parte
+[DragstarOnline](https://web.archive.org/web/20110218225553/http://dragstaronline.livreforum.com:80/forum), do qual faço parte
 antes mesmo de comprar a moto, e já estava me sentindo um dos DOGs (Dragstar
 Owners Group :P).
 

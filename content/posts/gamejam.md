@@ -14,7 +14,7 @@ tags = ["gamedev","tech"]
 [![Foto que mostra o pothix programando](/images/posts/gamejam_espaco.jpg "Espaço do Gamejam")](/images/posts/gamejam_espaco.jpg "")
 
 Como alguns sabem no final de semana passado ( dias 7, 8 e 9 ) eu participei do
-[GameJam do Itaú cultural](http://itaucultural.org.br/gameplay/?s=gamejam "Site do GameJam").
+[GameJam do Itaú cultural](https://web.archive.org/web/20090727042039/http://www.itaucultural.org.br:80/gameplay/?s=gamejam "Site do GameJam").
 
 Nesse evento os participantes tinham que formar equipes de até 4
 pessoas e fazer um jogo em 48 horas, sendo que o tema ao qual o jogo
@@ -24,13 +24,13 @@ plataforma para desenvolvimento.
 
 Pois bem, o que eu falei acima resume bem as regras do evento, agora
 vamos a minha situação. Fiquei sabendo na segunda feira pelo
-[CrociDB](http://crocidb.com/blog/ "CrociDB Blog") que teria esse
+[CrociDB](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/ "CrociDB Blog") que teria esse
 concurso e que tinha até quarta feira para se cadastrar, e eu tinha
 acabado de fazer uma mini-cirurgia para tirar um dente, portanto
 estava sentindo dores e tomando 4 tipos de remédios diferentes e não
 pude confirmar nada devido a esse motivo, mas a vontade era
 grande. Enquanto eu não confirmava o
-[CrociDB](http://crocidb.com/blog/ "CrociDB Blog") ia procurando
+[CrociDB](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/ "CrociDB Blog") ia procurando
 pessoas para a equipe.
 
 Quarta feira (último dia para inscrição chega) e eu já estava um
@@ -74,9 +74,9 @@ e fomos desenvolvendo ela de acordo com a evolução do game.
 Com uma base inicial desenvolvida passamos para o desenvolvimento! :D
 
 Preparamos o ambiente com Allegro e algumas classes que o
-[CrociDB](http://crocidb.com/blog/ "CrociDB Blog") usa para facilitar
+[CrociDB](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/ "CrociDB Blog") usa para facilitar
 algumas coisas e eu dei uma introdução sobre o workflow do Git para
-trabalhar utilizando controle de versão[](http://crocidb.com/blog/
+trabalhar utilizando controle de versão[](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/
 "CrociDB Blog"). Usamos um roteador para conectar os 2 notebooks e
 compartilhar um repositório para os códigos, por ssh mesmo, que
 infelizmente deixava a transferência muito ruim devido ao uso do
@@ -85,7 +85,7 @@ Cygwin no Windows, mas não fui um grande empecilho, foi apenas chato.
 Tenho que admitir que eu sou um zero a esquerda em Allegro e fui com a
 cara e a coragem participar desse contest, mas eu sabia que isso me
 traria muita experiência, por que eu sei que o
-[CrociDB](http://crocidb.com/blog/ "CrociDB Blog") conhece bastante de
+[CrociDB](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/ "CrociDB Blog") conhece bastante de
 Allegro e de desenvolvimento de games em si, e eu só comprovei isso
 durante todo o contest, ele já conhecia bem o conceito de
 desenvolvimento de games e tem bastante experiência com erros que
@@ -102,18 +102,18 @@ apenas o pessoal que já se conhecia ou que era da faculdade.
 [![Foto do pothix programando, e nosso roteador do lado](/images/posts/gamejam_hard_work.jpg "PotHix programando")](/images/posts/gamejam_hard_work.jpg "")
 
 Voltei no sábado as 19:30 para a programação e o
-[CrociDB](http://crocidb.com/blog/ "CrociDB Blog") já estava por lá
+[CrociDB](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/ "CrociDB Blog") já estava por lá
 programando fazia alguns minutos e já tinha resolvido alguns
 probleminhas. Então já começamos a programar outras funcionalidades e
 fazer os desenhos para o jogo, que por sinal foi a parte mais difícil
 para nós, tendo em vista que nenhum dos dois tem a arte do desenho
 assim como as outras equipes tinham ( vi muitos desenhos e trabalhos
 legais ). Eu assumi uma boa parte dos desenhos para deixar o
-[CrociDB](http://crocidb.com/blog/ "CrociDB Blog") mais focado na
+[CrociDB](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/ "CrociDB Blog") mais focado na
 programação.
 
 Durante o domingo tivemos vários problemas, como o não funcionamento
-do teclado do notebook do [CrociDB](http://crocidb.com/blog/ "CrociDB Blog"),
+do teclado do notebook do [CrociDB](https://web.archive.org/web/20090810101405/http://crocidb.com:80/blog/ "CrociDB Blog"),
 nos fazendo perder um tempo e ir para o laboratório usar um teclado
 USB, que levou a outro #fail, por que levamos o roteador e não
 prestamos atenção que a fonte não era bivolt, assim queimando a fonte
@@ -170,7 +170,7 @@ que foi um contest de 48 horas...hehe):
 
 [![Imagem com várias pequenas caixas coloridas e uma garra indo em direção a elas](/images/posts/gamejam_robotz_warehouse_gameplay.jpg "Gameplay robotz warehouse")](/images/posts/gamejam_robotz_warehouse_gameplay.jpg "")
 
-[Código fonte](http://github.com/PotHix/RobotzWarehouse/tree/master "Página principal do jogo no GitHub")
+[Código fonte](https://github.com/PotHix/RobotzWarehouse/tree/master "Página principal do jogo no GitHub")
 [Download do pacote](http://www.itaucultural.org.br/gameplay/games/robotzwarehouse.zip "Arquivo para download")
 
 * executáveis no diretório `bin`

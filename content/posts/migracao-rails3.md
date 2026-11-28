@@ -70,7 +70,7 @@ usar o Shoulda para algumas coisas que me convinham, como por exemplo
 testes de relacionamento e validações. Para quem estiver interessado
 em fazer essa migração, eu fiz grande parte das trocas do que eu usava
 (validações e relacionamentos) facinho com grep e sed! Fiz [um
-Gist](http://gist.github.com/640517) disso.
+Gist](https://gist.github.com/640517) disso.
 
 ##### Evite dependencias
 

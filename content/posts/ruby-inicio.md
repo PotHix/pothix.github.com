@@ -85,7 +85,7 @@ intuitivamente lhe vem duas respostas: Sim ou não ( nem me venha com
 talvez :P ),o que mostra que você olha um código Ruby e facilmente
 distingue muita coisa.
 
-E tem bem mais [coisas](http://www.ruby-lang.org/pt/sobre-o-ruby/)
+E tem bem mais [coisas](https://web.archive.org/web/20090430125322/http://www.ruby-lang.org:80/pt/sobre-o-ruby/)
 [interessantes](http://pt.wikipedia.org/wiki/Ruby_(linguagem_de_programa%C3%A7%C3%A3o)
 "Artigo sobre Ruby na Wikipedia")!
 
@@ -122,13 +122,13 @@ Eu não tenho muito a comentar por que não uso .NET.
 É claro que não existem só esses aí em cima, apenas estou citando
 algumas coisas legais, mas se você procura por desenvolvimento web
 você pode escolher [Sinatra](http://www.sinatrarb.com/ "Sinatra"),
-[Merb](http://merbivore.com/ "Merb Official Home Page") (ainda não se
+[Merb](https://web.archive.org/web/20090126202810/http://merbivore.com:80/? "Merb Official Home Page") (ainda não se
 fundiu com o Rails, mas isso vai acontecer na versão 3 do Rails), ou
 outros.
 
 E se você apenas pensa em desenvolver para Desktop, alem do Shoes,
-você pode escolher, o [RubyGTK](http://www.rubyist.net/~slagell/gtk/),
-o [MacRuby](http://www.macruby.org/ "MacRuby") (para
+você pode escolher, o [RubyGTK](https://web.archive.org/web/20090213003722/http://www.rubyist.net:80/~slagell/gtk/),
+o [MacRuby](https://web.archive.org/web/20090627025138/http://www.macruby.org:80/ "MacRuby") (para
 usuários MAC) ou até o
 [FXRuby](http://www.fxruby.org/ "FXRuby Official Page")!
 
@@ -174,9 +174,9 @@ descobrir uns métodos e tudo mais.
 Bem, agora é partir para as cabeças! :D
 
 1. Eu recomendo você a começar lendo o [tutorial de Ruby do TaQ](http://eustaquiorangel.com/downloads/tutorialruby.pdf "Tutorial de Ruby do TaQ") que é um material bem legal para começar.
-2. Se seu ingles é bom (não precisa ser fluente, mas você precisa saber ler e enteder) eu aconselho firmemente você a participar de algum curso Core do [Rubylearning.org](http://rubylearning.org/class/ "Rubylearning.org"), e lá você vai aprender bastante coisa, alem de se divertir bastante.
-3. Leia alguns dos livros gratuitos que estão disponíveis na web gratuitamente e em português! Eu recomendo o [Aprenda a Programar](http://aprendaaprogramar.rubyonrails.pro.br/ "Aprenda a programar traduzido pela comunidade") e o [(comovente) guia de Ruby do Why](http://why.nomedojogo.com/ "O (comovente) guia de Ruby do Why traduzido pela comunidade"). ( obrigado pela dica [Abraão](http://blog.abrcoelho.net/ "Blog do Abraão") )
-4. Participe de Grupos de usuários para aumentar seus conhecimentos e conhecer pessoas que tambem estão interessadas na linguagem e sempre estudando! Se você está em São Paulo eu recomento fortemente você a participar do [GURU-SP](http://guru-sp.org "Grupo de usuários Ruby de São Paulo")! :)
+2. Se seu ingles é bom (não precisa ser fluente, mas você precisa saber ler e enteder) eu aconselho firmemente você a participar de algum curso Core do [Rubylearning.org](https://web.archive.org/web/20090105215626/http://rubylearning.org/class/ "Rubylearning.org"), e lá você vai aprender bastante coisa, alem de se divertir bastante.
+3. Leia alguns dos livros gratuitos que estão disponíveis na web gratuitamente e em português! Eu recomendo o [Aprenda a Programar](https://web.archive.org/web/20090226221803/http://aprendaaprogramar.rubyonrails.pro.br:80/? "Aprenda a programar traduzido pela comunidade") e o [(comovente) guia de Ruby do Why](https://web.archive.org/web/20090318134330/http://why.nomedojogo.com:80/ "O (comovente) guia de Ruby do Why traduzido pela comunidade"). ( obrigado pela dica [Abraão](https://web.archive.org/web/20090421195510/http://blog.abrcoelho.net:80/ "Blog do Abraão") )
+4. Participe de Grupos de usuários para aumentar seus conhecimentos e conhecer pessoas que tambem estão interessadas na linguagem e sempre estudando! Se você está em São Paulo eu recomento fortemente você a participar do [GURU-SP](https://web.archive.org/web/20090203161925/http://www.guru-sp.org:80/ "Grupo de usuários Ruby de São Paulo")! :)
 5. Fique de olho aqui no blog que eu pretendo começar a postar umas coisas básicas, mas não espere somente por mim e já inicie seus estudos! ;)
 
 Bem, com isso você já tem uma pequena base do que é o Ruby ( e sabe

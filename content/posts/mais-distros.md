@@ -12,7 +12,7 @@ date = "2008-10-13"
 tags = ["linux"]
 +++
 Pouco tempo atrás comprei um notebook
-[Toshiba U405-S2854](http://explore.toshiba.com/laptops/satellite/U400/U405-S2854)
+[Toshiba U405-S2854](https://web.archive.org/web/20080913044451/http://explore.toshiba.com:80/laptops/satellite/U400/U405-S2854)
 e instalei o Slackware 12.0 (não tinha baixado o 12.1 ainda) com
 fluxbox nele e aproveitei para brincar de compilar o Kernel e conhecer
 outras coisas...

@@ -21,7 +21,7 @@ estou usando esse mês.
 O [TypingWeb](http://pt.typingweb.com/ "TypingWeb") é um serviço web
 que possui vários tutoriais para aprender a digitar corretamente. Eu
 estou treinando digitação já faz um tempo utilizando o
-[TypeRacing](http://pothix.com/blog/development/servicos-legais-de-julho "Meu post onde menciono o TypeRacer")
+[TypeRacing](/servicos-jul2009/ "Meu post onde menciono o TypeRacer")
 e um programinha para Linux chamado
 [gtypist](http://www.gnu.org/software/gtypist/ "Gtypist GNU page")
 que tambem é bem legal para treinar. Achei esse site

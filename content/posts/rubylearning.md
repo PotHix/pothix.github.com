@@ -12,7 +12,7 @@ date = "2008-11-07"
 tags = ["ruby","tech"]
 +++
 Como muitos sabem, eu sou um dos professores assistentes do
-[Rubylearning.org](http://rubylearning.org/class "") que oferece
+[Rubylearning.org](https://web.archive.org/web/20081021020740/http://rubylearning.org:80/class/ "") que oferece
 **gratuitamente** cursos de ruby!
 
 O [Satish Talim](http://www.workingwithrails.com/person/6778-satish-talim "")
@@ -41,7 +41,7 @@ Active Record com MySql!
 ### POIRPWSC101-1I: Paid Online Intermediate Ruby Programming With Shoes Course
 
 Esse é um curso que terá como mentor o
-[Satoshi Asakawa](http://www.twitter.com/ashbb "") e terá o como conteúdo uma
+[Satoshi Asakawa](https://www.twitter.com/ashbb "") e terá o como conteúdo uma
 introdução ao Shoes com exemplos e exercícios para fazer! O Satoshi
 está indo longe com o Shoes e foi até
 [citado pelo _why](http://newwws.shoooes.net/2008/09/27/the-ashbb-shoes-class.html "")!

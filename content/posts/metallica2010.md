@@ -18,7 +18,7 @@ Há muito tempo queria que o Metallica viesse para o Brasil, e no ano
 passado que tiveram vários shows bons (ACDC, Motorhead, Megadeth, Iron
 Maiden e etc) fiquei sabendo que eles viriam ao Brasil e já antecipei
 a compra do ingresso com a ajuda do meu amigo [Bruno
-Assis](http://blog.brunoassis.org/) que é cliente do CityBank.
+Assis](https://web.archive.org/web/20100522042750/http://blog.brunoassis.org:80/) que é cliente do CityBank.
 
 Em semana de Campus Party já me preparei para ir para o show, mas o
 cabeção aqui esqueceu a carteirinha de estudante em casa na carteira

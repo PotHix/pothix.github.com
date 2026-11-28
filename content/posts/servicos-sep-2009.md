@@ -26,7 +26,7 @@ legais e depois exportar para alguns formatos.
 
 #### Groove Shark
 
-O [Groove Shark](http://listen.grooveshark.com/ "Groove Shark") é um
+O [Groove Shark](https://web.archive.org/web/20090911032939/http://listen.grooveshark.com:80/#/user/bertski/311093 "Groove Shark") é um
 site fantástico para se ouvir musicas! Sabe quando você está na
 faculdade na internet pesquisando sobre um trabalho e tem aquela saída
 para fone no computador e você pode ouvir musicas mas não tem um lugar

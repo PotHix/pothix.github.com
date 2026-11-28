@@ -37,7 +37,7 @@ development. Some episodes are even great for those not into gaming but into
 software engineering.
 
 ### Dev na estrada
-**Category:** Tech — **URL:** <https://devnaestrada.com.br>
+**Category:** Tech — **URL:** [https://devnaestrada.com.br](https://web.archive.org/web/20250501094343/https://devnaestrada.com.br/)
 
 General development talk and interview with developers. I like the way they make
 episodes short and less formal. I had the [chance of being a guest on the
@@ -84,7 +84,7 @@ other good ones.
 ## 🇺🇸 English
 
 ### Ruby Rogues
-**Category:** Tech — **URL:** <https://devchat.tv/podcasts/ruby-rogues/>
+**Category:** Tech — **URL:** [https://devchat.tv/podcasts/ruby-rogues/](https://web.archive.org/web/20211128214101/https://devchat.tv/podcasts/ruby-rogues/)
 
 It's the best Podcast about the Ruby programming language that I could find.
 I'm not working full time with Ruby anymore and I'm not listening to it that

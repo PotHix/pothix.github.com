@@ -47,7 +47,7 @@ recolher para a minha barraca e dormir.
 
 Acordei as 8 da manhã para ver a palestra do Fabio Akita sobre
 ecossistema RubyOnRails e até fui mencionado por ele quando ele falou
-sobre o [Rubylearning](http://rubylearning.org/class/ "Rubylearning")
+sobre o [Rubylearning](https://web.archive.org/web/20090105215626/http://rubylearning.org/class/ "Rubylearning")
 (obrigado Akita!). Foi uma palestra bem legal falando dos mitos do
 Rails, mostrando um pouco de código e tudo mais...para quem não
 conhece o Rails foi uma geral bem legal.
@@ -68,7 +68,7 @@ Consegui começar a aproveitar a internet, fazer uns downloads e ver
 uns vídeos! :)
 
 Depois comecei a procurar (ou não) e encontrar uma galera legal, como o
-[agaelebe](http://guru-sp.com/index.php/Usu%C3%A1rio:Agaelebe "Hugo Borges")
+[agaelebe](https://web.archive.org/web/20090213054607/http://guru-sp.com:80/index.php/Usu%C3%A1rio:Agaelebe "Hugo Borges")
 e o [Mario Rinaldi](http://rinaldi-rinaldi.info/ "Mario Rinaldi")
 da fundação Mozilla no Brasil.
 
@@ -77,9 +77,9 @@ banho em casa, já que moro perto daqui, então estou apenas dormindo
 aqui por diversão), quando voltei ja era 16:00, e ainda consegui
 assistir a apresentação sobre Podcasts com
 [Maestro Billy](http://www.maestrobilly.com/podcast/ "Maestro Billy"),
-[Mellancia](http://mellancia.com.br/site_2007/ "Mellancia"),
+[Mellancia](https://web.archive.org/web/20090122082822/http://mellancia.com.br:80/site_2007/ "Mellancia"),
 [Jovem Nerd, Azaghal](http://www.nerdcast.com.br ""),
-[Dani Brau e Guilherme Felliti](http://idgnow.uol.com.br/podcast/ "Now café e Podcast IDGNOW"),
+[Dani Brau e Guilherme Felliti](https://web.archive.org/web/20090122082611/http://idgnow.uol.com.br:80/podcast/ "Now café e Podcast IDGNOW"),
 que por sinal foi bem interessante! No final ainda consegui tirar uma
 [foto com o Alottoni](http://picasaweb.google.com/lh/photo/izJmVmftCJw3tdBZqLkrKw?feat=directlink "Foto com o Jovem Nerd")
 e [uma com o Azaghal](http://picasaweb.google.com/lh/photo/eLcO0OybfKq1v_C6EEGo3w?feat=directlink "Foto com o Azaghal")
@@ -109,7 +109,7 @@ portanto não vou conseguir assistir nenhuma.
 
 Peguei um HD externo de 40Gb para fazer download de umas coisas para
 um colega meu, e descobri o
-[DC++](http://ubuntuforums.org/showthread.php?t=193984 "DC++") que o
+[DC++](https://web.archive.org/web/20081223081323/http://ubuntuforums.org:80/showthread.php?t=193984 "DC++") que o
 pessoal estava usando aqui internamente, o que deixa o
 compartilhamento de arquivos com uma velocidade monstruosa, e comecei
 a encher o meu HD que estava com 160GBs livres ( fora o HD externo de
@@ -120,7 +120,7 @@ som que estava horrível de ouvir por causa dos outros sons que estavam
 em volta e o volume do som dessa area que estava muito baixo.
 
 Assisti a palestra do Luciano Ramalho ( presidente da
-[associação Python Brasil](http://associacao.pythonbrasil.org/ "Associação Python Brasil"))
+[associação Python Brasil](https://web.archive.org/web/20090201103921/http://associacao.pythonbrasil.org:80/ "Associação Python Brasil"))
 sobre Python (obviamente), que apesar de alguns problemas
 com o projetor, foi interessante e mostrou várias coisas
 diferentes. Após a palestra ainda consegui conversar com o Luciano um
@@ -154,7 +154,7 @@ Finalmente hoje encontrei a [Bruna Griebeler](http://griebeler.com/ "Griebeler")
 novamente, mas como sempre na saída de um dos dois, mas dessa vez er a
 minha (estava saindo para almoçar em casa), mas após ficar batendo
 papo, aproveitamos para fazer inscrição para ganhar um [domínio
-grátis](http://willianmolinari.com "Novo domínio do PotHix") por um
+grátis](https://web.archive.org/web/20090213021204/http://willianmolinari.com:80/ "Novo domínio do PotHix") por um
 ano no stand do IG! E acabei indo almoçar as 16....hahaha
 
 Após voltar do curso da USP, tive que começar a me focar nos
@@ -174,8 +174,8 @@ portanto fiquei pouco na Campus Party.
 
 Hoje, além do Mario Rinaldi que resolveu aparecer novamente (ele tem
 o poder de desaparecer... hahha ), o
-[Marcelo Castellani](http://guru-sp.com/index.php/Usu%C3%A1rio:Admin "Marcelo Castellani")
-do [guru-sp](http://guru-sp.org "Guru-SP") apareceu por
+[Marcelo Castellani](https://web.archive.org/web/20090213004156/http://guru-sp.com:80/index.php/Usu%C3%A1rio:Admin "Marcelo Castellani")
+do [guru-sp](https://web.archive.org/web/20090203161925/http://www.guru-sp.org:80/ "Guru-SP") apareceu por
 aqui também, o que rendeu a
 [única foto do dia com uma qualidade horrível](http://picasaweb.google.com/Willian.molinari/20090122Cparty?feat=directlink "Castellani ali na direita").
 
@@ -223,21 +223,21 @@ No fim das contas ainda fiquei pouco tempo por aqui (das 19:00 as
 
 Após ficar até as 4 da manhã estudando na casa de um amigo, durmi um pouco e vim direto para cá! :)
 
-Encontrei o [Marcelo Castellani do guru-sp](http://guru-sp.com/index.php/Usu%C3%A1rio:Admin "Marcelo Castellani"),
+Encontrei o [Marcelo Castellani do guru-sp](https://web.archive.org/web/20090213004156/http://guru-sp.com:80/index.php/Usu%C3%A1rio:Admin "Marcelo Castellani"),
 e ficamos um bom tempo batendo papo com o [Fabio Akita](http://akitaonrails.com "AkitaOnRails"),
 e isso se tornou o segundo encontro do guru-sp ( que estava marcado aqui na Campus Party)! :)
 
 Após as conversas eu peguei minha camiseta do Guru-sp com o Marcelo e
 fiquei com as camisetas do pessoal que talvez iria aparecer por aqui,
 e consegui entregar uma para o
-[Ricardo Yasuda ( Shadow11)](http://blog.shadowmaru.org/ "Ricardo Yasuda").
+[Ricardo Yasuda ( Shadow11)](https://web.archive.org/web/20090207140618/http://blog.shadowmaru.org:80/ "Ricardo Yasuda").
 
 Assisti um pedaço da palestra do Karlisson sobre quadrinhos, onde ele
 mostrou algumas particularidades das imagens, e fez uma tirinha
 durante a palestra ( infelizmente cheguei tarde para ver essa parte ).
 
 Assisti um pedaço da palestra sobre app engine do pessoal do
-[GruPy](http://www.pythonbrasil.com.br/moin.cgi/GrupySP "Grupo de usuários Python de São Paulo"),
+[GruPy](https://web.archive.org/web/20090210012514/http://www.pythonbrasil.com.br:80/moin.cgi/GrupySP "Grupo de usuários Python de São Paulo"),
 que foi bem interessante! Eles trouxeram palestrantes internacionais
 para falar sobre app engine, e o assunto foi bem legal para quem não
 conhece o app, está afim de brincar com Python e quer uma boa
@@ -252,11 +252,11 @@ Tinha planejado ir para casa e depois ir para a casa de um amigo
 estudar a madrugada toda novamente, mas no fim das contas acabei
 ficando na Campus Party mesmo por vários motivos, e foi bem divertido
 ficar lá papeando e se divertindo com o Pessoal da
-[Moz-br](http://www.mozillabrasil.org/ "Mozilla Brasil")
+[Moz-br](https://web.archive.org/web/20090203125012/http://www.mozillabrasil.org:80/ "Mozilla Brasil")
 (Clauber-halic, [Bruna Griebeler](http://griebeler.com/ "Griebeler"),
 Hermano Silva e [Mario Rinaldi](http://rinaldi-rinaldi.info/),
 o [Karlisson](http://nerdson.com "Nerdson não vai a escola")
-e o [InFog](http://infog.casoft.info/ "InFog")
+e o [InFog](https://web.archive.org/web/20090123092313/http://infog.casoft.info:80/? "InFog")
 ([vejam nas fotos](http://picasaweb.google.com/Willian.molinari/20090124Cparty?feat=directlink "Fotos")).
 
 Teve uma coisa que precisa ser comentada! Teve dois caras correndo

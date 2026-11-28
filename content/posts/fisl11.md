@@ -163,19 +163,19 @@ Obrigado [Locaweb] por ter me levado lá! You Rock!
 
 [Locaweb]: https://www.locaweb.com.br
 [Eduardo Otubo]: <http://picasaweb.google.com/Willian.molinari/FISL11#5498175193882024498>
-[Github]: <http://www.github.com>
+[Github]: <https://www.github.com>
 [Maurício Szabo]: <http://mauricioszabo.wordpress.com/>
 [oVirt]: <https://fedorahosted.org/ovirt/>
 [Locaweb]: https://www.locaweb.com.br
 [GUS-BR]: <http://www.slackwarebrasil.org/>
 [vários Rubyistas]: <http://picasaweb.google.com/Willian.molinari/FISL11#5498179634054435602>
-[e-Genial]: <http://www.egenialsas.com.br/>
-[Letícia Figueira]: <http://twitter.com/_leticia>
-[Rubylearning.org]: <http://rubylearning.org/class>
+[e-Genial]: <https://web.archive.org/web/20100723131426/http://www.egenialsas.com.br:80/>
+[Letícia Figueira]: <https://twitter.com/_leticia>
+[Rubylearning.org]: <https://web.archive.org/web/20081021020740/http://rubylearning.org:80/class/>
 [galera da Fande]: <http://picasaweb.google.com/Willian.molinari/FISL11#5498179590379727106>
-[uma empresa]: <http://fande.com.br/>
+[uma empresa]: <https://web.archive.org/web/20100827110146/http://fande.com.br:80/>
 [Clauber Halic]: <https://twitter.com/clauber_halic>
-[MozBr]: <http://www.mozillabrasil.org/>
+[MozBr]: <https://web.archive.org/web/20090203125012/http://www.mozillabrasil.org:80/>
 [Bruna Griebeler]: <http://www.griebeler.com/>
 [Gustavo Guanabara]: <http://www.guanabara.info>
 [Fabio Akita]: <http://www.akitaonrails.com>

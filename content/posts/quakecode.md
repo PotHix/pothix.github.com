@@ -31,7 +31,7 @@ estudando várias outras coisas para poder entender o artigo, como:
 * BSP trees: [<http://downloads.gamedev.net/pdf/gpbb/gpbb59.pdf>](http://downloads.gamedev.net/pdf/gpbb/gpbb59.pdf)
 * Octree: [<http://en.wikipedia.org/wiki/Octree>](http://en.wikipedia.org/wiki/Octree)
 * Memory management: [<http://www.ualberta.ca/CNS/RESEARCH/LinuxClusters/mem.html>](http://www.ualberta.ca/CNS/RESEARCH/LinuxClusters/mem.html)
-* Radiosity: [<http://freespace.virgin.net/hugo.elias/radiosity/radiosity.htm> ](http://freespace.virgin.net/hugo.elias/radiosity/radiosity.htm) (esse artigo é animal)
+* Radiosity: [http://freespace.virgin.net/hugo.elias/radiosity/radiosity.htm](https://web.archive.org/web/20120809004912/http://freespace.virgin.net:80/hugo.elias/radiosity/radiosity.htm) (esse artigo é animal)
 
 E outras coisas do mesmo genero.
 
@@ -52,10 +52,10 @@ utilizadas para construir uma camada consistente e deixar o jogo o mais fluido p
 
 Esse ultimo code review acaba muito legal, linkando para a IA do Quake III,
 que é muito boa por sinal, e por isso rendeu uma
-[tese de mestrado do desenvolvedor](http://dev.johnstevenson.co.uk/bots/20585341-The-Quake-III-Arena-Bot.pdf)
+[tese de mestrado do desenvolvedor](https://web.archive.org/web/20120710082819/http://dev.johnstevenson.co.uk:80/bots/20585341-The-Quake-III-Arena-Bot.pdf)
 que apesar de eu não ter lido inteira, eu recomendo a leitura para quem se interessa no assunto.
 
-Enfim, todos sabem que o [John Carmack](http://twitter.com/ID_AA_Carmack/) é
+Enfim, todos sabem que o [John Carmack](https://twitter.com/ID_AA_Carmack/) é
 um dos programadores que eu mais admiro, e Quake é um dos jogos que eu mais
 curto, e o código é open source! Esse review era a oportunidade que faltava
 para conhecer o código melhor e aprender coisas novas. Se você curte jogos e

@@ -27,7 +27,7 @@ vídeo games pois meus pais não tinham tanto dinheiro assim para ficar
 comprando novos, portanto se eu quisesse algo novo eu tinha que me
 virar e comprar.
 
-Primeiramente tive o bom e velho [Atari](http://www.atarifun.com/atari%202600%20console%20and%20controllers.jpg "") (era bem pequeno nessa época)
+Primeiramente tive o bom e velho [Atari](https://web.archive.org/web/20081224092456/http://www.atarifun.com/atari%202600%20console%20and%20controllers.jpg "") (era bem pequeno nessa época)
 
 Mais pra frente ganhei um
 [SuperNES](http://upload.wikimedia.org/wikipedia/commons/2/24/Super_Nintendo_Entertainment_System-USA.jpg),
@@ -47,8 +47,8 @@ Color](http://images.techtree.com/ttimages/story/75827_gbc.jpg "")
 (sim...Foi na época do Pokémon)
 
 Um adendo na minha vida de Gamer! Eu sempre participava dos encontros
-do [canal3](http://www.classicgaming.com.br/canal3/) com meu primo
-[Marcelo Nietto](http://nietto.cjb.net/ "Marcelo Nietto") e era sempre
+do [canal3](https://web.archive.org/web/20090131031351/http://classicgaming.com.br:80/canal3/) com meu primo
+[Marcelo Nietto](https://web.archive.org/web/20081218210739/http://www.nietto.cjb.net:80/ "Marcelo Nietto") e era sempre
 [muito legal](http://www.classicgaming.com.br/Images/Canal3/Eventos/18o_Encontro/encontro18_12.jpg "Jogando!")
 ver vídeo games antigos (e de vez em quando até uns OFF-TOPICs com vídeo games novos!),
 jogar o bom, velho e divertido campeonato de War Lords!
@@ -133,7 +133,7 @@ coisinhas, o que me motiva mais ainda a escrever sobre os jogos que
 estou terminando!
 
 Só para finalizar, outra coisa que está me motivando a voltar a jogar
-agora é o [Podcast NowLoading](http://www.nowloading.com.br/)
+agora é o [Podcast NowLoading](https://web.archive.org/web/20081216234818/http://www.nowloading.com.br:80/)
 que tem sempre informações muito legais e conteúdo bem
 divertido!
 

@@ -38,7 +38,7 @@ com mais informações sobre chave e SSH.
 
 Depois pegar o conteúdo do arquio id_rsa.pub e colocar lá no GitHub.
 Voltando a criação do repositório... Primeiramente crie um diretório
-[por aqui](http://github.com/repositories/new " Novo repositório no
+[por aqui](https://github.com/repositories/new " Novo repositório no
 GitHub"):
 
 Depois de criar você já terá um local acessível para enviar seu
@@ -79,7 +79,7 @@ E lá está o seu código no GitHub! :)
 Tudo que eu falei aqui está no tutorial do GitHub quando você cria um
 diretório:
 
-[<http://github.com/guides/setting-up-a-remote-repository-using-github-and-osx>](http://github.com/guides/setting-up-a-remote-repository-using-github-and-osx "")
+[<https://github.com/guides/setting-up-a-remote-repository-using-github-and-osx>](https://github.com/guides/setting-up-a-remote-repository-using-github-and-osx "")
 
 Por enquanto é isso! Algo bem simples só para você não se assustar
 quando lhe falarem de GitHub.

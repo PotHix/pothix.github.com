@@ -36,9 +36,9 @@ Milestone ele não funcionou, devido as modificações na versão do NDK, pois a
 versão oficial do build que está no site é um pouco antiga. :(
 
 [Procurando nos fóruns por ae](http://forums.scummvm.org/viewtopic.php?t=8137&amp;postdays=0&amp;postorder=asc&amp;start=30)
-eu [encontrei uma versão feita em cima de um commit mais recente](http://anddev.at.ua/load/scummvm_svn55436/1-1-0-7)
+eu [encontrei uma versão feita em cima de um commit mais recente](https://anddev.at.ua/load/scummvm_svn55436/1-1-0-7)
 do antigo svn (agora eles estão usando Git e o projeto está no
-[GitHub](http://github.com) \o/) do scummvm.
+[GitHub](https://github.com) \o/) do scummvm.
 
 Baixei o .apk e instalei no Android. Após algumas configurações do SDL tudo
 funcionou beleza e o scummvm abriu bonitinho! Agora é só colocar o meu full

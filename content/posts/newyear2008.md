@@ -27,7 +27,7 @@ terei algum material interessante aqui.
 Esse ano estarei em alguns eventos por aqui (como todo ano), e eu
 pretendo postar sobre eles aqui no blog! Um evento que já está com
 minha presença confirmada é o
-[Campus Party Brasil](http://campusparty.com.br/index.php/oevento.html "Campus Party"),
+[Campus Party Brasil](https://web.archive.org/web/20090107044811/http://www.campusparty.com.br/index.php/oevento.html "Campus Party"),
 que parece que vai ser bem lega, além da conexão monstruosa que terei
 lá vou encontrar umas pessoas bem legais.
 

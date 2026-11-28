@@ -12,7 +12,7 @@ date = "2009-02-06"
 tags = ["ruby","tech","events"]
 +++
 Pessoal, hoje o meu post é para comentar sobre o evento do
-[Guru-sp](http://www.guru-sp.org/ "Site do Guru-sp") (Grupo de
+[Guru-sp](https://web.archive.org/web/20090203161925/http://www.guru-sp.org:80/ "Site do Guru-sp") (Grupo de
 usuário Ruby de São Paulo), cujo fui um dos fundadores e participo
 até hoje (quem vê pensa que faz bastante tempo... Apenas uns 4 meses
 haha).
@@ -32,7 +32,7 @@ Vou passar mais informações sobre o evento:
 
 Palestras / palestrantes que você verá por lá:
 
-* **Carlos Brando** - Vai falar sobre testes, que é algo muito importante em projetos! Carlos é o criador da gem [Remarkable](http://wiki.github.com/carlosbrando/remarkable "Remarkable") para integração de Shoulda e RSpec.
+* **Carlos Brando** - Vai falar sobre testes, que é algo muito importante em projetos! Carlos é o criador da gem [Remarkable](https://web.archive.org/web/20090212111805/http://wiki.github.com:80/carlosbrando/remarkable "Remarkable") para integração de Shoulda e RSpec.
 * **Vinicius Baggio** - Vai falar do seu projeto de Instant Messenger em Rails, e como foi a criação do mesmo, que parece ser bem interessante!
 * **Hugo Borges (agaelebe)** - Vai apresentar uma palestra sobre Ruby, Rails e empreendedorismo
 * **Marcelo Castellani** - Vai palestrar sobre Ruby Desktop, falando sobre Shoes, FXRuby e outros

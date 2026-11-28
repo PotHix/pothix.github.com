@@ -33,7 +33,7 @@ pouco mais limitada, mas lembra muito) para que o desenvolvedor possa
 fazer querys das informações que ele deseja de vários serviços.
 Grande parte dos serviços do Yahoo estão disponíveis utilizando YQL e
 você pode fazer vários testes utilizando o próprio [console do
-YQL](http://developer.yahoo.com/yql/console/).  Uma coisa legal é a
+YQL](https://web.archive.org/web/20100920071224/http://developer.yahoo.com:80/yql/console/?).  Uma coisa legal é a
 posibilidade de criar algumas tabelas baseadas em dados de outros
 serviços, ou baseadas em .csv e outras coisas.
 
@@ -41,13 +41,13 @@ Enfim, vale muito a pena dar uma olhada.
 
 #### Spaia.me ####
 
-O [spaia.me](http://spaia.me/) é um serviço bem legal para gerar
+O [spaia.me](https://web.archive.org/web/20100325185345/http://spaia.me:80/) é um serviço bem legal para gerar
 widgets para seu site/blog. Ele faz buscas em serviços como o Twitter,
 Flickr, Del.icio.us e meme e traz os resultados referentes a sua
 palavra em um box "animado" por JQuery.
 
-Esse gerador de widgets foi feito pelo [Nuxlli](http://nuxlli.com.br/)
-e pelo [Cipriani](http://blog.talleye.com/) no Open Hack day! :)
+Esse gerador de widgets foi feito pelo [Nuxlli](https://web.archive.org/web/20100131001027/http://www.nuxlli.com.br/)
+e pelo [Cipriani](https://web.archive.org/web/20100327083504/http://blog.talleye.com:80/) no Open Hack day! :)
 
 #### Foursquare ####
 

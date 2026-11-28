@@ -26,22 +26,22 @@ nickname e avatar não é nada fácil.
 
 Fazendo um pequeno resumo do pessoal que eu queria encontrar e encontrei:
 
-[Marcos Ricardo](http://twitter.com/marcric "")
+[Marcos Ricardo](https://twitter.com/marcric "")
 Que tambem é um dos professores assistentes do Rubylearning.org junto
 comigo, e só o conhecia pelos foruns do Rubylearning. Essa foi uma
 grande oportunidade de conhecê-lo pessoalmente, além de poder tirar
 fotos com ele e com o [Akita](https://www.akitaonrails.com "") para enviar
-para o [Satish Talim](http://rubylearning.org/class "")
+para o [Satish Talim](https://web.archive.org/web/20081021020740/http://rubylearning.org:80/class/ "")
 
-[Dirs](http://twitter.com/dirs "") e [Mauricio](http://twitter.com/mauricio "")
+[Dirs](http://twitter.com/dirs "") e [Mauricio](https://twitter.com/mauricio "")
 Dois funcionários da Boo-box que eu conhecia por nome e trabalham aqui perto de mim ( teodoro sampaio ), que por sinal são muito gente boa! =)
 
-[Arthur Zaparolli (arthurgeek)](http://www.arthurgeek.net/ "")
+[Arthur Zaparolli (arthurgeek)](https://web.archive.org/web/20081110095645/http://www.arthurgeek.net:80/ "")
 Conhecia por nome, já troquei e-mail com ele e foi mais um dos contatos que passaram a existir fisicamente! =)
 
-[Julio Monteiro](http://rubyonrails.pro.br/ "") (responsável pelo
+[Julio Monteiro](https://web.archive.org/web/20081017184511/http://www.rubyonrails.pro.br:80/ "") (responsável pelo
 rubyonrails.pro.br), [Davis Cabral](http://daviscabral.com.br/ "") e
-[Ozeias Santana](http://railsbox.org/ "") (responsáveis pelo podcast
+[Ozeias Santana](https://web.archive.org/web/20081120123646/http://railsbox.org/ "") (responsáveis pelo podcast
 Railsbox)
 Figuras do mundo Rails que só conhecia por nome e foi
 interessante conhecê-los pessoalmente! Galera bem divertida!
@@ -58,16 +58,16 @@ oportunidade de conversar um pouco com ele na Rails Summit tambem,
 apesar de que ele estava bem apressado com a quantidade de coisas que
 tinha que se preocupar. :)
 
-[Carlos Brando](http://nomedojogo.com "")
+[Carlos Brando](https://web.archive.org/web/20081023054344/http://www.nomedojogo.com:80/ "")
 Conversei bem pouco, mas foi interessante conhecer mais um dos caras
 influentes no Brasil e responsável (junto com o Akita) pelo
-[Rails Podcast Brasil](http://podcast.rubyonrails.pro.br/ "").
+[Rails Podcast Brasil](https://web.archive.org/web/20081011102011/http://podcast.rubyonrails.pro.br:80/ "").
 
 Pessoal do [Aprendendo Rails](http://groups.google.com/group/aprendendo-rails?hl=en ""):
-[Elomar França](http://twitter.com/elomar ""), [Raul Souza Lima (Nihil)](http://twitter.com/raulsouzalima ""), [Juarez Filho](http://twitter.com/juarezpaf ""), William Paixão, [Thiago Freire](http://twitter.com/freireag "")
+[Elomar França](https://twitter.com/elomar ""), [Raul Souza Lima (Nihil)](https://twitter.com/raulsouzalima ""), [Juarez Filho](https://twitter.com/juarezpaf ""), William Paixão, [Thiago Freire](https://twitter.com/freireag "")
 Essa galera eu já tive contato pelo aprendendo-rails e estava querendo conhecê-los pessoalmente já faz um tempo.
 Elomar França realmente se revelou como um dos grandes palestrantes da Rails Summit, falando sobre Grupos de discussão e aprendizado, onde comentou sobre o aprendendo-rails, o +web e outros grupos no gênero. Com muito humor e irreverência conseguiu mostrar para a galera que grupos é uma ótima forma de aprender... Parabéns Elomar!
-[Raul](http://twitter.com/raulsouzalima "") tambem é de outro grupo que eu participo que é o [ruby-sp](http://groups.google.com.br/group/ruby-sp ""), mas eu gostaria de ver mais gente do grupo por lá. **
+[Raul](https://twitter.com/raulsouzalima "") tambem é de outro grupo que eu participo que é o [ruby-sp](https://web.archive.org/web/20081218081613/http://groups.google.com.br:80/group/ruby-sp? ""), mas eu gostaria de ver mais gente do grupo por lá. **
 
 **OBS**: Só depois eu fiquei sabendo que o [Hugo](http://agaelebe.com "") tambem estava lá! ¬¬
 Provavelmente eu esqueci alguem, mas com certeza eu não vou conseguir lembrar de todo mundo! ;)
@@ -121,8 +121,8 @@ active_scaffold, e foi bem interessante mostrar o que o Rails pode
 fazer rapidamente com plugins.
 
 Terminando a palestra do Akita, enquanto entram na sala o pessoal da
-[SurgeWorks](http://surgeworks.com/ ""), que participariam da palestra
-do [Carlos Brando](http://nomedojogo.com "") com o tema "Meu emprego
+[SurgeWorks](https://web.archive.org/web/20081202031831/http://surgeworks.com:80/ ""), que participariam da palestra
+do [Carlos Brando](https://web.archive.org/web/20081023054344/http://www.nomedojogo.com:80/ "") com o tema "Meu emprego
 foi para os EUA", o [Dr. Nic Williams](http://drnicwilliams.com/ "")
 estava começando sua palestra no auditório principal...
 
@@ -141,7 +141,7 @@ avaliado pelas pessoas que possam querer quem sabe lhe contratar.
 
 Além da palestra em si, tivemos um momento muito interessante, que foi
 a seção de perguntas e respostas com o pessoal da
-[SurgeWorks](http://surgeworks.com/ ""), onde toda a equipe poderia
+[SurgeWorks](https://web.archive.org/web/20081202031831/http://surgeworks.com:80/ ""), onde toda a equipe poderia
 responder perguntas sobre como é trabalhar para uma empresa do
 exterior, e o Carl respondendo como empregador.
 
@@ -168,8 +168,8 @@ Nessa pergunta surgiu uma frase que resume tudo e deixa lição para muitos alun
 
 Agora é a hora do Keynote do [Chris Wanstrath](http://errtheblog.com/
 ""), que pareceu um pouco nervoso, e eu não tenho muito o que comentar
-pois pode ser lido no [keynote dele](http://gist.github.com/6443
-""). (obrigado pelo link [Dirceu](http://dirceu.info/blog "")).
+pois pode ser lido no [keynote dele](https://gist.github.com/6443
+""). (obrigado pelo link [Dirceu](https://web.archive.org/web/20080927024411/http://www.dirceu.info:80/blog/ "")).
 
 Agora temos uma das partes mais divertidas do evento, que foi o
 momento desconferência, que foi nomeado "Birds of Feather".
@@ -185,7 +185,7 @@ informativos, engraçados e etc...
 * Outro projeto interessante que foi apresentado pelo cara do [pagestacker](http://www.pagestacker.com/br/home "") (desculpa não lembrar seu nome) foi o footnotes-debug que é utilizado para ajudar no debug de aplicações rails. Ele cria um pequeno footer na sua página com vários links úteis para o debug, como: mostrar cookies, abrir código (apenas para Mac com textmate) e outras coisas que não me lembro de momento.
 * Um projeto que me animou bastante foi o projeto apresentado pelo [demetrius nunes](http://www.demetriusnunes.com/ "") sobre [GOSU](http://code.google.com/p/gosu/ "") para programação de jogos em Ruby! Sempre tive vontade de desenvolver jogos, e já ouço falar de Python para isso faz um tempo, mas não conhecia nada até entao para brincar com Ruby, portanto me deixou bem animado.
 *  O [Silvestre Mergulhao](http://mergulhao.info/ "") apresentou um projeto bem interessante de uso de bluetooth com Ruby e me atraiu bastante a atenção tambem pois bluetooth está na minha lista de coisas para brincar. ;)
-* E para fechar com chave de ouro meus comentários sobre o Birds of Feather, temos o [Elomar França](http://maisweb.org/blogdoelomar/ "") que falou sobre grupos de estudo. Com certeza o Elomar foi a grande revelaçao do Rails Summit, pois ele conseguiu apresentar de uma maneira bem divertida como os grupos de discussão podem ajudar no seu aprendizado, assim citando o +web que é o grupo que ele cordena na sua cidade, e o aprendendo-rails que é o grupo que ele participa cuja finalidade com ele mesmo diz "é bem fácil de se notar....aprender rails".
+* E para fechar com chave de ouro meus comentários sobre o Birds of Feather, temos o [Elomar França](https://web.archive.org/web/20081020065527/http://maisweb.org:80/blogdoelomar/ "") que falou sobre grupos de estudo. Com certeza o Elomar foi a grande revelaçao do Rails Summit, pois ele conseguiu apresentar de uma maneira bem divertida como os grupos de discussão podem ajudar no seu aprendizado, assim citando o +web que é o grupo que ele cordena na sua cidade, e o aprendendo-rails que é o grupo que ele participa cuja finalidade com ele mesmo diz "é bem fácil de se notar....aprender rails".
 
 Bem....E assim acaba o primeiro dia de Rails Summit! Estou terminando
 um post sobre o segundo dia e publicarei daqui a um ou dois dias. :)

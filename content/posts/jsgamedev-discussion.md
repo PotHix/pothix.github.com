@@ -13,7 +13,7 @@ tags = ["gamedev","english","tech"]
 I read the [blog post](http://www.phoboslab.org/log/2012/08/letter-to-john-carmack)
 from [Impact engine](http://impactjs.com) creator
 [Dominic](http://www.phoboslab.org/) where he shows an email he sent to
-[John Carmack](http://twitter.com/ID_AA_Carmack)
+[John Carmack](https://twitter.com/ID_AA_Carmack)
 about his opinions on Javascript expressed on
 [his keynote](http://www.youtube.com/watch?v=wt-iVFxgFWk).
 

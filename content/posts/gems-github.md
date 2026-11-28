@@ -15,7 +15,7 @@ Esse vai ser um post rápido para relatar um problema que eu tive ( e
 ainda estou tendo ) para instalar gems do GitHub.
 
 Por algum motivo bizarro (nem tanto assim, parece ser dns, mas já
-tentei opendns e nada) a página <http://gems.github.com> não abre de
+tentei opendns e nada) a página [http://gems.github.com](https://web.archive.org/web/20090801101619/http://gems.github.com:80/) não abre de
 maneira nenhuma, enquanto a navegação continua normal sem nenhum
 problema... A consequência disso é que eu não consigo colocar o source
 do github nas minhas configurações do Rubygems. :(
@@ -26,8 +26,8 @@ manualmente. :)
 
 O que fiz foi acessar a página do GitHub referente a gem que eu queria
 instalar, que no caso é a
-[kitabu](http://github.com/fnando/kitabu/tree/master "Kitabu") do
-[fnando](http://github.com/fnando "Nando Viera"), pegar o link de
+[kitabu](https://github.com/fnando/kitabu/tree/master "Kitabu") do
+[fnando](https://github.com/fnando "Nando Viera"), pegar o link de
 clone e clonar:
 
     $ git clone git://github.com/fnando/kitabu.git

@@ -14,7 +14,7 @@ tags = ["linux","tech"]
 Hoje estou aqui para falar um pouco sobre o Ubuntu 9.04! :)
 
 Alguns dias atrás eu
-[postei no twitter](http://twitter.com/PotHix/status/1691907398 "Opinião sobre Ubuntu 9.04")
+[postei no twitter](https://twitter.com/PotHix/status/1691907398 "Opinião sobre Ubuntu 9.04")
 que não estava satisfeito com o Ubuntu 9.04, e abaixo descrevo alguns dos motivos.
 
 Primeiramente comecei tentando instalar ele pelo cd (para não ter que

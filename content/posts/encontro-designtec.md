@@ -31,7 +31,7 @@ obviamente o Joomla, cada um para sua determinada finalidade.
 Crédito para o palestrante: Falou que uma parte do valor que eles
 conseguem com os projetos eles doam para os softwares livres que eles
 usam, e isso sim é devolver o que você conseguiu gratuitamente!
-Parabens a [Fabrica Livre](https://www.fabricalivre.com.br "Fabrica Livre").
+Parabens a [Fabrica Livre](https://web.archive.org/web/20090228145601/http://www.fabricalivre.com.br:80/ "Fabrica Livre").
 
 ### Scrum
 
@@ -68,7 +68,7 @@ mantendo isso com boa semântica.
 
 ### Desenvolvimento web ágil: ferramentas, arquiteturas e princípios
 
-O [Guilherme Chapiewski](http://twitter.com/gchapiewski "Twitter do Guilherme Chapiewski")
+O [Guilherme Chapiewski](https://twitter.com/gchapiewski "Twitter do Guilherme Chapiewski")
 falou sobre muita coisa legal, avaliando linguagens e frameworks como
 Python / Django. Ruby / Rails, Java, PHP / CakePHPe mais outras
 coisas. Foi abordado alguns gostos pessoais e experiência própria do
@@ -107,7 +107,7 @@ com mais benefícios.
 
 ### The Rails Way - Como Ruby on Rails pode te tornar um programador pior
 
-O [Carlos Brando](http://nomedojogo.com "Blog do Carlos Brando") falou
+O [Carlos Brando](https://web.archive.org/web/20081023054344/http://www.nomedojogo.com:80/ "Blog do Carlos Brando") falou
 e muito bem sobre o Ruby! Falou muita coisa que eu tinha vontade de
 dizer sobre Ruby != Rails utilizando um exemplo de miojo e
 macarronada, como seu o miojo fosse o framework para o suposto
@@ -136,17 +136,17 @@ universidades pelo governo, scrum, software livre e outras coisas.
 ### Considerações finais
 
 Gostei bastante do evento, consegui conversar várias pessoas legais
-por lá, como o [Caue Linden](http://twitter.com/KaueLinden) da
+por lá, como o [Caue Linden](https://twitter.com/KaueLinden) da
 [HostNet](http://www.hostnet.com.br/ "Site da Hostnet"),
-[Maujor](http://twitter.com/maujor "Maujor no Twitter") do
+[Maujor](https://twitter.com/maujor "Maujor no Twitter") do
 [Maujor.com.br](http://www.maujor.com.br "Maujor, o dinossauro do CSS"),
-[Hugo Borges](http://twitter.com/agaelebe "Hugo Borges"),
-[Rafael](http://twitter.com/rafaelrosafu "Rafael Rosa") do
+[Hugo Borges](https://twitter.com/agaelebe "Hugo Borges"),
+[Rafael](https://twitter.com/rafaelrosafu "Rafael Rosa") do
 [Ruby Inside](http://rubyinside.com.br "Ruby Inside Brasil"), Ricardo que é
 guitarrista da banda [Megadriver](http://www.megadriver.com.br "Megadriver")
 (ouça por que é muito foda!),
-[Guilherme Chapiewski](http://twitter.com/gchapiewski "Twitter do Guilherme Chapiewski"),
-[Carlos Brando](http://nomedojogo.com "Blog do Carlos Brando") e mais um monte de gente!
+[Guilherme Chapiewski](https://twitter.com/gchapiewski "Twitter do Guilherme Chapiewski"),
+[Carlos Brando](https://web.archive.org/web/20081023054344/http://www.nomedojogo.com:80/ "Blog do Carlos Brando") e mais um monte de gente!
 
 O Evento foi muito legal quanto a palestras e networking! Quem não foi
 perdeu! :D

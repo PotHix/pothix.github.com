@@ -59,8 +59,8 @@ gerenciador de pacotes do Slackware.
 ### Slackpkg
 
 Para instalações mais automatizadas temos também o
-[Slackpkg](http://piterpunk.info02.com.br/artigos/tutorial-slackpkg.html)
-que foi criado pelo [Piter Punk](http://piterpunk.info02.com.br/)
+[Slackpkg](https://web.archive.org/web/20080821120724/http://piterpunk.info02.com.br/artigos/tutorial-slackpkg.html)
+que foi criado pelo [Piter Punk](https://web.archive.org/web/20081104105530/http://piterpunk.info02.com.br:80/)
 como um script para atualização de pacotes mais
 facilmente quando surgiam exploits ou bugs, e acabou se extendendo a
 instalação de pacotes e outras features interessantes.
@@ -73,7 +73,7 @@ um apt-get.
 ### Slapt-get
 
 [Slapt-get](http://software.jaos.org/ "Página Oficial do Linux Packages")
-(pode-se fazer o download no [Linux Packages](http://www.linuxpackages.net/pkg_details.php?id=12307)),
+(pode-se fazer o download no [Linux Packages](https://www.linuxpackages.net/pkg_details.php?id=12307)),
 esse sim tenta ser um apt-get! Ele faz quase as mesmas coisas que o
 apt-get faz, mas não resolve dependencias.
 

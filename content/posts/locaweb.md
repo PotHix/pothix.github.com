@@ -52,7 +52,7 @@ projeto [Openstack](https://www.openstack.org/) enquanto desenvolviamos algumas
 funcionalidades no Quantum
 (agora [Neutron](https://github.com/openstack/neutron)) e cheguei a participar
 da
-[Openstack Design Summit em San Francisco](https://wiki.openstack.org/wiki/Design_Summit/Folsom). Infelizmente,
+[Openstack Design Summit em San Francisco](https://web.archive.org/web/20160603000305/https://wiki.openstack.org/wiki/Design_Summit/Folsom). Infelizmente,
 pouco código que fizemos voltou para o trunk, mas foi divertido fazer parte do
 projeto.
 

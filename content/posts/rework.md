@@ -15,16 +15,16 @@ Hoje terminei de ler o livro da 37signals chamado Rework! E vou falar
 um pouco sobre a idéia dele aqui.
 
 Atualmente eu fiz uma compra na Amazon em conjunto com uns amigos
-([@vinibaggio](http://twitter.com/vinibaggio),
-[@hugobarauna](http://twitter.com/hugobarauna),
-[@cantoniodasilva](http://twitter.com/cantoniodasilva)), e cogitei a
+([@vinibaggio](https://twitter.com/vinibaggio),
+[@hugobarauna](https://twitter.com/hugobarauna),
+[@cantoniodasilva](https://twitter.com/cantoniodasilva)), e cogitei a
 compra do Rework, mas depois de uma pergunta no Twitter e algumas
 respostas sobre a idéia do livro eu resolvi não comprar, pois parecia
 muito gerencial, e acabei optando por outros (Design Patterns In Ruby,
 Ruby Programming Language, The Pragmatic Programmer), que falarei em
 outros posts :P.
 
-No fim das contas o [@rafaelrosafu](http://twitter.com/rafaelrosafu)
+No fim das contas o [@rafaelrosafu](https://twitter.com/rafaelrosafu)
 viu minha pergunta no Twitter e me emprestou o livro! \o/ Aproveitei
 que eu tinha acabado de ler o ultimo livro que eu estava lendo (Mestre
 Gil de Ham do J.R.R Tolkien), e já iniciei a nova leitura.

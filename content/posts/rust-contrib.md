@@ -112,7 +112,7 @@ to fix a bug.
 I'm particularly interested about the [diagnostic
 issues](https://github.com/rust-lang/rust/labels?utf8=%E2%9C%93&q=diagnostic),
 so I reached out to the guy who is more familiar to this part of the codebase
-([@estebank](http://github.com/estebank)) via
+([@estebank](https://github.com/estebank)) via
 [Zulip](https://rust-lang.zulipchat.com), which is currently the tool of choice
 for communication with the compiler team.
 
@@ -264,7 +264,7 @@ even if it doesn't fix the issue altogether, so [the PR was approved
 
 When your PR is approved, the **[@bors](https://github.com/bors)** bot will add
 it to the [the queue of PRs to
-merge](https://buildbot2.rust-lang.org/homu/queue/rust) and will eventually be
+merge](https://web.archive.org/web/20191119125255/https://buildbot2.rust-lang.org/homu/queue/rust) and will eventually be
 merged to the master branch.
 
 [![Image of the Rust repository on GitHub with the merge of my commit as the latest commit](/images/posts/contributing-to-rust.jpg)](/images/posts/contributing-to-rust.jpg)

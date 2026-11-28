@@ -13,7 +13,7 @@ date = "2008-12-21"
 tags = ["tech","linux"]
 +++
 Meu ultimo post foi sobre como subir um projeto para o
-[GitHub](http://github.com ""), mas me veio agora uma vontade
+[GitHub](https://github.com ""), mas me veio agora uma vontade
 repentina de falar como deixar seu git legalzinho para começar a criar
 repositórios e contribuir com códigos! Serão apenas configurações
 básicas, mas que são bem úteis quando você estiver usando o Git
@@ -47,8 +47,8 @@ Agora algumas cores para facilitar a leitura quando digitarmos os comandos:
     git config --global color.diff auto
 
 Podemos já criar um projeto simples e enviar para o
-[GitHub](http://github.com "") assim como eu fiz no
-[post anterior](http://pothix.com/blog/git/iniciando-seu-primeiro-projeto-no-github "")
+[GitHub](https://github.com "") assim como eu fiz no
+[post anterior](/primeiro-github/ "")
 mas agora já usando os nossos alias para ficar mais fácil! :)
 
 Com Git podemos fazer várias outras coisas que vou falando aos poucos

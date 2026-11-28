@@ -35,7 +35,7 @@ Acessórios que vão com ela (além de todas as peças originais):
 * Plataformas dianteiras
 * Plataformas traseiras
 
-[![Foto da minha dragstar 2008](images/posts/dragstar.jpg "Dragstar 2008")](/images/posts/dragstar.jpg "")
+[![Foto da minha dragstar 2008](/images/posts/dragstar.jpg "Dragstar 2008")](/images/posts/dragstar.jpg "")
 
 Quase 2k de acessórios. Se estiver interessado em comprar sem os
 acessórios o preço diminui também, mas entre em contato e

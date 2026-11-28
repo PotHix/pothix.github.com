@@ -26,7 +26,7 @@ e lá você pode obter mais informações.
 
 Espero o comentário de vocês sobre o Plugin, e se quiserem contribuir
 com código, o projeto está no
-[GitHub](http://github.com/PotHix/anti-ie6-army/tree/master "Projeto no GitHub")! :)
+[GitHub](https://web.archive.org/web/20090904072730/http://github.com:80/PotHix/anti-ie6-army/tree/master "Projeto no GitHub")! :)
 
 Esse foi o meu Call to Arms, agora espero que vocês realmente usem! ;)
 
@@ -45,7 +45,7 @@ You can read more about this plugin on
 
 I'm waiting your comments about the plugin, and if you want to
 contribut with code, the project is on
-[GitHub](http://github.com/PotHix/anti-ie6-army/tree/master "Projeto no GitHub")! :)
+[GitHub](https://web.archive.org/web/20090904072730/http://github.com:80/PotHix/anti-ie6-army/tree/master "Projeto no GitHub")! :)
 
 This post is my Call to Arms! Now i hope you really use this
 plugin. ;)

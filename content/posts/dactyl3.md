@@ -67,7 +67,7 @@ and he said he was going to check.
 
 After some time, he got back to me and said he could print it himself or ask one
 of his friends to do it. He will just need the material if it's not available.
-It turns out that his friend [Marcelo Campos](https://marcelocampos.cc), said he
+It turns out that his friend [Marcelo Campos](https://web.archive.org/web/20211217114823/http://marcelocampos.cc/), said he
 could try to print this.
 
 This is the left side right after printing (in September 2020, but I'm only

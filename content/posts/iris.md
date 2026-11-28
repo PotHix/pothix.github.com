@@ -221,7 +221,7 @@ size for the binary. If this is the case for you (as it was for me :P), you can
 start disabling features you're not using.
 
 [This
-article](https://thomasbaart.nl/2018/12/01/reducing-firmware-size-in-qmk/) was
+article](https://web.archive.org/web/20200528174316/https://thomasbaart.nl/2018/12/01/reducing-firmware-size-in-qmk/) was
 very helpful for me to understand what can be done. If you want some examples,
 check my
 [rules.mk](https://github.com/PotHix/qmk_firmware/blob/master/keyboards/keebio/iris/keymaps/pothix/rules.mk)

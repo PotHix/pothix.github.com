@@ -12,10 +12,10 @@ date = "2009-08-22"
 tags = ["games"]
 +++
 Estou escrevendo esse post por que fui convocado para esse
-[meme pelo Bruno Croci](http://crocidb.com/blog/2009/08/meme-game-design-ao-extremo/ "Meme de games no blog do CrociDB"),
+[meme pelo Bruno Croci](https://web.archive.org/web/20091027125203/http://crocidb.com:80/blog/2009/08/meme-game-design-ao-extremo/ "Meme de games no blog do CrociDB"),
 que foi meu parceiro no desenvolvimento de um dos games
-[vencedores do GameJam do itaú cultural](http://itaucultural.org.br/gameplay/?s=gamejamres "Vencedores do GameJam do Itau Cultural"),
-o [Robotz Warehouse](http://github.com/PotHix/RobotzWarehouse "Robotz Warehouse").
+[vencedores do GameJam do itaú cultural](https://web.archive.org/web/20090826093921/http://www.itaucultural.org.br:80/gameplay/?s=gamejamres "Vencedores do GameJam do Itau Cultural"),
+o [Robotz Warehouse](https://github.com/PotHix/RobotzWarehouse "Robotz Warehouse").
 
 A idéia do post é mostrar alguns games interessantes e falar a sua
 opinião sobre eles. As regras são:
@@ -39,7 +39,7 @@ poder chegar ao fim! =)
 
 #### Cowmaze
 
-[Cowmaze](http://gprime.net/game.php/cowmaze "Cowmaze") é um jogo
+[Cowmaze](https://web.archive.org/web/20090712120039/http://gprime.net/game.php/cowmaze "Cowmaze") é um jogo
 fantástico! Acho que tem uma idéia simples e interessante, que também
 explora a lógica como parte principal do game e isso sempre me
 atrai. O game é muito bem desenhado, apesar de ter um tema mais
@@ -57,7 +57,7 @@ sempre me fazia recomeçar tudo novamente.
 #### Mystery of time and Space - M.O.T.A.S
 
 O que mais me chamou a atenção
-[nesse game](http://server-admin.pwp.blueyonder.co.uk/motas/ "Mystery of time and Space")
+[nesse game](https://web.archive.org/web/20091028180523/http://server-admin.pwp.blueyonder.co.uk:80/motas/ "Mystery of time and Space")
 (além de ser um jogo de investigação, é claro) foi a
 história e o ambiente ao qual o jogo introduz o jogador. Esse jogo
 consegue usar o fato de que você tem que explorar um cenário e coloca
@@ -100,10 +100,10 @@ Esses foram os games que me prenderam por um longo tempo e realmente
 valem a pena de ser lembrados. Agora eu devo indicar mais pessoas para
 continuar esses posts, e os indicados são:
 
-* [Infog](http://infog.casoft.info/ "Blog do Infog")
+* [Infog](https://web.archive.org/web/20090123092313/http://infog.casoft.info:80/? "Blog do Infog")
 * [Leticiando](http://leticiando.tumblr.com/ "Blog da Letícia Figueira")
 * [Griebeler](http://griebeler.com/ "blog da Bruna Griebeler")
-* [Mario Rinaldi](http://rinaldi.coffeebreakers.org/blog/ "Blog do Mario Rinaldi")
+* [Mario Rinaldi](https://web.archive.org/web/20090802015733/http://rinaldi.coffeebreakers.org:80/blog/ "Blog do Mario Rinaldi")
 
 Espero que apareçam outros posts para dar sequencia e para eu conhecer
 jogos legais que estão perdidos por aí, além de analizar idéias legais

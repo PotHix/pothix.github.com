@@ -21,9 +21,9 @@ legal e pragmatico! :D
 Perdi um pouco a hora, portanto não assisti o começo da palestra do
 José Valim, que por sinal é um assunto que muito me interessa,
 portanto recorri aos vídeos do
-[@agaelebe](http://twitter.com/agaelebe "Hugo Borges") para assistir o
+[@agaelebe](https://twitter.com/agaelebe "Hugo Borges") para assistir o
 comecinho. Para quem quiser ver os vídeos confira no
-[blip.tv do agaelebe](http://agaelebe.blip.tv/ "Blip Tv do agaelebe").
+[blip.tv do agaelebe](https://web.archive.org/web/20091118002834/http://agaelebe.blip.tv/ "Blip Tv do agaelebe").
 
 Agora vamos para  a programação e meus comentários:
 
@@ -36,14 +36,14 @@ palestra do Jose Valim por que eu me atrasei
 foi muito boa, e abordou um dos tipos de tema que eu gosto, machine
 learning é bem interessante! Essa é uma das coisas que eu pretendo
 estudar só por diversão, por que parece ser bem legal.  O
-[@josevalim](http://twitter.com/josevalim "José Valim") fez sua tese
+[@josevalim](https://twitter.com/josevalim "José Valim") fez sua tese
 sobre classificação de textos, portanto conhece bem do assunto e foi
 muito interessante ver as pesquisas dele consolidadas e simplificadas
 em uma apresentação. :)
 
 #### Rodrigo Yoshima - Design de Software: As técnicas esquecidas...
 
-O [@rodrigoy](http://twitter.com/rodrigoy "Rodrigo Yoshima") fez uma palestra bem legal comentando sobre várias técnicas esquecidas sobre design de software, e muitos programadores que assistiram essa palestra devem ter se visto em várias situações por ele citadas ( eu fui um deles em alguns pontos ). Algumas das coisas citadas foram:
+O [@rodrigoy](https://twitter.com/rodrigoy "Rodrigo Yoshima") fez uma palestra bem legal comentando sobre várias técnicas esquecidas sobre design de software, e muitos programadores que assistiram essa palestra devem ter se visto em várias situações por ele citadas ( eu fui um deles em alguns pontos ). Algumas das coisas citadas foram:
 
 ##### Design incremental
 
@@ -65,27 +65,27 @@ dicas interessantes que ele dá.
 
 Primeiro **Coffee break** para encontrar os amigos e bater papo! Tinha
 bastante gente do Guru-sp por lá (
-[@almeidaricardo](http://twitter.com/almeidaricardo "Ricardo
-Almeida"), [@shadow](http://twitter.com/shadow11 "Ricardo Yasuda"),
-[@rafaelrosafu](http://twitter.com/rafaelrosafu "Rafael Rosa"),
-[@scalone](http://twitter.com/scalone "Thiago Scalone"),
-[@bbcoimbra](http://twitter.com/bbcoimbra "bbcoimbra é o caramba! Esse
+[@almeidaricardo](https://twitter.com/almeidaricardo "Ricardo
+Almeida"), [@shadow](https://twitter.com/shadow11 "Ricardo Yasuda"),
+[@rafaelrosafu](https://twitter.com/rafaelrosafu "Rafael Rosa"),
+[@scalone](https://twitter.com/scalone "Thiago Scalone"),
+[@bbcoimbra](https://twitter.com/bbcoimbra "bbcoimbra é o caramba! Esse
 é o sceadugenga"), [@nelsonmhjr](http://twitter.com/nelsonmhjr
-"Nelson"), [@_bojak](http://twitter.com/_bojak "Altair"),
-[@cassiomarques](http://twitter.com/cassiomarques "Cassio Marques"),
+"Nelson"), [@_bojak](https://twitter.com/_bojak "Altair"),
+[@cassiomarques](https://twitter.com/cassiomarques "Cassio Marques"),
 [@dcreq](http://twitter.com/dcreq "Diego Carrion") e mais um monte de
 gente! ), foi legal para bater um papo com os conhecidos. :D
 
 Só para constar, o Ronaldp Ferraz
-([@rferraz](http://twitter.com/rferraz "Ronaldo Ferraz")) veio falar
+([@rferraz](https://twitter.com/rferraz "Ronaldo Ferraz")) veio falar
 comigo sem crachá e sem cavanhaque, e eu obviamente não conheci, tinha
 que se apresentar formalmente ( ou seja, com cavanhaque! O
-[@tinogomes](http://twitter.com/tinogomes "") já aprendeu! haha ). :P
+[@tinogomes](https://twitter.com/tinogomes "") já aprendeu! haha ). :P
 
 
 #### Ronaldo Ferraz - Criando sua própria linguagem de programação
 
-Palestra muito boa do [@rferraz](http://twitter.com/rferraz "Ronaldo Ferraz")! :D
+Palestra muito boa do [@rferraz](https://twitter.com/rferraz "Ronaldo Ferraz")! :D
 
 O assunto foi bem denso, mas bem interessante, ele mostrou alguns
 conceitos e informações interessantes sobre como criar e brincar com a
@@ -153,9 +153,9 @@ foram necessárias.
 #### Coffee-break
 
 Agora sim um coffee break que deu um tempinho para conversar com uma
-outra galerinha como o [@rferraz](http://twitter.com/rferraz "Ronaldo
-Ferraz"), a [@narwen](http://twitter.com/narwen "Thais Camilo"), o
-[@fabiokung](http://twitter.com/fabiokung "Fabio Kung") e mais outra
+outra galerinha como o [@rferraz](https://twitter.com/rferraz "Ronaldo
+Ferraz"), a [@narwen](https://twitter.com/narwen "Thais Camilo"), o
+[@fabiokung](https://twitter.com/fabiokung "Fabio Kung") e mais outra
 galera.
 
 #### Ricardo Almeida - Buscas poderosas com Solr

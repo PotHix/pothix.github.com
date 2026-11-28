@@ -18,7 +18,7 @@ impressões sobre o mesmo!
 
 O curso realmente foi muito bom e me ensinou muita coisa! Eu já tinha
 feito o curso no ano retrasado, mas não cheguei a terminar, por que o
-[professor da época](http://www.ime.usp.br/~rbrito/ "Rogério Brito")
+[professor da época](https://web.archive.org/web/20090201045235/http://www.ime.usp.br:80/~rbrito/ "Rogério Brito")
 era muito foda e assumia que todos os alunos já sabiam do que ele
 estava falando, e para mim não significava tanto assim, portanto
 chegou um momento que eu simplesmente já não estava entendendo mais
@@ -35,7 +35,7 @@ contar que ainda reencontrei outras pessoas que fizeram o curso junto
 comigo em 2006, e que resolveram aparecer agora. :D
 
 Esse ano tivemos um professor muito gente fina chamado
-[Wanderley Guimarães](http://www.ime.usp.br/~wander/ "Página do Wander") que
+[Wanderley Guimarães](https://web.archive.org/web/20100523113355/http://www.ime.usp.br:80/~wander/ "Página do Wander") que
 explicou a matéria muito bem durante todo o curso, ensinando até
 coisas que não faziam parte do curso para quem não entendia o
 suficiente, e indo além do que o curso previa para quem sabia muito
