@@ -147,7 +147,7 @@ this matter I have
 [this script](https://github.com/PotHix/pothix-dotfiles/blob/master/modules/so/archlinux/packages/gondor/dist/.config/packages). It executes many commands to install all packages I need.
 
 I run
-[this script](https://github.com/PotHix/pothix-dotfiles/blob/master/modules/terminal/shell/dist/bin/update-and)
+[this script](https://github.com/PotHix/pothix-dotfiles/blob/master/modules/terminal/shell/dist/.local/bin/update-and)
 every time I decide to reboot my computer. So, instead of running `systemctl reboot` I
 run `update-and reboot` and it reboots with the new packages installed.
 

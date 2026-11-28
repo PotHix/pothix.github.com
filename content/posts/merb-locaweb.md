@@ -22,7 +22,7 @@ Lets get started! :D
 
 First open the
 
-[Domain Manager](http://painel.locaweb.com.br/painel_controle/gerenciador_dominios.asp "Gerenciador de domínios")
+Domain Manager
 (gerenciador de domínios) on Locaweb Panel (painel da Locaweb) and
 configure the pointer of your main site to other directory on
 public_html of your account (this directory don't need to exist).

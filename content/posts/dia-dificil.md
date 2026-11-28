@@ -68,9 +68,8 @@ Essa confusão toda (principalmente a enchente) me deixa muito mal
 humorado, e o pior de tudo é saber que não posso fazer nada a
 respeito.
 
-O que tentei fazer foi mandar um
-[e-mail](http://www.diadema.sp.gov.br/apache2-default/index.php?option=com_content&amp;view=article&amp;id=24&amp;Itemid=29 "Página com os contatos da prefeitura")
-para a prefeitura de Diadema perguntando se eles ao menos podem "fazer
+O que tentei fazer foi mandar um e-mail para a prefeitura de Diadema 
+perguntando se eles ao menos podem "fazer
 o favor" de mandar algo/alguem para limpar a rua após as enchentes até
 que o projeto que supostamente resolverá os nossos problemas com as
 enchentes esteja terminado.

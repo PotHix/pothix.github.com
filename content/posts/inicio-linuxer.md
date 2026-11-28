@@ -22,7 +22,7 @@ fanático por jogos de computador, o que me fez continuar no Windows
 por um tempo.
 
 No meio de 2005 eu comecei a utilizar a minha primeira distro de Linux,
-que foi o [Kurumin](http://www.gdhpress.com.br/kurumin/ "Kurumin")!
+que foi o [Kurumin](https://pt.wikipedia.org/wiki/Kurumin)!
 
 Ele seguia o mesmo caminho que o [Ubuntu](http://www.ubuntu.com)
 segue hoje, que é facilitar o Linux para o usuário
@@ -104,8 +104,7 @@ pude voltar a brincar com o Slackware novamente, mesmo trabalhando com
 tecnologia Microsoft, sempre que eu podia brincar com meu Linux eu
 brincava, e deixava o Windows para trabalhar e para video game.
 
-Em 2008 eu iniciei meu curso de
-[Sistemas de informação na Fundação Santo André](http://www.fsa.br/conteudo/index.asp?c=2&amp;s=13&amp;ss=185),
+Em 2008 eu iniciei meu curso de Sistemas de informação na Fundação Santo André
 e nos primeiros dias me vem uma pequena decepção que eu não
 esperava...As minhas aulas de programação são em VB.net novamente,
 portanto eu não tenho como fugir do windows por mais 1 ano...E o pior

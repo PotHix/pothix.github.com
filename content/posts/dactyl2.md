@@ -92,7 +92,7 @@ events received by the X server on Linux.
 ![Testing the microcontroller with a tweezer](/images/posts/dactyl2/testing-tweezer.jpg)
 
 I [used the matrix pins described on laplace's
-firmware](https://github.com/qmk/qmk_firmware/blob/master/keyboards/keebio/laplace/config.h#L34)
+firmware](https://github.com/qmk/qmk_firmware/blob/b2ee290c9f506e42dd9c4577c8147646c405aeb0/keyboards/keebio/laplace/config.h#L34)
 and started shorting. I was able to find ESC and DELETE, so I considered it as
 a working hardware. 🎉
 

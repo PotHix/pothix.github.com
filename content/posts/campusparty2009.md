@@ -78,7 +78,7 @@ aqui por diversão), quando voltei ja era 16:00, e ainda consegui
 assistir a apresentação sobre Podcasts com
 [Maestro Billy](http://www.maestrobilly.com/podcast/ "Maestro Billy"),
 [Mellancia](https://web.archive.org/web/20090122082822/http://mellancia.com.br:80/site_2007/ "Mellancia"),
-[Jovem Nerd, Azaghal](http://www.nerdcast.com.br ""),
+[Jovem Nerd, Azaghal](https://jovemnerd.com.br/podcasts/nerdcast ""),
 [Dani Brau e Guilherme Felliti](https://web.archive.org/web/20090122082611/http://idgnow.uol.com.br:80/podcast/ "Now café e Podcast IDGNOW"),
 que por sinal foi bem interessante! No final ainda consegui tirar uma
 [foto com o Alottoni](https://photos.app.goo.gl/UC5WZLAfn3eVC4u99 "Foto com o Jovem Nerd")

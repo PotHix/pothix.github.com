@@ -42,15 +42,14 @@ Combat 2, Fighting force, Syphon Filter, Monster Rancher 2, Spider
 Man, Street Fighter Ex Plus, Metal Gear Solid, Soul Edge, Bload Roar e
 mais vários jogos legais.
 
-Vendi meu Playstation, e aproveitei para comprar um [GameBoy
-Color](http://images.techtree.com/ttimages/story/75827_gbc.jpg "")
+Vendi meu Playstation, e aproveitei para comprar um GameBoy
+Color
 (sim...Foi na época do Pokémon)
 
 Um adendo na minha vida de Gamer! Eu sempre participava dos encontros
 do [canal3](https://web.archive.org/web/20090131031351/http://classicgaming.com.br:80/canal3/) com meu primo
 [Marcelo Nietto](https://web.archive.org/web/20081218210739/http://www.nietto.cjb.net:80/ "Marcelo Nietto") e era sempre
-[muito legal](http://www.classicgaming.com.br/Images/Canal3/Eventos/18o_Encontro/encontro18_12.jpg "Jogando!")
-ver vídeo games antigos (e de vez em quando até uns OFF-TOPICs com vídeo games novos!),
+muito legal ver vídeo games antigos (e de vez em quando até uns OFF-TOPICs com vídeo games novos!),
 jogar o bom, velho e divertido campeonato de War Lords!
 
 Felizmente nessa época eu comecei a trabalhar, não oficialmente mas já

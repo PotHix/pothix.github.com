@@ -40,7 +40,7 @@ keyboards, so I decided to give it a try.
 I had to buy the following pieces to be able to do it:
 
 + 1 x [DSA Keycaps](https://www.amazon.com/gp/product/B07S18VCDN/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1): $23.50
-+ 5 x [Cherry MX Clear Keyswitch (10 pack)](https://www.amazon.com/gp/product/B01N45BWC3/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1): $50
++ 5 x Cherry MX Clear Keyswitch (10 pack): $50
 + 1 x [Iris Keyboard - Case/Plates](https://keeb.io/products/iris-keyboard-case-plates?variant=7472218210334): $27.99
 + 1 x [Iris Keyboard - PCBs for Split Ergonomic Keyboard](https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard?variant=29480467267678): $59.99
 + 1 x [TRRS Cable - Black Coiled](https://keeb.io/account/orders/25478d0d3478d5aa26c647de49310efd): $7.98

@@ -30,7 +30,7 @@ marginheight="0" scrolling="no"></iframe>
 Queria agradecer ao [Kesiev](http://kesiev.com) pelas dicas sobre o
 que falar do Akihabara e para os amigos da
 [Plaev](https://web.archive.org/web/20120110210407/http://plaevteam.com:80/) pelas fotos para o slide do
-[Rise of theTitans](http://plaevteam.com/rott).
+[Rise of theTitans](https://pothix.com/RECONQUEST/).
 
 Um amigo que estava assistindo a palestra fez o favor de gravar para mim:
 

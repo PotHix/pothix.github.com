@@ -23,8 +23,7 @@ that corrected all my grammar errors and typos.
 
 I'm posting below all i have about the presentation, slides from
 [Slideshare](http://www.slideshare.net/PotHix/what-is-and-how-does-work-rubylearningorg-1257258 "Presentation at Slideshare")
-and a translation pasted here, but you can find the
-[translation at Google Docs](http://docs.google.com/Doc?id=dgd96k6n_45fkh4q5g9 "Translated Speach at Google Docs") too. **Enjoy!** :D
+and a translation pasted here. **Enjoy!** :D
 
 <iframe loading="lazy" src="//www.slideshare.net/slideshow/embed_code/key/ftgGS74G9EZF6F" width="425" height="355" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen></iframe>
 

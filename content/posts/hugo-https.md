@@ -99,8 +99,8 @@ Some advantages of Hugo:
 I was missing the HTTPS feature, but it was not possible to use it when using
 Github-pages, at least not for custom domains.
 
-After reading [this post (pt-BR)](https://www.sergioaugrod.com.br/offtopic/2017/05/14/migrando-do-ghost-para-o-github-pages.html)
-I found that it would be possible to use HTTPS, even in Github-pages, and **for free**.
+After reading a post in pt-BR by Sergio Augrod, I found that it would be
+possible to use HTTPS, even in Github-pages, and **for free**.
 
 The solution: [Cloudflare](https://www.cloudflare.com)!
 

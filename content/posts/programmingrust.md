@@ -9,7 +9,7 @@ tags = [
     "books",
 ]
 +++
-Book: [Programming Rust: Fast, Safe Systems Development](https://www.goodreads.com/review/25550614). Rating: ⭐️⭐️⭐️⭐️⭐️.
+Book: [Programming Rust: Fast, Safe Systems Development](https://www.goodreads.com/book/show/25550614). Rating: ⭐️⭐️⭐️⭐️⭐️.
 
 This is a great book for sure. I started reading it in 2017 but never find the
 time to read it. Now, thanks to having two babies at home, I have enough time to

@@ -51,13 +51,13 @@ interviews. I like their approach to content and had the [chance to participate
 as a guest more than once](/media). I really recommend the show.
 
 ### Mauro Halfeld — CBN
-**Category:** Money — **URL:** <https://cbn.globoradio.globo.com/servicos/podcast/PODCAST.htm?podcast=87/cbn-dinheiro&ctarget=cbn-dinheiro-mauro-halfeld>
+**Category:** Money — **URL:** <https://www.imdb.com/pt/title/tt16073818/>
 
 Investment tips, daily brazilian economics and portfolio evaluation. It's very
 conservative, but I like it anyway.
 
 ### Carlos Alberto Sarderberg — CBN
-**Category:** Money — **URL:** <https://cbn.globoradio.globo.com/servicos/podcast/PODCAST.htm?podcast=73/linha-aberta&ctarget=linha-aberta-carlos-alberto-sardenberg>
+**Category:** Money — **URL:** <https://cbn.globo.com/podcasts/carlos-alberto-sardenberg-linha-aberta/>
 
 Daily economics in Brazil. It's very short and brings the current economics
 news. It works well for me and I can easily listen to it 3x faster.
@@ -73,7 +73,7 @@ Politics is always a two-edged sword for me. Sometimes I agree with him, but not
 always.
 
 ### Nerdcast
-**Category:** Misc — **URL:** <https://nerdcast.com.b>
+**Category:** Misc — **URL:** <https://jovemnerd.com.br/podcasts/nerdcast>
 
 It was the first podcast I listened to and their quality is amazing. I'm not
 listening to all episodes anymore, but they sometimes have great content. I

@@ -39,7 +39,7 @@ compor a equipe, alguns descartei logo de cara por que sabia que ia
 ficar arrumando desculpinha para não participar, ou não teria peito o
 suficiente para aguentar a competição, então nem chamei, outros sabia
 que infelizmente não poderiam participar por motivo de força maior
-(fez falta hein [Rafael Masoni](http://rafaelmasoni.com/ "Rafael Masoni Website"))
+(fez falta hein [Rafael Masoni](https://rmasoni.com/ "Rafael Masoni Website"))
 , e teve ainda os últimos que eu achei que participariam e
 fui chamar mas me decepcionaram...
 
@@ -171,7 +171,6 @@ que foi um contest de 48 horas...hehe):
 [![Imagem com várias pequenas caixas coloridas e uma garra indo em direção a elas](/images/posts/gamejam_robotz_warehouse_gameplay.jpg "Gameplay robotz warehouse")](/images/posts/gamejam_robotz_warehouse_gameplay.jpg "")
 
 [Código fonte](https://github.com/PotHix/RobotzWarehouse/tree/master "Página principal do jogo no GitHub")
-[Download do pacote](http://www.itaucultural.org.br/gameplay/games/robotzwarehouse.zip "Arquivo para download")
 
 * executáveis no diretório `bin`
 

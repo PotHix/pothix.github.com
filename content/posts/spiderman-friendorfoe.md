@@ -13,7 +13,7 @@ tags = ["games"]
 +++
 Aqui estou eu com mais um GameReview de um jogo que eu tenho jogado
 ultimamente no PSP e finalmente no sábado as 02:15
-[eu consegui terminar](http://pothix.com/blog/wp-content/uploads/2009/07/moto_0690.jpg "Tela de créditos do Jogo"),
+eu consegui terminar
 o Spiderman - Friend or foe!
 
 Como quem já me conhece sabe, eu sou um fã de homem aranha! Não aquele
@@ -29,8 +29,7 @@ Agora vamos ao game:
 
 A história do jogo é bem legal e foi uma das coisas que mais me
 motivou a jogar. Você é convocado por ninguém mais ninguém menos que
-Nick Fury ( da S.H.I.E.L.D,
-[veja ele no menu do jogo](http://pothix.com/blog/wp-content/uploads/2009/07/moto_0692.jpg "Nick Fury no menu do SpiderMan - Friend or Foe"))
+Nick Fury (da S.H.I.E.L.D.)
 para descobrir e eliminar uma espécie alienígena de simbionte parecido
 com o que é o Venom. Até aí tudo bem, pois seria apenas mais um enredo
 do Aranha com simbiotes, mas o mais legal disso é que os simbiotes se
