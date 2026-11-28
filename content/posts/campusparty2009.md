@@ -22,7 +22,7 @@ Segue um pequeno resumo do que pude ver por lá:
 
 Cheguei no evento mais ou menos as 15:00 e consegui entrar
 rapidinho... Já armei a minha barraca
-([vide fotos](http://picasaweb.google.com/Willian.molinari/20090119Cparty?feat=directlink "Fotos do dia na Campus Party"))
+([vide fotos](https://photos.app.goo.gl/stjZUkuzpB6bq2ZZ8 "Fotos do dia na Campus Party"))
 e deixei algumas coisas por lá para não ficar carregando, e fui
 conectar na internet que ainda estava bem precária que só funcionava
 em algumas mesas. Fiquei pouco tempo acessando a internet, pois tive
@@ -39,9 +39,9 @@ que supostamente começariam 1:00, mas não vi nada de diferente e
 continuei na minha mesa até umas 2:30 mais ou menos quando resolvi me
 recolher para a minha barraca e dormir.
 
-[![Foto de várias barracas azuis da campus party montadas](/images/posts/campus_party_barracas.jpg "Barracas da campus party")](http://picasaweb.google.com/Willian.molinari/20090119Cparty?feat=directlink "")
+[![Foto de várias barracas azuis da campus party montadas](/images/posts/campus_party_barracas.jpg "Barracas da campus party")](https://photos.app.goo.gl/stjZUkuzpB6bq2ZZ8 "")
 
-*[Veja aqui as fotos do dia](http://picasaweb.google.com/Willian.molinari/20090119Cparty?feat=directlink "Fotos do primeiro dia")*
+*[Veja aqui as fotos do dia](https://photos.app.goo.gl/stjZUkuzpB6bq2ZZ8 "Fotos do primeiro dia")*
 
 ### Terça-feira dia 20/01/2009
 
@@ -81,12 +81,12 @@ assistir a apresentação sobre Podcasts com
 [Jovem Nerd, Azaghal](http://www.nerdcast.com.br ""),
 [Dani Brau e Guilherme Felliti](https://web.archive.org/web/20090122082611/http://idgnow.uol.com.br:80/podcast/ "Now café e Podcast IDGNOW"),
 que por sinal foi bem interessante! No final ainda consegui tirar uma
-[foto com o Alottoni](http://picasaweb.google.com/lh/photo/izJmVmftCJw3tdBZqLkrKw?feat=directlink "Foto com o Jovem Nerd")
-e [uma com o Azaghal](http://picasaweb.google.com/lh/photo/eLcO0OybfKq1v_C6EEGo3w?feat=directlink "Foto com o Azaghal")
+[foto com o Alottoni](https://photos.app.goo.gl/UC5WZLAfn3eVC4u99 "Foto com o Jovem Nerd")
+e [uma com o Azaghal](https://photos.app.goo.gl/UC5WZLAfn3eVC4u99 "Foto com o Azaghal")
 ( e nessas fotos estou comprovando que não sei sorrir. :))
 
 Ahhh! Outra coisa legal que consegui foi além de conhecer o Karlisson,
-ainda consegui [tirar uma foto](http://picasaweb.google.com/lh/photo/bSUO6-VY709-pVsCG9qPBA?feat=directlink "Foto com o Karlisson")
+ainda consegui [tirar uma foto](https://photos.app.goo.gl/UC5WZLAfn3eVC4u99 "Foto com o Karlisson")
 com a celebridade criadora do [nerdson.](http://www.nerdson.com "Nerdson")
 
 Encontrei tambem meio que de passagem a
@@ -101,9 +101,9 @@ ter palestras de desenvolvimento de games a semana toda! (uhuuu) e a
 notícia ruim é que cai no horário do curso de verão (duuuhhh),
 portanto não vou conseguir assistir nenhuma.
 
-[![Foto com o Fabio Akita palestrando sobre Rails](/images/posts/campus_party_rails.jpg "Fabio Akita")](http://picasaweb.google.com/Willian.molinari/20090120Cparty?feat=directlink "")
+[![Foto com o Fabio Akita palestrando sobre Rails](/images/posts/campus_party_rails.jpg "Fabio Akita")](https://photos.app.goo.gl/UC5WZLAfn3eVC4u99 "")
 
-*[Veja aqui as fotos do dia](http://picasaweb.google.com/Willian.molinari/20090120Cparty?feat=directlink "Fotos do segundo dia")*
+*[Veja aqui as fotos do dia](https://photos.app.goo.gl/UC5WZLAfn3eVC4u99 "Fotos do segundo dia")*
 
 ### Quarta-feira dia 21/01/2009
 
@@ -129,7 +129,7 @@ pouco (já fiz um curso de Python ministrado por ele na Impacta).
 Assisti a ótima palestra do Manoel Lemos do
 [Blogblogs](http://blogblogs.com.br/ "BlogBlogs"), que falou sobre a
 infra-estrutura do blogblogs e do Brasigo (
-[vide fotos](http://picasaweb.google.com/Willian.molinari/20090121Cparty?feat=directlink "Link das fotos")),
+[vide fotos](https://photos.app.goo.gl/PaXAMQETa4JHZsGN7 "Link das fotos")),
 que foi crescendo aos poucos, assim mostrando um
 case de sucesso que começou simples e aos poucos foi crescendo com
 inteligencia. Na minha opinião essa palestra é ótima para
@@ -147,7 +147,7 @@ foram apresentados vários vídeos legais.
 
 O mais legal do dia foi ter cumprimentado e tirado
 
-[uma foto com nada mais nada menos que John "Maddog" Hall](http://picasaweb.google.com/lh/photo/bwqkuJOFim3eswuZFNUnPw?feat=directlink)!!
+[uma foto com nada mais nada menos que John "Maddog" Hall](https://photos.app.goo.gl/PaXAMQETa4JHZsGN7)!!
 Sim, ele mesmo, o  do software livre e diretor executivo da Linux International!
 
 Finalmente hoje encontrei a [Bruna Griebeler](http://griebeler.com/ "Griebeler")
@@ -163,9 +163,9 @@ fiquei até as 3 da manhã trabalhando nisso, e só não fiquei mais por
 que estava muuuuiiitooo frio, portanto preferi ir para a minha barraca
 quentinha. :P
 
-[![Foto das mesas com e pessoal sentado usando os computadores](/images/posts/campus_party_day3.jpg "Campus party")](http://picasaweb.google.com/Willian.molinari/20090121Cparty?feat=directlink "")
+[![Foto das mesas com e pessoal sentado usando os computadores](/images/posts/campus_party_day3.jpg "Campus party")](https://photos.app.goo.gl/PaXAMQETa4JHZsGN7 "")
 
-*[Veja aqui as fotos do dia ](http://picasaweb.google.com/Willian.molinari/20090121Cparty?feat=directlink "Fotos do terceiro dia")*
+*[Veja aqui as fotos do dia ](https://photos.app.goo.gl/PaXAMQETa4JHZsGN7 "Fotos do terceiro dia")*
 
 ### Quinta-feira dia 22/01/2009
 
@@ -177,7 +177,7 @@ o poder de desaparecer... hahha ), o
 [Marcelo Castellani](https://web.archive.org/web/20090213004156/http://guru-sp.com:80/index.php/Usu%C3%A1rio:Admin "Marcelo Castellani")
 do [guru-sp](https://web.archive.org/web/20090203161925/http://www.guru-sp.org:80/ "Guru-SP") apareceu por
 aqui também, o que rendeu a
-[única foto do dia com uma qualidade horrível](http://picasaweb.google.com/Willian.molinari/20090122Cparty?feat=directlink "Castellani ali na direita").
+[única foto do dia com uma qualidade horrível](https://photos.app.goo.gl/5bWoXxpLVjbeCpsp6 "Castellani ali na direita").
 
 Conversando com o Rinaldi eu consegui pegar a minha camiseta do
 [Mozilla Firefox](http://getfirefox.com/ "Mozilla Firefox Browser") (
@@ -191,9 +191,9 @@ Depois de resolver mais problemas volto ao campus party para escrever
 no blog até as 5 da manhã, estudar C para a USP (por que tenho prova
 na segunda feira) e baixar trecos legais! :)
 
-[![Foto escura de algumas pessoas mexendo no computador](/images/posts/campus_party_day4.jpg "Castellani ali na direita. Qualidade bem ruim da foto")](http://picasaweb.google.com/Willian.molinari/20090122Cparty?feat=directlink "")
+[![Foto escura de algumas pessoas mexendo no computador](/images/posts/campus_party_day4.jpg "Castellani ali na direita. Qualidade bem ruim da foto")](https://photos.app.goo.gl/5bWoXxpLVjbeCpsp6 "")
 
-*[Veja aqui as fotos do dia ](http://picasaweb.google.com/Willian.molinari/20090122Cparty?feat=directlink "Fotos do quarto dia")*
+*[Veja aqui as fotos do dia ](https://photos.app.goo.gl/5bWoXxpLVjbeCpsp6 "Fotos do quarto dia")*
 
 ### Sexta-feira dia 23/01/2009
 
@@ -215,9 +215,9 @@ galera e conhecer o Guanabara pessoalmente. :)
 No fim das contas ainda fiquei pouco tempo por aqui (das 19:00 as
 22:00), mas valeu a pena!
 
-[![PotHix e gustavo guanabara](/images/posts/campus_party_guanabara.jpg "PotHix e Gustavo Guanabara")](http://picasaweb.google.com/Willian.molinari/20090123Cparty?feat=directlink "")
+[![PotHix e gustavo guanabara](/images/posts/campus_party_guanabara.jpg "PotHix e Gustavo Guanabara")](https://photos.app.goo.gl/ZH12kFs25AjdUW3p6 "")
 
-*[Veja aqui as fotos do dia ](http://picasaweb.google.com/Willian.molinari/20090123Cparty?feat=directlink "Fotos do quinto dia")*
+*[Veja aqui as fotos do dia ](https://photos.app.goo.gl/ZH12kFs25AjdUW3p6 "Fotos do quinto dia")*
 
 ### **Sábado  dia 24/01/2009**
 
@@ -257,7 +257,7 @@ ficar lá papeando e se divertindo com o Pessoal da
 Hermano Silva e [Mario Rinaldi](http://rinaldi-rinaldi.info/),
 o [Karlisson](http://nerdson.com "Nerdson não vai a escola")
 e o [InFog](https://web.archive.org/web/20090123092313/http://infog.casoft.info:80/? "InFog")
-([vejam nas fotos](http://picasaweb.google.com/Willian.molinari/20090124Cparty?feat=directlink "Fotos")).
+([vejam nas fotos](https://photos.app.goo.gl/ihiCrLoDjfeKrw2D6 "Fotos")).
 
 Teve uma coisa que precisa ser comentada! Teve dois caras correndo
 pela Campus Party nesse dia, um vestido de PacMan e o outro vestido de
@@ -266,9 +266,9 @@ por que foi muito criativo, pena que não tenho as fotos.
 
 Desmontei minha barraca e saí de lá as 6 da manhã mais ou menos. ;)
 
-[![Akita, Castellani e PotHix](/images/posts/campus_party_gurusp.jpg "Akita, Castellani e PotHix")](http://picasaweb.google.com/Willian.molinari/20090124Cparty?feat=directlink "")
+[![Akita, Castellani e PotHix](/images/posts/campus_party_gurusp.jpg "Akita, Castellani e PotHix")](https://photos.app.goo.gl/ihiCrLoDjfeKrw2D6 "")
 
-*[Veja aqui as fotos do dia ](http://picasaweb.google.com/Willian.molinari/20090124Cparty?feat=directlink "Fotos do ultimo dia")*
+*[Veja aqui as fotos do dia ](https://photos.app.goo.gl/ihiCrLoDjfeKrw2D6 "Fotos do ultimo dia")*
 
 ### Considerações finais
 

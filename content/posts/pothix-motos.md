@@ -45,7 +45,7 @@ estava pensando em trocar após um ano para uma outra moto um pouco
 maior.
 
 Veja no meu album do Picasa as
-[fotos da trudinha](http://picasaweb.google.com/Willian.molinari/20100422Moto?feat=directlink).
+[fotos da trudinha](https://photos.app.goo.gl/Lh883MsjASXUeTLy5).
 
 Dois anos se passaram e a Intruder me ajudou bastante, sempre me
 levando para o meu destino com rapidez e me dando pouco custo de
@@ -67,7 +67,7 @@ mais :)
 Depois de muita cotação eu comprei uma Dragstar 650 com apenas 9000km
 rodados, e totalmente original.
 
-As [fotos do monstro também estão no Picasa](http://picasaweb.google.com/Willian.molinari/Monstro?feat=directlink).
+As [fotos do monstro também estão no Picasa](https://photos.app.goo.gl/fDpQDNReQVKB92k4A).
 
 A sensação de pilotar essa moto é completamente diferente da Intruder,
 inclusive o sentimento, não gosto de pilotar ela na correria do dia a

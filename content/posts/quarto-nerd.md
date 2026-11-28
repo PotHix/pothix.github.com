@@ -23,8 +23,8 @@ legais, encaixotei várias coisas que eu quase nunca vou usar, e joguei
 até achando 2 adesivos legais (um do Quake III e outro do Unreal
 Tournament GotY) que eu tinha para colar no
 
-[meu capacete](http://picasaweb.google.com/lh/photo/a-tiDhsHv5pIkSce68oH7w?feat=directlink "Adesivo do Unreal Tournament")
-e na [minha moto](http://picasaweb.google.com/lh/photo/tif9whzrOfu3PdnDx-DRfg?feat=directlink "Adesivo do Quake III"). :)
+[meu capacete](https://photos.app.goo.gl/guQyRA22EK5oB8Sw6 "Adesivo do Unreal Tournament")
+e na [minha moto](https://photos.app.goo.gl/guQyRA22EK5oB8Sw6 "Adesivo do Quake III"). :)
 
 No fim das contas finalmente consegui deixar o meu quarto como eu
 queria:

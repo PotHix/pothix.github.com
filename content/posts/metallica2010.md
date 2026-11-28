@@ -80,7 +80,7 @@ ainda! :D
 
 Se quiser ver as poucas fotos que eu tirei (4 ou 5 sem graça nenhuma,
 só pela muvuca mesmo) veja [no meu
-picasa](http://picasaweb.google.com/Willian.molinari/20090130Metallica?feat=directlink).
+picasa](https://photos.app.goo.gl/tQzevAN9J61hkPm29).
 
 #### Organização e Saída ####
 

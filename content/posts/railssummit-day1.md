@@ -197,7 +197,7 @@ para o [Silvestre Mergulhao](http://mergulhao.info/ "") e o
 que postaram muita coisa interessante.
 
 Para quem quiser ver fotos eu coloquei todas as minhas no
-[meu Picasa](http://picasaweb.google.com/Willian.molinari/RailsSummit "").
+[meu Picasa](https://photos.app.goo.gl/W6zknweokm33fsLm9 "").
 
 
 

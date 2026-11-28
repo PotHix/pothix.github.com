@@ -105,11 +105,10 @@ Adivinha no que deu? Sim! menos de 1 mês depois estou eu com o meu
 PSP! Demorei um pouco para começar a jogar no bichinho, mas aos poucos
 eu estou vontando a me tornar um gamer hardcore!
 
-Inclusive criei junto com os meus primos ( os velhos amigos de games ) o
-[NerdNightGames](http://picasaweb.google.com/Willian.molinari/20081130NerdNightGames2#),
+Inclusive criei junto com os meus primos (os velhos amigos de games) o
+[NerdNightGames](https://photos.app.goo.gl/rjBJNvUe7VubBV4G6),
 que é um evento interno na casa do
-[meu primo](http://picasaweb.google.com/lh/photo/7IvEn9jLkK4AnS5zeMlhFw "LeoStorm")
-onde passamos uma madrugada (geralmente de sábado para
+meu primo onde passamos uma madrugada (geralmente de sábado para
 domingo) só jogando em rede, tanto de PSPs como de computadores!
 
 Então hoje mantenho Dreamcast guardadinho e meu PSP sempre com jogos

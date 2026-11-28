@@ -14,7 +14,7 @@ tags = ["android","games","motorcycles"]
 [![Foto do full throtle rodando no meu notebook toshiba](/images/posts/full_throtle_pothix.jpg "Full throtle rodando no meu toshiba")](/images/posts/full_throtle_pothix.jpg "")
 
 Logo depois que eu comprei a minha
-[Dragstar 650](https://picasaweb.google.com/lh/photo/HIT3xHsxwbk29ZWpW4x0wA?feat=directlink),
+[Dragstar 650](https://photos.app.goo.gl/fDpQDNReQVKB92k4A),
 me deu uma grande vontade de voltar a jogar full throttle (por que será, né?), e
 eu comecei a procurar uma forma de fazer isso.
 

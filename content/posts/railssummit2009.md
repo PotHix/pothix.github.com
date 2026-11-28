@@ -257,7 +257,7 @@ picasaweb].
 [Akita]: <http://akitaonrails.com>
 [Rafael Rosa]: <http://rafaelrosafu.com/> "Rafael Rosa Fu"
 [Thiago Scalone]: <https://twitter.com/scalone> "Thiago Scalone"
-[o album no meu picasaweb]: <http://picasaweb.google.com/Willian.molinari/20091013RailsSummit?feat=directlink> "Album do Rails Summit no Picasa"
+[o album no meu picasaweb]: <https://photos.app.goo.gl/ZXPnuoecF6w22bmW9> "Album do Rails Summit no Picasa"
 [Tapajós]: <https://web.archive.org/web/20090803061534/http://www.improveit.com.br:80/empresa/tapajos> "Tapajós na improve-it"
 [Bruno Miranda]: <https://twitter.com/brupm> "Twitter do Bruno Miranda"
 [Jason Seifer]: <http://jasonseifer.com/> "Jason Seifer"

@@ -70,7 +70,7 @@ de encontrar sempre é legal reunir toda a galera e foi mais um
 encontro :), e ainda tem mais um monte de gente que encontrei por lá,
 e isso fora as pessoas que conheci! Enfim...Networking #FTW! :).
 
-[Minhas fotos do evento](http://picasaweb.google.com/Willian.molinari/20101026Rubyconf?feat=directlink)
+[Minhas fotos do evento](https://photos.app.goo.gl/2vw5YGRrWFRpXCaG7)
 
 #### Android Dev Lab
 
@@ -84,7 +84,7 @@ ganhar uma camiseta bonitinha do Android :P
 
 **Resumo**: Foi legal mas eu esperava mais.
 
-[Minhas fotos do evento](http://picasaweb.google.com/Willian.molinari/20101028AndroidDevLab?feat=directlink)
+[Minhas fotos do evento](https://photos.app.goo.gl/cEyytRushNMkLyWP6)
 
 
 #### Google Developers Day
@@ -116,7 +116,7 @@ de trabalhar, e meu amigo [Bruno
 Assis](https://www.twitter.com/brunoassis) que sempre marcamos de
 conversar e nunca nos encontramos :P.
 
-[Minhas fotos do evento](http://picasaweb.google.com/Willian.molinari/20101029GoogleDevelopersDay2010?feat=directlink)
+[Minhas fotos do evento](https://photos.app.goo.gl/gcm9w84B12PRQheo7)
 
 #### Resumo
 

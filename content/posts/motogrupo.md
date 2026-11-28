@@ -68,7 +68,7 @@ até o momento de alinhar novamente para voltar para casa.
 Enfim, o que eu posso dizer é que viajar de moto com um grupo de motociclistas é
 algo muito foda, e esse primeiro passeio com certeza não será o ultimo! :)
 
-[Postei no Picasa algumas fotos do BV](http://picasaweb.google.com/Willian.molinari/20110123BVPeruibeComOsDOGs?feat=directlink)
+[Postei no Picasa algumas fotos do BV](https://photos.app.goo.gl/CEvTVNtThfDuAjrY6)
 
 
 

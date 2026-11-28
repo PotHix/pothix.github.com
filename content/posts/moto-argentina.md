@@ -14,7 +14,7 @@ tags = ["motorcycles"]
 **TL; DR** Fiz uma viagem de moto saindo de São Paulo e indo para Eldorado (Argentina)
 , durou uma semana no total e rodei mais de 3000km, esse é o relato da viagem.
 
-Quem quiser ver todas as fotos que eu tirei durante a viagem, estão no [Picasa](https://picasaweb.google.com/101222028988922245434/ISRACruiseInSouthAmerica?authuser=0&feat=directlink)
+Quem quiser ver todas as fotos que eu tirei durante a viagem, estão no [Picasa](https://photos.app.goo.gl/s7nwfHKA1HVnK4vFA)
 
 Bem, vamos ao relato:
 

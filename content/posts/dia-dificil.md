@@ -21,7 +21,7 @@ prefeitura promete canalizar há mais de 10 anos, e agora parece que
 finalmente o projeto começou a andar, mas enquanto o projeto não é
 concluído de vez a coisa ficou pior que o normal...
 
-No momento ruim eu tirei [algumas fotos](http://picasaweb.google.com/Willian.molinari/20090207Enchente?feat=directlink
+No momento ruim eu tirei [algumas fotos](https://photos.app.goo.gl/iibGbRigM7piMBKR8
 "Fotos da enchente maldita") (o que sempre faço nesses casos) para
 mostrar a situação da coisa...
 

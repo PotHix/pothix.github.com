@@ -34,7 +34,7 @@ outras linguagens ( cofPHPcof ), comentaram sobre escalabilidade e
 outras coisas bem interessantes.
 
 Tudo isso fora o
-[Ninh Bui vestido de Darth Vader](http://picasaweb.google.com/Willian.molinari/RailsSummit#5259262232498871314 ""). :D
+[Ninh Bui vestido de Darth Vader](https://photos.app.goo.gl/W6zknweokm33fsLm9 ""). :D
 
 Após isso tivemos a palestra por vídeo conferência do
 [Charles Nutter](http://blog.headius.com/ "") e do
