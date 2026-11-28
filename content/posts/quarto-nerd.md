@@ -29,10 +29,10 @@ e na [minha moto](http://picasaweb.google.com/lh/photo/tif9whzrOfu3PdnDx-DRfg?fe
 No fim das contas finalmente consegui deixar o meu quarto como eu
 queria:
 
-[![NerdRoom1](/images/posts/quarto_nerd1.jpg "NerdRoom1")](http://picasaweb.google.com/Willian.molinari/QuartoNerd?feat=directlink "")
-[![NerdRoom2](/images/posts/quarto_nerd2.jpg "NerdRoom2")](http://picasaweb.google.com/Willian.molinari/QuartoNerd?feat=directlink "")
+[![NerdRoom1](/images/posts/quarto_nerd1.jpg "NerdRoom1")](https://photos.app.goo.gl/W7u5LZjszF6cnH5q7 "")
+[![NerdRoom2](/images/posts/quarto_nerd2.jpg "NerdRoom2")](https://photos.app.goo.gl/W7u5LZjszF6cnH5q7 "")
 
-[mais fotos aqui](http://picasaweb.google.com/Willian.molinari/QuartoNerd?feat=directlink "NerdRoom")[](http://pothix.com/blog/wp-content/uploads/2008/12/s7301132.jpg "")
+[mais fotos aqui](https://photos.app.goo.gl/W7u5LZjszF6cnH5q7 "NerdRoom")[](http://pothix.com/blog/wp-content/uploads/2008/12/s7301132.jpg "")
 
 Acho que consegue me descrever bastante:
 
