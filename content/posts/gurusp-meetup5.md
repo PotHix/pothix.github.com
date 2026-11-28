@@ -75,7 +75,7 @@ idéia legal para propor para o concurso.
 
 #### Coding Dojo
 
-[![Foto do vinibaggio guiando o código com a galera](/images/posts/5_encontro_guru_vinibaggio.jpg "Vinibaggio guiando o quinto encontro do Guru-sp")](/images/posts/5_encontro_guru_vinibaggiojpg "")
+[![Foto do vinibaggio guiando o código com a galera](/images/posts/5_encontro_guru_vinibaggio.jpg "Vinibaggio guiando o quinto encontro do Guru-sp")](/images/posts/5_encontro_guru_vinibaggio.jpg "")
 
 E finalmente como ultima coisa do dia tivemos o nosso coding dojo, que
 era uma das coisas que eu mais estava esperando nesse econtro! O

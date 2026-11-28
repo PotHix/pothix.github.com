@@ -17,7 +17,7 @@ even for beginners.
 
 ## Organizers
 
-[![All organizers in the corridor of our rented AirBnb place](/images/posts/rustlatam-organizers.jpg "Almost all Rust LATAM organizers")](/images/posts/rustlatam-organizersb.jpg "")
+[![All organizers in the corridor of our rented AirBnb place](/images/posts/rustlatam-organizers.jpg "Almost all Rust LATAM organizers")](/images/posts/rustlatam-organizers.jpg "")
 
 This post does not name people because I don't know how much they
 feel comfortable to be mentioned here, but there's someone that
