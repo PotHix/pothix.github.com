@@ -1,6 +1,6 @@
 {% if paginator is defined and paginator and (paginator.previous or paginator.next) %}
 <nav class="pager">
-    {% if paginator.previous %}<a href="{{ paginator.previous }}" rel="prev">&larr; Newer posts</a>{% endif %}
-    {% if paginator.next %}<a href="{{ paginator.next }}" rel="next">Older posts &rarr;</a>{% endif %}
+    {% if paginator.previous %}<a href="{{ paginator.previous | replace(from=config.base_url, to="") }}" rel="prev">&larr; Newer posts</a>{% endif %}
+    {% if paginator.next %}<a href="{{ paginator.next | replace(from=config.base_url, to="") }}" rel="next">Older posts &rarr;</a>{% endif %}
 </nav>
 {% endif %}

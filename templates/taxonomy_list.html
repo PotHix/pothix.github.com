@@ -3,7 +3,7 @@
 <h1>{{ taxonomy.name | capitalize }}</h1>
 <ul class="list">
     {% for term in terms %}
-    <li><a href="{{ term.permalink }}"><span>{{ term.name }} ({{ term.pages | length }})</span></a></li>
+    <li><a href="{{ term.path }}"><span>{{ term.name }} ({{ term.pages | length }})</span></a></li>
     {% endfor %}
 </ul>
 {% endblock %}

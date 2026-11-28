@@ -11,7 +11,7 @@
 <ul>
   {% for h in items %}
     <li>
-      <a href="{{ h.permalink }}">{{ h.title }}</a>
+      <a href="#{{ h.id }}">{{ h.title }}</a>
       {% if h.children %}
         {{< toc.list items={h.children} />}}
       {% endif %}
