@@ -422,7 +422,7 @@ Agora você deve criar o seu próprio arquivo de configuração dizendo
 o que o monit deve monitorar e quais critérios deve usar.&lt;/p&gt;
 &lt;p&gt;Você pode pegar alguns exemplos de arquivos
 &lt;a rel=&quot;external&quot; title=&quot;Arquivo do pessoal do mongrel&quot; href=&quot;https://web.archive.org/web/20090227032935/http://mongrel.rubyforge.org:80/browser/trunk/examples/monitrc&quot;&gt;como o do pessoal do mongrel&lt;/a&gt;,
-ou até mesmo &lt;a rel=&quot;external&quot; title=&quot;.monitrc exemplo na documentação oficial&quot; href=&quot;http://mmonit.com/monit/documentation/monit.html#how_to_monitor&quot;&gt;da documentação oficial do monit&lt;/a&gt;
+ou até mesmo &lt;a rel=&quot;external&quot; title=&quot;.monitrc exemplo na documentação oficial&quot; href=&quot;https://mmonit.com/monit/documentation/monit.html#CONFIGURATION-EXAMPLES&quot;&gt;da documentação oficial do monit&lt;/a&gt;
 e criar o seu baseado nele. A syntax desse arquivo é de fácil
 entendimento. :)&lt;/p&gt;
 &lt;p&gt;Para e-mails eu utilizei a minha conta do Google Apps com a seguinte configuração:&lt;/p&gt;
@@ -430,7 +430,7 @@ entendimento. :)&lt;/p&gt;
 &lt;p&gt;Com todas as configurações arrumadas o monit já pode ser iniciado:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;monit&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;E agora você já tem vários comandos para utilizar, é só dar uma lida na
-&lt;a rel=&quot;external&quot; title=&quot;Comandos do monit&quot; href=&quot;http://mmonit.com/monit/documentation/monit.html#general_operation&quot;&gt;documentação do monit para ver o que é possível fazer&lt;/a&gt;.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; title=&quot;Comandos do monit&quot; href=&quot;https://mmonit.com/monit/documentation/monit.html#Arguments&quot;&gt;documentação do monit para ver o que é possível fazer&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Espero que seja útil para quem ainda não usa nenhuma ferramente de
 monitoração e gostou do monit. :)&lt;/p&gt;
 </description>
@@ -763,7 +763,7 @@ repositórios e contribuir com códigos! Serão apenas configurações
 básicas, mas que são bem úteis quando você estiver usando o Git
 ativamente!&lt;/p&gt;
 &lt;p&gt;Antes de mais nada precisamos instalar o Git, portanto é só baixar ele
-no &lt;a rel=&quot;external&quot; href=&quot;http://git.or.cz/#download&quot;&gt;repositório oficial&lt;/a&gt; e fazer a
+no &lt;a rel=&quot;external&quot; href=&quot;https://git-scm.com/downloads&quot;&gt;repositório oficial&lt;/a&gt; e fazer a
 instalação referente ao seu sistema operacional.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;No meu Slackware já veio o Git instalado belezinha, portanto foi moleza! No máximo eu atualizei com o SlackPkg.&lt;/li&gt;

@@ -2239,7 +2239,7 @@ links are not 100% functional after some time&lt;/em&gt;&lt;/p&gt;
 file. There&#39;s &lt;strong&gt;a lot&lt;/strong&gt; of good stuff there. Seriously, it seems obvious, but
 it&#39;s not like other projects I tried and gave up quickly, it shows/points to
 everything you need to know.&lt;/p&gt;
-&lt;p&gt;If we refer to &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rust-lang/rust/blob/master/CONTRIBUTING.md#the-build-system&quot;&gt;the build system
+&lt;p&gt;If we refer to &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rust-lang/rust/blob/1d2a314ef5d0337386b7a6f45eaccba5ef898623/CONTRIBUTING.md#the-build-system&quot;&gt;the build system
 section&lt;/a&gt;,
 we will be quickly introduced to the build script (&lt;code&gt;x.py&lt;/code&gt;) and to &lt;a rel=&quot;external&quot; href=&quot;https://rust-lang.github.io/rustc-guide/building/how-to-build-and-run.html&quot;&gt;a complete
 guide about how the compiler
@@ -2324,7 +2324,7 @@ learn those to continue your journey. That was the case for me with macros. 🙂
 &lt;p&gt;After some time, I finally found the place I had to change, and it was simple
 for this particular case I was trying to solve.&lt;/p&gt;
 &lt;h3 id=&quot;creating-the-pull-request&quot;&gt;Creating the pull request&lt;/h3&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://github.com/rust-lang/rust/blob/master/CONTRIBUTING.md#pull-requests&quot;&gt;To create a Pull Request, we can refer to this section in the Rust
+&lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://github.com/rust-lang/rust/blob/1d2a314ef5d0337386b7a6f45eaccba5ef898623/CONTRIBUTING.md#pull-requests&quot;&gt;To create a Pull Request, we can refer to this section in the Rust
 documentation&lt;/a&gt;.
 I used that to create mine and mention Esteban.&lt;/p&gt;
 &lt;p&gt;There are some bots to help the community to take care of managing the PRs, so
