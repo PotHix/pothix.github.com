@@ -2,7 +2,12 @@
     standalone pages are tagged and dated like posts, so every feed (site,
     section and tag) would otherwise carry them. Zola's `last_updated` is
     computed before this filtering, so the date comes from the newest post
-    instead: `pages` arrives sorted newest first. -#}
+    instead: `pages` arrives sorted newest first.
+
+    Feeds carry only the newest posts: readers poll them often and keep the
+    items they already fetched. Zola's own `feed_limit` can't do this, since it
+    cuts before the filtering and places, being newer, would crowd posts out. -#}
+{%- set feed_items = 20 -%}
 {%- set_global newest_post = false -%}
 {%- for page in pages -%}
   {%- if not newest_post and page.relative_path | split(pat="/") | first == "posts" -%}
@@ -29,8 +34,10 @@
       <language>{{ lang }}</language>
       <atom:link href="{{ feed_url | safe }}" rel="self" type="application/rss+xml"/>
       {% if newest_post %}<lastBuildDate>{{ newest_post | date(format="%a, %d %b %Y %H:%M:%S %z") }}</lastBuildDate>{% endif %}
+      {%- set_global emitted = 0 %}
       {%- for page in pages %}
-      {%- if page.relative_path | split(pat="/") | first == "posts" %}
+      {%- if emitted < feed_items and page.relative_path | split(pat="/") | first == "posts" %}
+      {%- set_global emitted = emitted + 1 %}
       <item>
           <title>{{ page.title }}</title>
           <pubDate>{{ page.date | date(format="%a, %d %b %Y %H:%M:%S %z") }}</pubDate>
