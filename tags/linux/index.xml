@@ -711,7 +711,7 @@ I&#39;m just translating some informations that you can find
 &lt;a rel=&quot;external&quot; title=&quot;Merb on Linux Share Host (in portuguese )&quot; href=&quot;https://web.archive.org/web/20081226124231/http://prodblog.locaweb.com.br:80/2008/11/11/suporte-a-merb-10-na-hospedagem-compartilhada-linux/&quot;&gt;here&lt;/a&gt; in portuguese.&lt;/p&gt;
 &lt;p&gt;Lets get started! :D&lt;/p&gt;
 &lt;p&gt;First open the&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; title=&quot;Gerenciador de domínios&quot; href=&quot;http://painel.locaweb.com.br/painel_controle/gerenciador_dominios.asp&quot;&gt;Domain Manager&lt;/a&gt;
+&lt;p&gt;Domain Manager
 (gerenciador de domínios) on Locaweb Panel (painel da Locaweb) and
 configure the pointer of your main site to other directory on
 public_html of your account (this directory don&#39;t need to exist).&lt;/p&gt;
@@ -806,7 +806,7 @@ contato direto com Linux foi em 2004, mas nessa época eu ainda era bem
 fanático por jogos de computador, o que me fez continuar no Windows
 por um tempo.&lt;/p&gt;
 &lt;p&gt;No meio de 2005 eu comecei a utilizar a minha primeira distro de Linux,
-que foi o &lt;a rel=&quot;external&quot; title=&quot;Kurumin&quot; href=&quot;http://www.gdhpress.com.br/kurumin/&quot;&gt;Kurumin&lt;/a&gt;!&lt;/p&gt;
+que foi o &lt;a rel=&quot;external&quot; href=&quot;https://pt.wikipedia.org/wiki/Kurumin&quot;&gt;Kurumin&lt;/a&gt;!&lt;/p&gt;
 &lt;p&gt;Ele seguia o mesmo caminho que o &lt;a rel=&quot;external&quot; href=&quot;http://www.ubuntu.com&quot;&gt;Ubuntu&lt;/a&gt;
 segue hoje, que é facilitar o Linux para o usuário
 doméstico, ele era até bem legal, mas na época eu sofria muito por ter
@@ -875,8 +875,7 @@ conseguisse tempo novamente.&lt;/p&gt;
 pude voltar a brincar com o Slackware novamente, mesmo trabalhando com
 tecnologia Microsoft, sempre que eu podia brincar com meu Linux eu
 brincava, e deixava o Windows para trabalhar e para video game.&lt;/p&gt;
-&lt;p&gt;Em 2008 eu iniciei meu curso de
-&lt;a rel=&quot;external&quot; href=&quot;http://www.fsa.br/conteudo/index.asp?c=2&amp;amp;s=13&amp;amp;ss=185&quot;&gt;Sistemas de informação na Fundação Santo André&lt;/a&gt;,
+&lt;p&gt;Em 2008 eu iniciei meu curso de Sistemas de informação na Fundação Santo André
 e nos primeiros dias me vem uma pequena decepção que eu não
 esperava...As minhas aulas de programação são em VB.net novamente,
 portanto eu não tenho como fugir do windows por mais 1 ano...E o pior

@@ -141,7 +141,7 @@ need your tweezers and the microcontroller connected to the computer.&lt;/p&gt;
 &lt;p&gt;I used &lt;a rel=&quot;external&quot; href=&quot;https://linux.die.net/man/1/xev&quot;&gt;xev&lt;/a&gt; to test. It only receives any
 events received by the X server on Linux.&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;/images/posts/dactyl2/testing-tweezer.jpg&quot; alt=&quot;Testing the microcontroller with a tweezer&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;I &lt;a rel=&quot;external&quot; href=&quot;https://github.com/qmk/qmk_firmware/blob/master/keyboards/keebio/laplace/config.h#L34&quot;&gt;used the matrix pins described on laplace&#39;s
+&lt;p&gt;I &lt;a rel=&quot;external&quot; href=&quot;https://github.com/qmk/qmk_firmware/blob/b2ee290c9f506e42dd9c4577c8147646c405aeb0/keyboards/keebio/laplace/config.h#L34&quot;&gt;used the matrix pins described on laplace&#39;s
 firmware&lt;/a&gt;
 and started shorting. I was able to find ESC and DELETE, so I considered it as
 a working hardware. 🎉&lt;/p&gt;
@@ -252,7 +252,7 @@ keyboards, so I decided to give it a try.&lt;/p&gt;
 &lt;p&gt;I had to buy the following pieces to be able to do it:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://www.amazon.com/gp/product/B07S18VCDN/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&amp;amp;psc=1&quot;&gt;DSA Keycaps&lt;/a&gt;: $23.50&lt;/li&gt;
-&lt;li&gt;5 x &lt;a rel=&quot;external&quot; href=&quot;https://www.amazon.com/gp/product/B01N45BWC3/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&amp;amp;psc=1&quot;&gt;Cherry MX Clear Keyswitch (10 pack)&lt;/a&gt;: $50&lt;/li&gt;
+&lt;li&gt;5 x Cherry MX Clear Keyswitch (10 pack): $50&lt;/li&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://keeb.io/products/iris-keyboard-case-plates?variant=7472218210334&quot;&gt;Iris Keyboard - Case/Plates&lt;/a&gt;: $27.99&lt;/li&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard?variant=29480467267678&quot;&gt;Iris Keyboard - PCBs for Split Ergonomic Keyboard&lt;/a&gt;: $59.99&lt;/li&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://keeb.io/account/orders/25478d0d3478d5aa26c647de49310efd&quot;&gt;TRRS Cable - Black Coiled&lt;/a&gt;: $7.98&lt;/li&gt;

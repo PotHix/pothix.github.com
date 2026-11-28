@@ -1144,8 +1144,7 @@ translating to english. :)&lt;/p&gt;
 that corrected all my grammar errors and typos.&lt;/p&gt;
 &lt;p&gt;I&#39;m posting below all i have about the presentation, slides from
 &lt;a rel=&quot;external&quot; title=&quot;Presentation at Slideshare&quot; href=&quot;http://www.slideshare.net/PotHix/what-is-and-how-does-work-rubylearningorg-1257258&quot;&gt;Slideshare&lt;/a&gt;
-and a translation pasted here, but you can find the
-&lt;a rel=&quot;external&quot; title=&quot;Translated Speach at Google Docs&quot; href=&quot;http://docs.google.com/Doc?id=dgd96k6n_45fkh4q5g9&quot;&gt;translation at Google Docs&lt;/a&gt; too. &lt;strong&gt;Enjoy!&lt;/strong&gt; :D&lt;/p&gt;
+and a translation pasted here. &lt;strong&gt;Enjoy!&lt;/strong&gt; :D&lt;/p&gt;
 &lt;iframe loading=&quot;lazy&quot; src=&quot;//www.slideshare.net/slideshow/embed_code/key/ftgGS74G9EZF6F&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;h3 id=&quot;first-words&quot;&gt;&lt;strong&gt;First Words&lt;/strong&gt;&lt;/h3&gt;
 &lt;p&gt;My name is Willian Molinari as Marcelo said, I participated of 3rd
@@ -1575,7 +1574,7 @@ I&#39;m just translating some informations that you can find
 &lt;a rel=&quot;external&quot; title=&quot;Merb on Linux Share Host (in portuguese )&quot; href=&quot;https://web.archive.org/web/20081226124231/http://prodblog.locaweb.com.br:80/2008/11/11/suporte-a-merb-10-na-hospedagem-compartilhada-linux/&quot;&gt;here&lt;/a&gt; in portuguese.&lt;/p&gt;
 &lt;p&gt;Lets get started! :D&lt;/p&gt;
 &lt;p&gt;First open the&lt;/p&gt;
-&lt;p&gt;&lt;a rel=&quot;external&quot; title=&quot;Gerenciador de domínios&quot; href=&quot;http://painel.locaweb.com.br/painel_controle/gerenciador_dominios.asp&quot;&gt;Domain Manager&lt;/a&gt;
+&lt;p&gt;Domain Manager
 (gerenciador de domínios) on Locaweb Panel (painel da Locaweb) and
 configure the pointer of your main site to other directory on
 public_html of your account (this directory don&#39;t need to exist).&lt;/p&gt;

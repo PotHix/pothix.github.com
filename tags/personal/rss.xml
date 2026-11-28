@@ -411,7 +411,7 @@ spectator and helper with anything related to Rust LATAM than a real organizer.&
 &lt;h2 id=&quot;completed-tasks&quot;&gt;Completed tasks&lt;/h2&gt;
 &lt;p&gt;Every year Todoist releases an astonishing Year in review. Here is mine from
 &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20200803203812/https://todoist.com/review/2017/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJ1QWNKZHhCQyIsInVpZCI6NTA1NDQ0MywieWVhciI6MjAxN30.zJQ9q-v1pyL1HwerqktZyNMLSwC7RxC0CKHUNdkoZQI&quot;&gt;2017&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;https://todoist.com/review/2018/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJFaklzQ3BBeiIsInVpZCI6NTA1NDQ0MywieWVhciI6MjAxOH0.2EMtZYiOkn8QjLUZjfgccy5ZUyfYtV5uGHfGgDSU1lQ&quot;&gt;2018&lt;/a&gt;,
+2018,
 &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20210414045111/https://todoist.com/review/2019/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjUwNTQ0NDMsInllYXIiOjIwMTksImp0aSI6Inp2ak95WHNsIn0.1AJBbnu1cQ8l9N7HUgDCMZmGfPVjHntgdStdRW7IA8M&quot;&gt;2019&lt;/a&gt;,
 and now
 &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20210414051846/https://todoist.com/review/2020/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJmeU1mckJqdSIsInVpZCI6NTA1NDQ0MywieWVhciI6MjAxOX0.HwRgJULd8lDN6FjCC5tcrMYVegrXQCk_X6D713bV14E&quot;&gt;2020&lt;/a&gt;,
@@ -1019,7 +1019,7 @@ can read more about it &lt;a href=&quot;/rustlatam2019/&quot;&gt;here&lt;/a&gt;.
 &lt;h2 id=&quot;completed-tasks&quot;&gt;Completed tasks&lt;/h2&gt;
 &lt;p&gt;Every year Todoist releases an astonishing Year in review. Here is mine from
 &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20200803203812/https://todoist.com/review/2017/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJ1QWNKZHhCQyIsInVpZCI6NTA1NDQ0MywieWVhciI6MjAxN30.zJQ9q-v1pyL1HwerqktZyNMLSwC7RxC0CKHUNdkoZQI&quot;&gt;2017&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; href=&quot;https://todoist.com/review/2018/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJFaklzQ3BBeiIsInVpZCI6NTA1NDQ0MywieWVhciI6MjAxOH0.2EMtZYiOkn8QjLUZjfgccy5ZUyfYtV5uGHfGgDSU1lQ&quot;&gt;2018&lt;/a&gt;,
+2018,
 and now
 &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20210414045111/https://todoist.com/review/2019/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1aWQiOjUwNTQ0NDMsInllYXIiOjIwMTksImp0aSI6Inp2ak95WHNsIn0.1AJBbnu1cQ8l9N7HUgDCMZmGfPVjHntgdStdRW7IA8M&quot;&gt;2019&lt;/a&gt;,
 which is the one we&#39;re going to explore.&lt;/p&gt;
@@ -1597,7 +1597,7 @@ CTOs. It was also an excellent reading for me since I saw many of those
 problems happening during my career 😅. I&#39;m not sure if I&#39;m the
 right audience, but it&#39;s a good book overall. &lt;a rel=&quot;external&quot; href=&quot;https://www.goodreads.com/review/show/2285173161&quot;&gt;Here is my review and
 notes&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://amzn.to2NT4qXs&quot;&gt;Blood, Sweat, and Pixels: The Triumphant, Turbulent Stories Behind
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://amzn.to/2NT4qXs&quot;&gt;Blood, Sweat, and Pixels: The Triumphant, Turbulent Stories Behind
 How Video Games Are Made&lt;/a&gt;: If you like
 games, especially what is under the hood (not just to play them) you
 will have a good time reading this book. I&#39;m a big fan of games and
@@ -3120,8 +3120,7 @@ fun. I really recommend this motivation hacking. It&#39;s not just for
 speaking, you can use it for anything you want.&lt;/p&gt;
 &lt;h3 id=&quot;white-check-mark-completed-tasks&quot;&gt;✅ Completed tasks&lt;/h3&gt;
 &lt;p&gt;In the last years, Todoist is providing a Year in review and this year
-is no different. If you&#39;re a Todoist user, you can check your
-data &lt;a rel=&quot;external&quot; href=&quot;https://todoist.com/review/2017/you&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+is no different.&lt;/p&gt;
 &lt;p&gt;Let&#39;s check my Todoist tasks! 🙂&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/yir/tasks-completed.png&quot;&gt;&lt;img src=&quot;/images/stats/2017/yir/tasks-completed.png&quot; alt=&quot;Tasks completed on my Todoist account&quot; title=&quot;Tasks completed on my Todoist account&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Hm, less than I expected but still OK. I was already expecting for
@@ -3612,7 +3611,7 @@ since the last post.&lt;/p&gt;
 &lt;h3 id=&quot;speaking&quot;&gt;Speaking&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Desconstruindo a web&lt;/strong&gt; at &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20171205121421/http://www.codus.com.br:80/&quot;&gt;Codus&lt;/a&gt; tech-talks&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Desconstruindo a web - Sua app ruby end to end&lt;/strong&gt; at &lt;a rel=&quot;external&quot; href=&quot;http://www.totvstechday.io/&quot;&gt;TOTVS Tech day&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Desconstruindo a web - Sua app ruby end to end&lt;/strong&gt; at &lt;strong&gt;TOTVS Tech day&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Here is the chart comparing to my goal for this year:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/nov/presentations.png&quot;&gt;&lt;img src=&quot;/images/stats/2017/nov/presentations.png&quot; alt=&quot;Burn down chart for my presentations&quot; title=&quot;Burn down chart for my presentations&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
@@ -4116,9 +4115,9 @@ take 1 week off and will work from different locations. Let&#39;s see how it goe
 &lt;p&gt;This is my personal record of books read in one single month. 7 freaking
 books. 😱&lt;/p&gt;
 &lt;p&gt;Let&#39;s start with two small books I
-read. &lt;a rel=&quot;external&quot; href=&quot;http://amzn.to/2iOU0wT&quot;&gt;Cesar Millan&#39;s Guide to Audiobooks for Dogs&lt;/a&gt;
+read. Cesar Millan&#39;s Guide to Audiobooks for Dogs
 and
-&lt;a rel=&quot;external&quot; href=&quot;http://amzn.to/2wYH8ub&quot;&gt;Cesar Millan&#39;s Guide to Bringing Home a Shelter Dog&lt;/a&gt;. These
+Cesar Millan&#39;s Guide to Bringing Home a Shelter Dog. These
 two books were free on &lt;a rel=&quot;external&quot; href=&quot;https://audible.com/dogs&quot;&gt;Audible for Dogs&lt;/a&gt;, so I
 decided to give them a try. They are ordinary books but I would recommend for
 dog lovers. :)&lt;/p&gt;
@@ -4388,7 +4387,7 @@ have a lot of &lt;code&gt;bash&lt;/code&gt; and some &lt;code&gt;markdown&lt;/co
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Deconstructing the web&lt;/strong&gt; at &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20170809153947/http://viradatecnologica.com.br/&quot;&gt;Virada Tecnológica&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.youtube.com/watch?v=bcQaQVJkVbw&quot;&gt;Building a snake game live and from scratch with Ruby&lt;/a&gt; at
-&lt;a rel=&quot;external&quot; href=&quot;https://gurusp.org/encontros/44-encontro-do-guru-sp-na-gympass--2&quot;&gt;Guru-SP&lt;/a&gt;&lt;/li&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://www.gurusp.org/encontros/44-encontro-do-guru-sp-na-gympass&quot;&gt;Guru-SP&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://pt.slideshare.net/CibeleFerreira8/tdc2017sp-trilha-golang-command-line-interfaces-com-go&quot;&gt;Building CLIs with Golang&lt;/a&gt; at &lt;a rel=&quot;external&quot; href=&quot;http://www.thedevelopersconference.com.br/tdc/2017/saopaulo/trilha-golang&quot;&gt;The Developers Conference&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Building a game live and from scratch with a browser and a text editor&lt;/strong&gt; at &lt;a rel=&quot;external&quot; href=&quot;http://www.thedevelopersconference.com.br/tdc/2017/saopaulo/trilha-games&quot;&gt;The Developers Conference&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://pt.slideshare.net/CibeleFerreira8/tdc2017sp-trilha-ruby-sua-aplicacao-ruby-end-to-end&quot;&gt;Your ruby app end to end&lt;/a&gt; at &lt;a rel=&quot;external&quot; href=&quot;http://www.thedevelopersconference.com.br/tdc/2017/saopaulo/trilha-ruby&quot;&gt;The Developers Conference&lt;/a&gt;&lt;/li&gt;
@@ -4738,7 +4737,7 @@ more than 40% of my time.&lt;/p&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.eventials.com/Globalcode/quarta-a-tarde-tdconline-floripa-2017-stadium/&quot;&gt;Apache Mesos as a tool&lt;/a&gt; at &lt;a rel=&quot;external&quot; href=&quot;http://www.thedevelopersconference.com.br/tdc/2017/florianopolis/trilhas&quot;&gt;TDC Florianópolis&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://www.eventials.com/Globalcode/sabado-a-tarde-tdconline-floripa-2017-stadium/&quot;&gt;A ruby application end to end&lt;/a&gt; at &lt;a rel=&quot;external&quot; href=&quot;http://www.thedevelopersconference.com.br/tdc/2017/florianopolis/trilhas&quot;&gt;TDC Florianópolis&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;Tech-talk at &lt;a rel=&quot;external&quot; href=&quot;https://locaweb.com.br&quot;&gt;Locaweb&lt;/a&gt;. It was a Tech-talk about &lt;a rel=&quot;external&quot; href=&quot;http://www.thedevelopersconference.com.br/tdc/2017/florianopolis/trilhas&quot;&gt;TDC Florianópolis&lt;/a&gt;. As usual, every time I go to a conference I schedule a talk to explore the content I saw there. This was no different. :)&lt;/li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;http://cege.la/OSc9Yb&quot;&gt;Deconstructing the web&lt;/a&gt; at BioRitmo tech-talks.&lt;/li&gt;
+&lt;li&gt;Deconstructing the web at BioRitmo tech-talks.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Here is my current status of presentations this month:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/may/presentations.png&quot;&gt;&lt;img src=&quot;/images/stats/2017/may/presentations.png&quot; alt=&quot;Burn down chart for my presentations&quot; title=&quot;Burn down chart for my presentations&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
@@ -4876,7 +4875,7 @@ as the most used languages for this month:&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://wakatime.com/@PotHix&quot;&gt;&lt;img src=&quot;/images/stats/2017/apr/wakatime-editors.png&quot; alt=&quot;Editors used during this month on Wakatime&quot; title=&quot;Editors used during this month on Wakatime&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id=&quot;speaking&quot;&gt;Speaking&lt;/h3&gt;
 &lt;p&gt;Unfortunately, there was no presentations for this month. My goal for
-this year is to beat &lt;a rel=&quot;external&quot; href=&quot;http://milhouseonsoftware.com.br&quot;&gt;Milhouse&lt;/a&gt; best
+this year is to beat &lt;a rel=&quot;external&quot; href=&quot;https://github.com/rranelli&quot;&gt;Milhouse&lt;/a&gt; best
 score (19 presentations last year). Here is my burn down chart for
 this (actually, a burn up [?]):&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/apr/presentations.png&quot;&gt;&lt;img src=&quot;/images/stats/2017/apr/presentations.png&quot; alt=&quot;Burn down chart for my presentations&quot; title=&quot;Burn down chart for my presentations&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;

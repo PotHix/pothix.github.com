@@ -2034,7 +2034,7 @@ keyboards, so I decided to give it a try.&lt;/p&gt;
 &lt;p&gt;I had to buy the following pieces to be able to do it:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://www.amazon.com/gp/product/B07S18VCDN/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&amp;amp;psc=1&quot;&gt;DSA Keycaps&lt;/a&gt;: $23.50&lt;/li&gt;
-&lt;li&gt;5 x &lt;a rel=&quot;external&quot; href=&quot;https://www.amazon.com/gp/product/B01N45BWC3/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&amp;amp;psc=1&quot;&gt;Cherry MX Clear Keyswitch (10 pack)&lt;/a&gt;: $50&lt;/li&gt;
+&lt;li&gt;5 x Cherry MX Clear Keyswitch (10 pack): $50&lt;/li&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://keeb.io/products/iris-keyboard-case-plates?variant=7472218210334&quot;&gt;Iris Keyboard - Case/Plates&lt;/a&gt;: $27.99&lt;/li&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard?variant=29480467267678&quot;&gt;Iris Keyboard - PCBs for Split Ergonomic Keyboard&lt;/a&gt;: $59.99&lt;/li&gt;
 &lt;li&gt;1 x &lt;a rel=&quot;external&quot; href=&quot;https://keeb.io/account/orders/25478d0d3478d5aa26c647de49310efd&quot;&gt;TRRS Cable - Black Coiled&lt;/a&gt;: $7.98&lt;/li&gt;
@@ -2772,7 +2772,7 @@ environment I had with just a few commands.&lt;/p&gt;
 this matter I have
 &lt;a rel=&quot;external&quot; href=&quot;https://github.com/PotHix/pothix-dotfiles/blob/master/modules/so/archlinux/packages/gondor/dist/.config/packages&quot;&gt;this script&lt;/a&gt;. It executes many commands to install all packages I need.&lt;/p&gt;
 &lt;p&gt;I run
-&lt;a rel=&quot;external&quot; href=&quot;https://github.com/PotHix/pothix-dotfiles/blob/master/modules/terminal/shell/dist/bin/update-and&quot;&gt;this script&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://github.com/PotHix/pothix-dotfiles/blob/master/modules/terminal/shell/dist/.local/bin/update-and&quot;&gt;this script&lt;/a&gt;
 every time I decide to reboot my computer. So, instead of running &lt;code&gt;systemctl reboot&lt;/code&gt; I
 run &lt;code&gt;update-and reboot&lt;/code&gt; and it reboots with the new packages installed.&lt;/p&gt;
 &lt;h3 id=&quot;conclusion&quot;&gt;Conclusion&lt;/h3&gt;
@@ -2858,8 +2858,8 @@ old URLs now work with the current blog.&lt;/p&gt;
 &lt;h2 id=&quot;https&quot;&gt;HTTPS&lt;/h2&gt;
 &lt;p&gt;I was missing the HTTPS feature, but it was not possible to use it when using
 Github-pages, at least not for custom domains.&lt;/p&gt;
-&lt;p&gt;After reading &lt;a rel=&quot;external&quot; href=&quot;https://www.sergioaugrod.com.br/offtopic/2017/05/14/migrando-do-ghost-para-o-github-pages.html&quot;&gt;this post (pt-BR)&lt;/a&gt;
-I found that it would be possible to use HTTPS, even in Github-pages, and &lt;strong&gt;for free&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;After reading a post in pt-BR by Sergio Augrod, I found that it would be
+possible to use HTTPS, even in Github-pages, and &lt;strong&gt;for free&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;The solution: &lt;a rel=&quot;external&quot; href=&quot;https://www.cloudflare.com&quot;&gt;Cloudflare&lt;/a&gt;!&lt;/p&gt;
 &lt;p&gt;Cloudflare has a free plan that is sufficient for many blogs out there. You just
 have to create your account and point your &lt;code&gt;ns&lt;/code&gt; entries to their servers. By
