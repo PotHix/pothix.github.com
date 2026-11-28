@@ -32,7 +32,7 @@ exemplo "ssh server"), Hostname é o IP do server, User é o usuário no
 servidor e ForwardAgent para usar o nosso ssh-agent.
 
 Tem um totorial bem legal sobre
-[configuração de SSH no guia do Hardware](http://www.guiadohardware.net/tutoriais/dominando-ssh/pagina3.html)
+[configuração de SSH no guia do Hardware](https://web.archive.org/web/20090524175550/http://www.guiadohardware.net:80/tutoriais/dominando-ssh/pagina3.html)
 que explica algumas opções.
 
 Vamos agora configurar o nosso ssh-agent, que é um agente de

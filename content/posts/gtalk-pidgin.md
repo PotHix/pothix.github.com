@@ -23,7 +23,7 @@ relacionado a isso, e nunca funcionava.
 
 Quando se pesquisa no Google sobre configurar o Pidgin para usar o IM
 do seu Google Apps, você geralmente cai
-[nessa página](http://www.google.com/support/a/bin/answer.py?hl=en&amp;answer=49147 "Google Apps Gtalk on Pidgin"),
+[nessa página](https://web.archive.org/web/20090324094149/http://www.google.com/support/a/bin/answer.py?answer=49147 "Google Apps Gtalk on Pidgin"),
 onde está errado...
 
 As configurações corretas para se usar são as seguintes:

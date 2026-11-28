@@ -15,7 +15,7 @@ Faz um tempinho que eu estou querendo fazer um post seguindo os moldes da
 campanha do [Marco
 Gomes](http://marcogomes.com/blog/2008/campanha-programar-e-gratis), que também
 gerou o [post do Diego
-Eis](http://www.tableless.com.br/implementar-xhtmlcss-e-gratis), e finalmente
+Eis](https://web.archive.org/web/20081211071311/http://www.tableless.com.br:80/implementar-xhtmlcss-e-gratis), e finalmente
 consegui um tempinho para expressar também a minha opinião nesse assunto! :)
 
 Conheço muitas pessoas que fazem faculdade relacionada a programação, mas não

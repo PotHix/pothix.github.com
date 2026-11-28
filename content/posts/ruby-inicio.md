@@ -173,7 +173,7 @@ descobrir uns métodos e tudo mais.
 
 Bem, agora é partir para as cabeças! :D
 
-1. Eu recomendo você a começar lendo o [tutorial de Ruby do TaQ](http://eustaquiorangel.com/downloads/tutorialruby.pdf "Tutorial de Ruby do TaQ") que é um material bem legal para começar.
+1. Eu recomendo você a começar lendo o [tutorial de Ruby do TaQ](https://web.archive.org/web/20090306082718/http://www.eustaquiorangel.com:80/downloads/tutorialruby.pdf "Tutorial de Ruby do TaQ") que é um material bem legal para começar.
 2. Se seu ingles é bom (não precisa ser fluente, mas você precisa saber ler e enteder) eu aconselho firmemente você a participar de algum curso Core do [Rubylearning.org](https://web.archive.org/web/20090105215626/http://rubylearning.org/class/ "Rubylearning.org"), e lá você vai aprender bastante coisa, alem de se divertir bastante.
 3. Leia alguns dos livros gratuitos que estão disponíveis na web gratuitamente e em português! Eu recomendo o [Aprenda a Programar](https://web.archive.org/web/20090226221803/http://aprendaaprogramar.rubyonrails.pro.br:80/? "Aprenda a programar traduzido pela comunidade") e o [(comovente) guia de Ruby do Why](https://web.archive.org/web/20090318134330/http://why.nomedojogo.com:80/ "O (comovente) guia de Ruby do Why traduzido pela comunidade"). ( obrigado pela dica [Abraão](https://web.archive.org/web/20090421195510/http://blog.abrcoelho.net:80/ "Blog do Abraão") )
 4. Participe de Grupos de usuários para aumentar seus conhecimentos e conhecer pessoas que tambem estão interessadas na linguagem e sempre estudando! Se você está em São Paulo eu recomento fortemente você a participar do [GURU-SP](https://web.archive.org/web/20090203161925/http://www.guru-sp.org:80/ "Grupo de usuários Ruby de São Paulo")! :)

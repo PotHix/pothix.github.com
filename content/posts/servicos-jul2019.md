@@ -40,7 +40,7 @@ toda vez que for usar o notecase ).
 
 #### Shelfari
 
-O [shelfari](http://www.shelfari.com/pothix "Shelfari") é uma rede
+O [shelfari](https://web.archive.org/web/20090607023921/http://www.shelfari.com:80/pothix "Shelfari") é uma rede
 social para leitores de livros! Lá você pode compartilhar suas
 leituras com os amigos, dizendo o que está lendo, o que planeja ler, o
 que já leu, fazer resenhas de livros, comentários e mais um monte de

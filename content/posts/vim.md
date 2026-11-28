@@ -35,7 +35,7 @@ modo de inserção.
 
 Com o modo visual você pode selecionar facilmente trechos de texto,
 linhas inteiras e blocos de texto. Um exemplo bem legal de uso de blocos no Vim
-[pode ser visto no blog do TaQ](http://eustaquiorangel.com/posts/selecoes_de_blocos_com_o_vim "Uso de blocos no Vim").
+[pode ser visto no blog do TaQ](https://web.archive.org/web/20091120045827/http://eustaquiorangel.com:80/posts/selecoes_de_blocos_com_o_vim "Uso de blocos no Vim").
 
 ####  Modo normal
 

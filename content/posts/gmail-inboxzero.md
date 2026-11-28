@@ -31,7 +31,7 @@ Depois de contar um pouco do drama, vamos ao refactoring! ;)
 ### Listas de discussão
 
 Atualmente eu assino quase 15 listas de discussão, sendo que sou
-moderador na [gtd-br](http://br.groups.yahoo.com/group/gtdbr/)
+moderador na [gtd-br](https://web.archive.org/web/20090415220735/http://br.groups.yahoo.com:80/group/gtdbr/)
 ( sobre organização pessoal com o método
 [Getting Things Done](http://en.wikipedia.org/wiki/Getting_Things_Done "Getting Thigs Done on Wikipedia")
 do [David Allen](http://www.davidco.com/ "David Allen") ) e em mais 2
