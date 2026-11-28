@@ -1,17 +1,6 @@
 {% extends "base.html" %}
-{% block title %}404 Page not found :: {{ config.title }}{% endblock title %}
+{% block title %}404 :: {{ config.title }}{% endblock title %}
 {% block content %}
-    <div>
-        <p>
-            <svg class="icon" width="24" height="24" viewBox="0 0 24 24"><line x1="8" y1="19" x2="8" y2="21"/><line x1="8" y1="13" x2="8" y2="15"/><line x1="16" y1="19" x2="16" y2="21"/><line x1="16" y1="13" x2="16" y2="15"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="12" y1="15" x2="12" y2="17"/><path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/></svg>
-        </p>
-        <div>
-            <h1>404</h1>
-            <p>Oops, page not found...</p>
-            <p>
-                <a href="{{ config.base_url }}"><svg class="icon" width="24" height="24" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Home</a>
-                <a href="{{ config.base_url }}/posts/"><svg class="icon" width="24" height="24" viewBox="0 0 24 24"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>Archives</a>
-            </p>
-        </div>
-    </div>
+<h1>🌧️ 404</h1>
+<p>Page not found. Try the <a href="/">home page</a> or the <a href="/posts/">archive</a>.</p>
 {% endblock %}

@@ -1,7 +1,6 @@
 base_url = "https://pothix.com"
 title = "PotHix"
 default_language = "en"
-compile_sass = true
 build_search_index = false
 minify_html = true
 generate_feeds = true
@@ -21,27 +20,8 @@ theme = "one-dark-pro"
 paths = "safe"
 
 [extra]
-keywords = ["Programming", "Productivity"]
 dateformShort = "%b %e, %Y"
-dateformNum = "%Y-%m-%d"
-dateformNumTime = "%Y-%m-%d"
 homeSubtitle = "Software development, productivity, remote work, and some other thoughts."
-enableSharingButtons = true
-author = "Willian Molinari a.k.a. PotHix"
-copyright = '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>'
-themeColor = "#a9a9b3"
-
-[[extra.social]]
-name = "email"
-url = "mailto:pothix@pothix.com"
-
-[[extra.social]]
-name = "github"
-url = "https://github.com/pothix"
-
-[[extra.social]]
-name = "gitlab"
-url = "https://gitlab.com/pothix"
 
 [[extra.menu]]
 name = "About"

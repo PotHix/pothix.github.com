@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{% if taxonomy.name == "tags" %}Tag{% else %}Series{% endif %}: {{ term.name }}</h1>
+{{< archive.list pages={term.pages} fmt={config.extra.dateformShort} />}}
+{% endblock %}

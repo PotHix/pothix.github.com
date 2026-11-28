@@ -1,0 +1,5 @@
+{%- if page.taxonomies.tags is defined and "english" in page.taxonomies.tags -%}
+Also available in <a href="https://translate.google.com/translate?sl=en&amp;tl=pt&amp;u={{ page.permalink | urlencode_strict }}" rel="nofollow noopener noreferrer" title="Português">🇧🇷</a>
+{%- else -%}
+Also available in <a href="https://translate.google.com/translate?sl=pt&amp;tl=en&amp;u={{ page.permalink | urlencode_strict }}" rel="nofollow noopener noreferrer" title="English">🇺🇸</a>
+{%- endif -%}

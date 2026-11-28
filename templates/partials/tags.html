@@ -1,0 +1,3 @@
+{% if page.taxonomies.tags is defined %}
+<p>🏷️ {% for tag in page.taxonomies.tags %}<a href="{{ get_taxonomy_url(kind="tags", name=tag) }}">#{{ tag }}</a>{% endfor %}</p>
+{% endif %}

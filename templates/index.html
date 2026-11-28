@@ -1,34 +1,24 @@
 {% extends "base.html" %}
 {% block content %}
-    <main class="posts">
-        {% if section.content %}
-            <div class="content">{{ section.content | safe }}</div>
-        {% endif %}
-
-        {% if paginator %}
-            {% set pages = paginator.pages %}
-        {% else %}
-            {% set pages = section.pages %}
-        {% endif %}
-
-        <ul class="posts-list summaries">
-            {% for page in pages %}
-                <li class="post-item">
-                    <a href="{{ page.permalink }}">
-                        <span class="post-title">{{ page.title }}{% if page.draft %}<strong> :: Draft</strong>{% endif %}</span>
-                        <span class="post-day">
-                            {{ page.date | date(format=config.extra.dateformShort) }}
-                        </span>
-                    </a>
-                    {% if page.summary %}
-                        <p>{{ page.summary | striptags | safe }}</p>
-                    {% elif page.content %}
-                        <p>{{ page.content | striptags | trim | truncate(length=500) }}</p>
-                    {% endif %}
-                </li>
-            {% endfor %}
-        </ul>
-
-        {% include "partials/pagination.html" %}
-    </main>
+{% if paginator %}{% set pages = paginator.pages %}{% else %}{% set pages = section.pages %}{% endif %}
+{% for page in pages %}
+<article class="preview">
+    <h2><a href="{{ page.permalink }}">{{ page.title }}</a>{% if page.draft %} :: Draft{% endif %}</h2>
+    <p class="meta">
+        📅 <time datetime="{{ page.date }}">{{ page.date | date(format=config.extra.dateformShort) }}</time>
+        &middot; ⏱️ {{ page.reading_time }} min
+        &middot; 📝 {{ page.word_count }} words
+    </p>
+    {% if page.summary %}
+    <p>{{ page.summary | striptags | safe }}</p>
+    {% elif page.content %}
+    <p>{{ page.content | striptags | trim | truncate(length=500) }}</p>
+    {% endif %}
+    <div class="more">
+        <div class="meta">{% include "partials/tags.html" %}</div>
+        <a href="{{ page.permalink }}">Read more &rarr;</a>
+    </div>
+</article>
+{% endfor %}
+{% include "partials/pagination.html" %}
 {% endblock %}

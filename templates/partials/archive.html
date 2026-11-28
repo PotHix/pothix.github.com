@@ -1,0 +1,17 @@
+{# Pages grouped by year. Registered globally as a component; components
+   only see their arguments, so the date format is passed in:
+
+       {{< archive.list pages={section.pages} fmt={config.extra.dateformShort} />}}
+#}
+{% component archive.list(pages, fmt) %}
+{% set_global year = "" %}
+{% for p in pages %}
+    {% if loop.first or p.year != year %}
+        {% if not loop.first %}</ul></div>{% endif %}
+        <div class="group">{% if p.year %}<div class="year">{{ p.year }}</div>{% endif %}<ul class="list">
+        {% set_global year = p.year %}
+    {% endif %}
+    <li><a href="{{ p.permalink }}"><span>{{ p.title }}{% if p.draft %} :: Draft{% endif %}</span>{% if p.date %}<time datetime="{{ p.date }}">{{ p.date | date(format=fmt) }}</time>{% endif %}</a></li>
+{% endfor %}
+{% if pages %}</ul></div>{% endif %}
+{% endcomponent archive.list %}

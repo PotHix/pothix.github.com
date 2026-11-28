@@ -1,37 +1,43 @@
 <!DOCTYPE html>
-<html lang="{{ config.default_language }}">
-    <head>
-        {% include "partials/head.html" %}
-        <title>
-            {%- block title -%}
-                {%- if current_path is defined and current_path == "/" -%}
-                    {{ config.title }}
-                {%- elif page is defined -%}
-                    {{ page.title }} :: {{ config.title }}
-                {%- elif term is defined -%}
-                    {{ term.name }} :: {{ config.title }}
-                {%- elif taxonomy is defined -%}
-                    {{ taxonomy.name | capitalize }} :: {{ config.title }}
-                {%- elif section is defined -%}
-                    {{ section.title }} :: {{ config.title }}
-                {%- else -%}
-                    {{ config.title }}
-                {%- endif -%}
-            {%- endblock title -%}
-        </title>
-    </head>
-
-    <body>
-        <div class="container">
-            {% include "partials/header.html" %}
-
-            <div class="content">
-                {% block content %}{% endblock %}
-            </div>
-
-            {% block footer %}
-                {% include "partials/footer.html" %}
-            {% endblock %}
-        </div>
-    </body>
+<html lang="{% if page is defined and page.taxonomies.tags is defined and 'english' in page.taxonomies.tags %}en{% elif page is defined %}pt-BR{% else %}en{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>
+    {%- block title -%}
+        {%- if current_path is defined and current_path == "/" -%}
+            {{ config.title }}
+        {%- elif page is defined -%}
+            {{ page.title }} :: {{ config.title }}
+        {%- elif term is defined -%}
+            {{ term.name }} :: {{ config.title }}
+        {%- elif taxonomy is defined -%}
+            {{ taxonomy.name | capitalize }} :: {{ config.title }}
+        {%- elif section is defined -%}
+            {{ section.title }} :: {{ config.title }}
+        {%- else -%}
+            {{ config.title }}
+        {%- endif -%}
+    {%- endblock title -%}
+</title>
+<meta name="description" content="{% if current_path is defined and current_path == '/' %}{{ config.extra.homeSubtitle }}{% elif page is defined and page.summary %}{{ page.summary | striptags | truncate(length=200) }}{% elif section is defined %}{{ section.title }}{% endif %}">
+{% if page is defined %}<link rel="canonical" href="{{ page.permalink }}">{% endif %}
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="{{ config.title }}">
+{% include "partials/style.html" %}
+</head>
+<body>
+<header>
+    {% include "partials/logo.html" %}
+    <nav>
+        {% for item in config.extra.menu %}<a href="{{ item.url }}">{{ item.name }}</a>{% endfor %}
+    </nav>
+</header>
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer>
+    &copy; {{ now() | date(format="%Y") }} &middot; <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a>
+    &middot; 📡 <a href="/rss.xml">RSS</a> &middot; <a href="/tags/english/rss.xml">English</a> &middot; <a href="/tags/tech/rss.xml">Tech</a>
+</footer>
+</body>
 </html>
