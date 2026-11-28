@@ -8,7 +8,7 @@
 {% if page is defined and page.date %}<meta property="article:published_time" content="{{ page.date }}">{% endif %}
 
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/main.css">
+<link rel="stylesheet" href="{{ get_url(path='main.css', cachebust=true) }}">
 
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
