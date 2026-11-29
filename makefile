@@ -48,7 +48,8 @@ drafts:
 # section by looking each basename up under static/images, and exits
 # non-zero if it finds one it cannot place. Where one basename exists in
 # two sections it compares the vault copy byte-for-byte to pick, because
-# code/ and coding/ hold different images under the same names.
+# sections hold different images under the same names (every monthly stats
+# folder has its own goodreads.png).
 VAULT      := $(HOME)/obsidian/second-brain
 FIX_IMAGES := ./scripts/fix-vault-image-paths.py $(CURDIR) $(VAULT)/Assets
 places:

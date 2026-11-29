@@ -65,8 +65,8 @@ class Rewriter:
         """The site path for an image basename, or None if it can't be placed.
 
         The same basename can exist in more than one section holding *different*
-        images (static/images/code and static/images/coding both have
-        todoist.png). The vault copy is byte-identical to whichever one it came
+        images (every monthly folder under static/images/stats has its own
+        goodreads.png). The vault copy is byte-identical to whichever one it came
         from, so use it to pick. Never guess: a wrong pick silently swaps the
         image.
         """
