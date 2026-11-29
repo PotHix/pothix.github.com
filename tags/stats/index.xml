@@ -70,7 +70,7 @@ realize what I&#39;ve been doing and improve 💪.&lt;/p&gt;
 about the number of books I read this year and their quality.&lt;/p&gt;
 &lt;h2 id=&quot;articles&quot;&gt;Articles&lt;/h2&gt;
 &lt;p&gt;The articles section for this year will be quite interesting because I decided
-to migrate my articles from Pocket to Todoist. I found I had a lot of things on
+to migrate my articles from Pocket (read it later app, discontinued in 2025) to Todoist. I found I had a lot of things on
 Pocket that were worth reading but some others and didn&#39;t make sense anymore
 (e.g. the macroeconomic news of 2017).&lt;/p&gt;
 &lt;p&gt;When I used the same old script I used for the previous year, the result was
@@ -675,7 +675,7 @@ Us&lt;/a&gt;, etc.).&lt;/p&gt;
 writing this section I&#39;m feeling much better. I&#39;m happy with my results here. :)&lt;/p&gt;
 &lt;h2 id=&quot;articles&quot;&gt;Articles&lt;/h2&gt;
 &lt;p&gt;I couldn&#39;t finish my year in review for 2018, but the part about articles was
-done, fortunately. There&#39;s no way to get the read date from Pocket, so if I
+done, fortunately. There&#39;s no way to get the read date from Pocket (read it later app, discontinued in 2025), so if I
 want to collect it, I have to do it from time to time. Thanks, past self! It was
 not in vain after all. If you&#39;re reading this, I was successful in publishing
 this time, so this is good news. 🤞&lt;/p&gt;
@@ -1166,7 +1166,7 @@ Future&lt;/a&gt;: A good one but I think I had high expectations. I recommend re
 mention some of them here, but you can find all of them on &lt;a rel=&quot;external&quot; href=&quot;https://goodreads.com/pothix&quot;&gt;my
 Goodreads account&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
-&lt;p&gt;I&#39;m still experimenting with &lt;a rel=&quot;external&quot; href=&quot;https://ifttt.com/p/pothix&quot;&gt;an integration between Pocket and Google
+&lt;p&gt;I&#39;m still experimenting with &lt;a rel=&quot;external&quot; href=&quot;https://ifttt.com/p/pothix&quot;&gt;an integration between Pocket (read it later app, discontinued in 2025) and Google
 Spreadsheets via IFTTT&lt;/a&gt;. I&#39;m adding a tag
 to the articles I read and want to include in my list of &lt;em&gt;articles
 read&lt;/em&gt; for the month.&lt;/p&gt;
@@ -1410,7 +1410,7 @@ resonates with me a lot.&lt;/li&gt;
 &lt;p&gt;&lt;strong&gt;Note&lt;/strong&gt;: I write a full review for each book I read. You can find
 them on &lt;a rel=&quot;external&quot; href=&quot;https://goodreads.com/pothix&quot;&gt;my Goodreads account&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
-&lt;p&gt;I&#39;m experimenting with &lt;a rel=&quot;external&quot; href=&quot;https://ifttt.com/p/pothix&quot;&gt;an integration between Pocket and Google
+&lt;p&gt;I&#39;m experimenting with &lt;a rel=&quot;external&quot; href=&quot;https://ifttt.com/p/pothix&quot;&gt;an integration between Pocket (read it later app, discontinued in 2025) and Google
 Spreadsheets via IFTTT&lt;/a&gt;. The idea is not
 to use Javascript codes anymore, but it&#39;s still ongoing.&lt;/p&gt;
 &lt;p&gt;I&#39;m adding a tag to the articles I read and want to include in my list
@@ -1649,7 +1649,7 @@ were met, so I have nothing to complain. ✌&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;https://amzn.to/2KgEAKE&quot;&gt;A Guide to the Good Life: The Ancient Art of Stoic Joy&lt;/a&gt;. This book was on my reading list for many months now. After reading it, I realized I&#39;m practicing a fraction of Stoicism for many years. &lt;a rel=&quot;external&quot; href=&quot;https://www.goodreads.com/review/show/2355647662&quot;&gt;Here is my review&lt;/a&gt; if you want to read my thoughts on it.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file from
-&lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and a script that look like the one I
+Pocket (read it later app, discontinued in 2025) and a script that look like the one I
 used last month. Here is the script with the actual data:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var pocket = {&amp;quot;unread&amp;quot;:1446,&amp;quot;unread_pct&amp;quot;:1.8,&amp;quot;read&amp;quot;:1050,&amp;quot;read_pct&amp;quot;:2.86}&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
@@ -1866,7 +1866,7 @@ who likes to improve their performance to read this book and draw
 their conclusions.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file from
-&lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and a script that look like the one I
+Pocket (read it later app, discontinued in 2025) and a script that look like the one I
 used last month. Here is the script with the actual data:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var pocket = {&amp;quot;unread&amp;quot;:1420,&amp;quot;unread_pct&amp;quot;:4.79,&amp;quot;read&amp;quot;:1020,&amp;quot;read_pct&amp;quot;:1.18}&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
@@ -2082,7 +2082,7 @@ when I should enjoy life and let things go.&lt;/p&gt;
 &lt;p&gt;&lt;a rel=&quot;external&quot; href=&quot;http://amzn.to/2oF2kje&quot;&gt;Gather &#39;Round the Sound&lt;/a&gt;. This was a free audiobook by Audible. It was nice to listen but nothing astonishing.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file from
-&lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and a script that look like the one I
+Pocket (read it later app, discontinued in 2025) and a script that look like the one I
 used last month. Here is the script with the actual data:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var pocket = {&amp;quot;unread&amp;quot;:1352,&amp;quot;unread_pct&amp;quot;:4.14,&amp;quot;read&amp;quot;:1008,&amp;quot;read_pct&amp;quot;:6.15};&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;/span&gt;
@@ -2298,7 +2298,7 @@ Krishna, Bhagavad Gita, and some other things. It was an exciting
 read, but 3 stars are enough for it.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file from
-&lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and this time I changed the script to
+Pocket (read it later app, discontinued in 2025) and this time I changed the script to
 calculate, it will save me some time in the next month:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var pocket = {unread: 1296, unread_pct: 1.00, read: 946, read_pct: 1.00};&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
@@ -2560,7 +2560,7 @@ was the shiny pearl of this year, I really like it.&lt;/p&gt;
 data I have from March to December.&lt;/p&gt;
 &lt;p&gt;I could not find a good way to track the articles I read. While I&#39;m
 still looking for a better way to do that, I&#39;m
-using &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and manually checking it every
+using Pocket (read it later app, discontinued in 2025) and manually checking it every
 month. It means that every article I read since March was added to
 Pocket. Sometimes I read from there but others I just add it there to
 count as read.&lt;/p&gt;
@@ -2938,7 +2938,7 @@ received from a monk while in York. I&#39;m not in a rush with this one
 but I want to finish soon, it&#39;s really small.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file
-from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate
+from Pocket (read it later app, discontinued in 2025) and the same script to calculate
 the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
@@ -3140,7 +3140,7 @@ finish &lt;a rel=&quot;external&quot; href=&quot;http://amzn.to/2ztCDZU&quot;&gt
 while.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file
-from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate
+from Pocket (read it later app, discontinued in 2025) and the same script to calculate
 the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
@@ -3312,7 +3312,7 @@ let&#39;s see how it is. 😄&lt;/p&gt;
 unfortunately did not finish any book this month. I usually don&#39;t read that
 much when traveling, so it&#39;s sad but expected. 😞&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
-&lt;p&gt;As usual, I&#39;m using that same export file from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt;
+&lt;p&gt;As usual, I&#39;m using that same export file from Pocket (read it later app, discontinued in 2025)
 and the same script to calculate the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
@@ -3510,7 +3510,7 @@ stuff for us and losing part of what we developed. I recommend it, BTW.&lt;/p&gt
 pressing things to do this month.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file
-from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate
+from Pocket (read it later app, discontinued in 2025) and the same script to calculate
 the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
@@ -3703,7 +3703,7 @@ genre. The way Arthur C. Clarke describes Rama and how everything works there is
 really amazing. Totally recommended.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file
-from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate
+from Pocket (read it later app, discontinued in 2025) and the same script to calculate
 the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
@@ -3914,7 +3914,7 @@ reading. There are some background and feelings you understand better when
 reading the books. I hope to start the next one soon.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file
-from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate
+from Pocket (read it later app, discontinued in 2025) and the same script to calculate
 the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
@@ -4109,7 +4109,7 @@ about words as being pointers to a meaning. :)&lt;/p&gt;
 &lt;p&gt;That&#39;s it, 4 books in a month, I&#39;m proud of myself :P&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
 &lt;p&gt;As usual, I&#39;m using that same export file
-from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate
+from Pocket (read it later app, discontinued in 2025) and the same script to calculate
 the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
@@ -4263,7 +4263,7 @@ the hard work. It has everything to do with my new work
 schedule. The &lt;a rel=&quot;external&quot; href=&quot;http://amzn.to/2r1nCG0&quot;&gt;book about Elon Musk&lt;/a&gt; was a
 good reading as well, this guy has some great ideas.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
-&lt;p&gt;I&#39;m using the same export file from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate the amount of articles I read:&lt;/p&gt;
+&lt;p&gt;I&#39;m using the same export file from Pocket (read it later app, discontinued in 2025) and the same script to calculate the amount of articles I read:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    console.log(uls[i].children.length)&lt;/span&gt;&lt;/span&gt;
@@ -4406,7 +4406,7 @@ from
 &lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Michael_J._Massimino&quot;&gt;Mike Massimino&lt;/a&gt;,
 the astronaut.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
-&lt;p&gt;I&#39;m using the same export file from &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com&quot;&gt;Pocket&lt;/a&gt; and the same script to calculate my articles:&lt;/p&gt;
+&lt;p&gt;I&#39;m using the same export file from Pocket (read it later app, discontinued in 2025) and the same script to calculate my articles:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    console.log(uls[i].children.length)&lt;/span&gt;&lt;/span&gt;
@@ -4531,8 +4531,8 @@ Both &lt;a rel=&quot;external&quot; href=&quot;http://amzn.to/2s60AzW&quot;&gt;M
 and &lt;a rel=&quot;external&quot; href=&quot;http://amzn.to/2so5lYE&quot;&gt;The Urban Monk&lt;/a&gt; are about meditation and
 how to live a minimalist life.&lt;/p&gt;
 &lt;h3 id=&quot;articles&quot;&gt;Articles&lt;/h3&gt;
-&lt;p&gt;I&#39;m still trying to find a way to track the articles I read. In the past months I&#39;ve being adding all of them to Pocket and reading there. Unfortunately I could not find anything to build information from my pocket reading data (suggestions welcome).&lt;/p&gt;
-&lt;p&gt;For now I&#39;m just &lt;a rel=&quot;external&quot; href=&quot;https://getpocket.com/export&quot;&gt;exporting my content in HTML format&lt;/a&gt; and using a simple Javascript to count it:&lt;/p&gt;
+&lt;p&gt;I&#39;m still trying to find a way to track the articles I read. In the past months I&#39;ve being adding all of them to Pocket (read it later app, discontinued in 2025) and reading there. Unfortunately I could not find anything to build information from my pocket reading data (suggestions welcome).&lt;/p&gt;
+&lt;p&gt;For now I&#39;m just exporting my content in HTML format and using a simple Javascript to count it:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;var uls=document.body.getElementsByTagName(&amp;quot;ul&amp;quot;);&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;for(var i=0; i&amp;lt;uls.length; i++) {&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    console.log(uls[i].children.length)&lt;/span&gt;&lt;/span&gt;
@@ -4595,7 +4595,7 @@ of &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/2016122
 and &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20161206112500/http://www.tvshowtime.com:80/en/show/317953&quot;&gt;Iron Fist&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id=&quot;locations&quot;&gt;Locations&lt;/h3&gt;
 &lt;p&gt;This month was not so exciting like the last one, but I worked on
-my &lt;a rel=&quot;external&quot; href=&quot;https://www.google.com.br/maps/timeline&quot;&gt;Google Timeline&lt;/a&gt; data to
+my Google Timeline data to
 make it more accurate. Some cities were removed but I have identified
 more places I visited:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/mar/location-general.png&quot;&gt;&lt;img src=&quot;/images/stats/2017/mar/location-general.png&quot; alt=&quot;General view of my locations data&quot; title=&quot;General view of my locations data&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
@@ -4650,7 +4650,7 @@ during the trip. :)&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/jan/sleep.jpg&quot;&gt;&lt;img src=&quot;/images/stats/2017/feb/sleep.jpg&quot; alt=&quot;Amount of sleep for this month&quot; title=&quot;Amount of sleep for this month&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;I was waking up pretty early during the trip. :)&lt;/p&gt;
 &lt;h3 id=&quot;locations&quot;&gt;Locations&lt;/h3&gt;
-&lt;p&gt;I&#39;m using &lt;a rel=&quot;external&quot; href=&quot;https://www.google.com.br/maps/timeline&quot;&gt;Google Timeline&lt;/a&gt;
+&lt;p&gt;I&#39;m using Google Timeline
 to track the places I&#39;m visiting.&lt;/p&gt;
 &lt;p&gt;This month I received the first email with a summary of the new places
 I visited during the month. If you have an Android phone and you don&#39;t
