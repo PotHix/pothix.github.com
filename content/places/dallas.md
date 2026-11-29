@@ -4,8 +4,6 @@ date: '2023-09-20'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 Dallas was just a connection while going to [St. Louis](@/places/stlouis.md). Keep that in
 mind when reading the rest of what I describe here.

@@ -4,8 +4,6 @@ date: '2026-02-26'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 In February 2026 I spent a week in the Oise, north of [Paris](@/places/paris.md), based in

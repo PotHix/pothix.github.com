@@ -4,8 +4,6 @@ date: '2019-02-25'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 Denver was the bookend of my [Boulder](@/places/boulder.md) trip in February 2019: I landed

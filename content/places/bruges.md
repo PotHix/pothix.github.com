@@ -4,8 +4,6 @@ date: '2017-02-20'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 In 2017 I had the chance to speak at [FOSDEM](/fosdem2017) in 
 [Brussels](@/places/brussels.md), and I used this opportunity to travel 

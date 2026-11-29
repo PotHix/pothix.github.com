@@ -4,8 +4,6 @@ date: '2020-01-01'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 I have [a long list of places I visited](/places) and if you look at the
 descriptions you will notice a pattern on how I usually travel. I decided to

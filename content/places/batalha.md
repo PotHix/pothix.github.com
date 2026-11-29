@@ -4,8 +4,6 @@ date: '2019-04-12'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 I went to Batalha in a single trip that day trip in April 12th, 2019. From Lisbon, we did Fátima,[Óbidos](@/places/obidos.md), and Nazaré.

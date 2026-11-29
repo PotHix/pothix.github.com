@@ -3,8 +3,6 @@ title: Pertisau
 aliases:
 - pertisau
 date: '2022-06-19'
-extra:
-  skip_feed: true
 taxonomies:
   tags:
   - english

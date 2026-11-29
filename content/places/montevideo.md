@@ -4,8 +4,6 @@ date: '2019-03-26'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 In March 2019 happened the [Rust LATAM 2019](/rustlatam2019), which I was one
 of the main organizers. It happened in Montevideo, so I had some time to also

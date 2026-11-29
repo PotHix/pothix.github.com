@@ -4,8 +4,6 @@ date: '2022-09-06'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 Five nights in Olímpia in September 2022. It's in the north-west of São Paulo

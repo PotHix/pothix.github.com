@@ -1,8 +1,6 @@
 ---
 title: Indaiatuba
 date: '2020-01-01'
-extra:
-  skip_feed: true
 ---
 Indaiatuba é a minha cidade de escolha para morar a partir de 2022.
 

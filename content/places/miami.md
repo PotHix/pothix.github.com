@@ -4,8 +4,6 @@ date: '2023-09-24'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 I had the chance to spend 10 hours in Miami in a long layover in September
 2023, and will describe my experience here.

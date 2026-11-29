@@ -4,8 +4,6 @@ date: '2019-04-01'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 I went to Azores (actually, Açores in Portuguese) in the Doist company retreat
 of 2019. It was a hell of a ride to get there because there was a lot of

@@ -4,8 +4,6 @@ date: '2026-07-19'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 A short morning trip out of [Copenhagen](@/places/copenhagen.md) on July 19th, 2026, during the days I had to myself before Doist Connect in [Billund](@/places/billund.md).

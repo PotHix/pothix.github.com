@@ -4,8 +4,6 @@ date: '2017-12-16'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 It was a day trip from York on December 16th, 2017. About eight hours in

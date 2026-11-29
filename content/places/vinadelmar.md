@@ -4,8 +4,6 @@ date: '2018-03-27'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 A day trip from Santiago to the coast on March 27th, 2018, after the Doist retreat. I did  Viña del Mar and neighbouring Valparaíso in this trip.

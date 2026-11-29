@@ -4,8 +4,6 @@ date: 2026-09-29
 taxonomies:
   tags:
     - english
-extra:
-  skip_feed: true
 ---
 
 Óbidos was the last stop of the April 12th, 2019 day trip out of [Lisbon](@/places/lisbon.md), after Fátima, [Batalha](@/places/batalha.md) and

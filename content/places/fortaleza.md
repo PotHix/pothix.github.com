@@ -4,8 +4,6 @@ date: '2013-05-05'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 My parents live in Ceará, but 7 hours by bus from Fortaleza. That means I usually get to the city when visiting them. In this page I will list a few places I visited in my trips to Ceará.
 

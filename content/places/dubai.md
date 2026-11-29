@@ -4,8 +4,6 @@ date: '2025-07-03'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 Dubai was a layover on the way to and from [Phuket](@/places/phuket.md) in July 2025. It happened both on the way out on the 3rd, once on the way back on the 11th. I never left the airport area, so keep that in mind when reading the rest.

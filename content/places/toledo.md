@@ -4,8 +4,6 @@ date: '2017-10-19'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 Two days in Toledo, October 19th to 21st, 2017, as a break in the middle of my

@@ -4,8 +4,6 @@ date: '2012-04-13'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 I visited San Francisco in 2012. It was my first international trip by airplane
 (I literally returned from a motorcycle trip to Argentina less than a week

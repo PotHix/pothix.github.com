@@ -4,8 +4,6 @@ date: '2019-02-21'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 
 I was in Boulder from February 21st to 25th, 2019, coming in from

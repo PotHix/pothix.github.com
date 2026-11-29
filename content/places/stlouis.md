@@ -4,8 +4,6 @@ date: '2023-09-21'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 I still remember the first time a friend of mine went to Strange Loop and said
 the conference was quite cool. When I realized it would the last edition of the

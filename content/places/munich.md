@@ -6,8 +6,6 @@ date: '2022-06-16'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 In June 2022 I had the chance to spend 3 days in Munich while preparing for the
 [Doist](/doist) retreat. Unfortunately, I was not feeling well in the second day

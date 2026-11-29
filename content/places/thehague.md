@@ -4,8 +4,6 @@ date: '2017-03-01'
 taxonomies:
   tags:
   - english
-extra:
-  skip_feed: true
 ---
 After speaking at [FOSDEM](/fosdem2017), I did a bigger trip through a few
 countries, and one of them was the Netherlands. While going from Rotterdam to
