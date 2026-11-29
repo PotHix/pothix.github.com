@@ -23,8 +23,7 @@ Estou aproveitando para testar a plataforma do loja integrada, mas os
 pagamentos eu prefiro que sejam por depósito mesmo, e se possível marcamos a
 entrega pessoalmente.
 
-Dá para acessar a loja pelo link <https://pothix.com/loja>
-(redireciona para a [lojaintegrada](http://pothix.lojaintegrada.com.br)).
+Dá para acessar a loja pelo link <https://pothix.com/loja/>.
 
 Espero conseguir vender essas paradas o quanto antes. :)
 

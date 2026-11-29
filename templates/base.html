@@ -33,6 +33,7 @@
 {% if page is defined %}<link rel="canonical" href="{{ page.permalink }}">{% endif %}
 <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="{{ config.title }}">
 {% include "partials/style.html" %}
+{% block head %}{% endblock %}
 </head>
 <body>
 <header>

@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block head %}
+<style>
+.intro {
+    margin-top: 20px;
+}
+
+.products {
+    margin: 40px 0 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+    list-style: none;
+}
+
+.products li {
+    padding: 40px 0;
+}
+
+.products li + li {
+    border-top: 1px solid var(--line);
+}
+
+.product {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 1em;
+}
+
+.product h2 {
+    margin: 0;
+}
+
+.product b {
+    font-size: 1.3rem;
+    white-space: nowrap;
+}
+
+.products p {
+    margin: 12px 0 0;
+}
+
+.photos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 684px) {
+    .products li {
+        padding: 30px 0;
+    }
+
+    .photos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+{% endblock %}
+{% block content %}
+<article>
+    <h1>{{ page.title }}</h1>
+    <div class="intro">{% include "partials/content.html" %}</div>
+    <ul class="products">
+        {%- for product in page.extra.products %}
+        <li>
+            <div class="product">
+                <h2>{{ product.name }}</h2>
+                <b>{{ product.price }}</b>
+            </div>
+            {%- if product.description is defined %}
+            {{ product.description | markdown | safe }}
+            {%- endif %}
+            <div class="photos">
+                {%- for image in product.images %}
+                {%- set meta = get_image_metadata(path=image) %}
+                <a href="{{ image }}"><img src="{{ image }}" width="{{ meta.width }}" height="{{ meta.height }}" alt="{{ product.name }}" loading="lazy" decoding="async"></a>
+                {%- endfor %}
+            </div>
+        </li>
+        {%- endfor %}
+    </ul>
+</article>
+{% endblock %}
