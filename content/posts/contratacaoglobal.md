@@ -11,7 +11,7 @@ tags = [
 Tudo começou com uma discussão no grupo off-topic do Ruby Brasil. Alguém
 compartilhou a seguinte imagem:
 
-![](/images/posts/contratacaoglobal1.jpg)
+![Post no LinkedIn sobre a alta do dólar e desenvolvedores brasileiros trabalhando remotamente para empresas de fora](/images/posts/contratacaoglobal1.jpg)
 _Encontrei o post original [no Linkedin](https://www.linkedin.com/posts/blpsilva_com-a-subida-do-d%C3%B3lar-de-r-4-para-r-560-activity-6778743111364448256-j5_k/)_
 
 Esse post não é uma resposta direta ao Bruno Pereira, mas sim estendendo a
@@ -43,7 +43,7 @@ dessa mais conhecidas.
 Vamos usar um salário médio de um pleno/sênior (baseado em experiência, sem
 nenhuma estatística) de São Paulo para comparação:
 
-![](/images/posts/contratacaoglobal2.jpg)
+![Conversão de R$ 15.000 para cerca de 2.731 dólares](/images/posts/contratacaoglobal2.jpg)
 
 Um desenvolvedor que ganharia R$15.000 aqui, ganharia ~2700 USD em um país que
 use essa moeda. Isso, na minha opinião, é um valor bem baixo para pagar um

@@ -196,7 +196,7 @@ content is linkable and searchable on the same platform.
 Here is a screenshot of my graph as it is right now. Every point is a page and
 lines are the connections between them.
 
-![](/images/posts/knowledgebase.jpg)
+![Graph of my Roam Research pages, with each dot a page and each line a link between pages](/images/posts/knowledgebase.jpg)
 
 ## Linking step
 

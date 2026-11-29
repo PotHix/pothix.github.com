@@ -28,28 +28,28 @@ screws, and then you will have to remove the rubber protection from both sides
 to have access to the other 4 philips screws there. Be sure to do it carefully,
 so you can put it back later.
 
-![](/images/posts/mastermxfix1.jpg)
+![The bottom of the MX Master 2](/images/posts/mastermxfix1.jpg)
 
 Open your mouse and disconnect the cable between the two parts. In my case,
 removed the cable lock (I have no idea what's the real name for that) by
 mistake, but you can just pull it up:
 
-![](/images/posts/mastermxfix2.jpg)
+![The mouse opened, with its two halves still connected by a ribbon cable](/images/posts/mastermxfix2.jpg)
 
 The piece you will have to fix is this one:
 
-![](/images/posts/mastermxfix3.jpg)
+![The small circuit board for the thumb button, held by two screws](/images/posts/mastermxfix3.jpg)
 
 Just remove the screws and prevent the knob to touch the actual button in the
 mouse. I did something very simple for that:
 
-![](/images/posts/mastermxfix4.jpg)
+![The plastic piece with tape on its knob, so it no longer presses the button](/images/posts/mastermxfix4.jpg)
 
 Put everything back together, plug both sides again (it took a lot of time for
 me becaues I removed the piece and had a hard time to put it back, be sure to do
 things right 😅):
 
-![](/images/posts/mastermxfix5.jpg)
+![Both halves of the mouse connected again, ready to be closed](/images/posts/mastermxfix5.jpg)
 
 Now you fixed the problem that shouldn't exist if Logitech took their hardware
 seriously. ✌️
