@@ -60,7 +60,7 @@ entendimento. :)
 
 Para e-mails eu utilizei a minha conta do Google Apps com a seguinte configuração:
 
-    set mailserver smtp.gmail.com port 587 username "pothix@pothix.com" password "abc123" using tlsv1, with timeout 15 seconds
+    set mailserver smtp.gmail.com port 587 username "seu@email.com" password "abc123" using tlsv1, with timeout 15 seconds
 
 Com todas as configurações arrumadas o monit já pode ser iniciado:
 

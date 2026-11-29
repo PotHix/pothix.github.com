@@ -31,7 +31,7 @@ Vamos as configurações:
 Primeiramente precisamos de configurar o nosso nome e e-mail:
 
     git config --global user.name "PotHix"
-    git config --global user.email "PotHix@pothix.com"
+    git config --global user.email "seu@email.com"
 
 Algora alguns Alias para facilitar:
 
