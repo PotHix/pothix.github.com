@@ -426,7 +426,7 @@ ou até mesmo &lt;a rel=&quot;external&quot; title=&quot;.monitrc exemplo na doc
 e criar o seu baseado nele. A syntax desse arquivo é de fácil
 entendimento. :)&lt;/p&gt;
 &lt;p&gt;Para e-mails eu utilizei a minha conta do Google Apps com a seguinte configuração:&lt;/p&gt;
-&lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;set mailserver smtp.gmail.com port 587 username &amp;quot;pothix@pothix.com&amp;quot; password &amp;quot;abc123&amp;quot; using tlsv1, with timeout 15 seconds&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;set mailserver smtp.gmail.com port 587 username &amp;quot;seu@email.com&amp;quot; password &amp;quot;abc123&amp;quot; using tlsv1, with timeout 15 seconds&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;Com todas as configurações arrumadas o monit já pode ser iniciado:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;monit&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;E agora você já tem vários comandos para utilizar, é só dar uma lida na
@@ -772,7 +772,7 @@ instalação referente ao seu sistema operacional.&lt;/p&gt;
 &lt;p&gt;Vamos as configurações:&lt;/p&gt;
 &lt;p&gt;Primeiramente precisamos de configurar o nosso nome e e-mail:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;git config --global user.name &amp;quot;PotHix&amp;quot;&lt;/span&gt;&lt;/span&gt;
-&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;git config --global user.email &amp;quot;PotHix@pothix.com&amp;quot;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;git config --global user.email &amp;quot;seu@email.com&amp;quot;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
 &lt;p&gt;Algora alguns Alias para facilitar:&lt;/p&gt;
 &lt;pre class=&quot;giallo&quot; style=&quot;color: #ABB2BF; background-color: #282C34;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;git config --global alias.st status&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;git config --global alias.co checkout&lt;/span&gt;&lt;/span&gt;
