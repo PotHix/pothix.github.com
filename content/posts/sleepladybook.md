@@ -36,7 +36,7 @@ years.
     - 💭 — Yeah...
 - Sleep coach is subjective and requires you to find what works best for you
 - co-sleeping is OK if you're OK with that
-- babies before 4 months haven't yet developed their [[Circadian rhythm]]
+- babies before 4 months haven't yet developed their circadian rhythm
 - Before 3 or 4 months babies do not produce melatonin
 - it's all about how you, as a parent, is confident about the way your children learn to sleep well
 - Babies need routines, at night and during the day
@@ -164,7 +164,7 @@ years.
     - In some reactive co-sleeping situations, the husband ends up in the couch.
         - 💭 — I can totally understand why, but WTF.
     - Children at this age still need good naps, even if they think they don't. It may be hard for them as it's hard for some adults, but keep a good routine and be persistent.
-    - The whole napping and sleeping routine brings me back to [[book/The Power of Habit: Why We Do What We Do in Life and Business]]. It's all about keeping the right cues for the reward.
+    - The whole napping and sleeping routine brings me back to [The Power of Habit: Why We Do What We Do in Life and Business](@/posts/powerofhabit.md). It's all about keeping the right cues for the reward.
     -
 - 2.5 -5 years
     - Goals

@@ -47,12 +47,12 @@ Here are my raw notes about the book:
 - Instead of signing in for TV (cable, Hulu, Netflix), sign in when you know there's something you want to watch
 - Stay without TV for a while and do other things. When this period ends, do you still want to have a TV?
 - Invent deadlines for yourself; it helps you to focus and deliver on time
-- Use a focus soundtrack as a cue (reference to [[book/The Power of Habit: Why We Do What We Do in Life and Business]]) to start your focused time
+- Use a focus soundtrack as a cue (reference to [The Power of Habit: Why We Do What We Do in Life and Business](@/posts/powerofhabit.md)) to start your focused time
 - Try to workout every day. An exhausting workout may drain your energy for the rest of the day. Prefer something lighter but continuous. If you don't have time, consider high-intensity interval training and the 7 mins workout
 - Use caffeine wisely. Wake up before you take caffeine to use cortisol wisely. 9:30 is usually a good time for the first take o caffeine
 - Don't wait until you're very tired to take caffeine, it will be too late
 - Transform your bedroom into a bed-room. Use it for sleep, no devices allowed. It will help you sleep better.
 - Track the things you do daily and keep an eye on how they affect you
 - How to start: **Number 8** schedule your highlight, **number 24** block distraction (remove at least one infinity pool), **number 62** walk at least a little bit every day to energize, reflect in the evening and see what you learn
-- References: the happiness project, Brain rules, the distracted mind, [[book/Deep Work: Rules for Focused Success in a Distracted World]], 4-hour workweek, [[book/Getting Things Done: The Art of Stress-Free Productivity]], how to have a good day, the power of moments, [[book/The Power of Habit: Why We Do What We Do in Life and Business]], mindset, in defense of food, [[book/Sapiens: A Brief History of Humankind]], irresistible
+- References: the happiness project, Brain rules, the distracted mind, [Deep Work: Rules for Focused Success in a Distracted World](@/posts/deepworkbook.md), 4-hour workweek, Getting Things Done: The Art of Stress-Free Productivity, how to have a good day, the power of moments, [The Power of Habit: Why We Do What We Do in Life and Business](@/posts/powerofhabit.md), mindset, in defense of food, [Sapiens: A Brief History of Humankind](@/posts/sapiens.md), irresistible
 - Other references: as long as it's fun, on writing (Stephen King)

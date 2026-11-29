@@ -22,7 +22,7 @@ Here is my raw notes about the book:
 - People can't get the work done at work anymore
 - The answer is not more hours, it's less bullshit
 - You can have a calm company too. Chaos should not be the norm at work
-- Do you know where the money comes from? Customers. Not any [[venture capital]] or something like that.
+- Do you know where the money comes from? Customers. Not any venture capital or something like that.
 - Calm is reasonable expectations, 40 hours work week, smaller, visible horizon, meetings as a last resort, async first and real-time second, profitability
 - "The goals don't care about how you feel" — 💭 what a weird way of thinking
 - Your work is not to love or war, it's business. If you think you're a commander and have to exterminate your enemy, you will do any dirty trick to get there. No morals.

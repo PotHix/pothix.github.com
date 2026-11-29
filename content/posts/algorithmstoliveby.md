@@ -30,7 +30,7 @@ Here is my raw notes about the book:
 - Base rule
 - Laplace rule
 - Gauss curve
-- It's important to live with reliable adults. That could influence the [[marshmallow experiment]].
+- It's important to live with reliable adults. That could influence the marshmallow experiment.
 - "Basyan protect your prior"
 - 9 factor model
 - Sorting is a big computing problem that we use in our daily life
