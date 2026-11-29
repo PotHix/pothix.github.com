@@ -411,7 +411,7 @@ que fazemos durante nossa carreira de desenvolvedor, escolhas com linguagens,
 configurações de servidores, deploy, equipe, testes e etc. A ideia dessa
 palestra é mostrar as opções que temos para cada uma dessas etapas.&lt;/p&gt;
 &lt;p&gt;Esses são os slides da palestra:&lt;/p&gt;
-&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/PotHix/slideshelf&quot; width=&quot;490px&quot; height=&quot;470px&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:none;&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt;&lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/key/n1ej6OVwz8Gfja&quot; width=&quot;425&quot; height=&quot;355&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;&quot; allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Demorei para publicar esse post porque o encontro Locaweb de São Paulo
 foi gravado e eu estava esperando liberarem os vídeos para eu poder
 publicar junto com o post.&lt;/p&gt;
@@ -655,7 +655,7 @@ rebooted when trying to bring the botnet up. LOL&lt;/p&gt;
 &lt;p&gt;One of the best presentations of the
 conference. &lt;a rel=&quot;external&quot; href=&quot;http://www.mikemcgarr.com/about.html&quot;&gt;Mike McGarr&lt;/a&gt; spoke
 about his team (tools team) role at
-&lt;a rel=&quot;external&quot; href=&quot;http://techblog.netflix.com/&quot;&gt;Netflix&lt;/a&gt; and the hacker culture there.&lt;/p&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://netflixtechblog.com/&quot;&gt;Netflix&lt;/a&gt; and the hacker culture there.&lt;/p&gt;
 &lt;p&gt;One of the team roles is to increase the rate of innovation and reduce
 the impact of change by providing good tools for the other teams. Their clients
 are the other teams engineers, it&#39;s not a simple internal system it&#39;s a product!&lt;/p&gt;
@@ -712,7 +712,7 @@ Portland. :(&lt;/p&gt;
           <link>https://pothix.com/gurusp5/</link>
           <guid>https://pothix.com/gurusp5/</guid>
           <description xml:base="https://pothix.com/gurusp5/">&lt;p&gt;Há pouco tempo aconteceu o &lt;a rel=&quot;external&quot; href=&quot;http://gurusp.org/encontros/trigesimo-primeiro-encontro-do-guru-sp&quot;&gt;encontro numero 31 do Guru-SP&lt;/a&gt;, e como sempre saímos
-(dessa vez estavamos &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/vinibaggio&quot;&gt;@vinibaggio&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/nuxlli&quot;&gt;@nuxlli&lt;/a&gt; e &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/anderson_leite&quot;&gt;@anderson_leite&lt;/a&gt;) para
+(dessa vez estavamos &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/vinibaggio&quot;&gt;@vinibaggio&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, @nuxlli e @anderson_leite) para
 aquele velho momento de bate papo pós evento. Durante a conversa o @nuxlli perguntou sobre como o Guru-SP começou e nesse momento eu comecei a relembrar
 daquela velha tarde em 2008.&lt;/p&gt;
 &lt;p&gt;Mas peraí... &lt;strong&gt;2008&lt;/strong&gt;!! O Guru-SP está próximo de fazer &lt;strong&gt;5 anos&lt;/strong&gt; de vida! :)&lt;/p&gt;
@@ -721,16 +721,16 @@ Rails-br&lt;/a&gt; falando
 sobre criar grupos locais para conversar mais sobre Ruby e fazer encontros com
 mais frequência, o que gerou interesse de várias pessoas de São Paulo, que
 decidiram levar esse &quot;projeto&quot; pra frente.&lt;/p&gt;
-&lt;p&gt;Logo em seguida o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; já iniciou &lt;a rel=&quot;external&quot; href=&quot;https://groups.google.com/forum/#!topic/ruby-sp/2SEBkbofoFA&quot;&gt;as primeiras
+&lt;p&gt;Logo em seguida o @mfcastellani já iniciou &lt;a rel=&quot;external&quot; href=&quot;https://groups.google.com/forum/#!topic/ruby-sp/2SEBkbofoFA&quot;&gt;as primeiras
 discussões&lt;/a&gt; no
 &lt;a rel=&quot;external&quot; href=&quot;https://groups.google.com/forum/#!forum/ruby-sp&quot;&gt;grupo do Guru-SP&lt;/a&gt; e
 aproveitamos para agendar o &lt;a rel=&quot;external&quot; href=&quot;http://gurusp.org/encontros/primeiro-encontro&quot;&gt;primeiro
 encontro&lt;/a&gt; numa churrascaria
-qualquer no ABC que era mais próximo da casa do &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt;, pois como ele nos
+qualquer no ABC que era mais próximo da casa do @mfcastellani, pois como ele nos
 contou depois: &quot;Se não aparecer ninguém só comeria uma carne e voltaria para
 casa&quot;. hahaha&lt;/p&gt;
 &lt;p&gt;E algumas pessoas compareceram, eramos 3 pessoas conversando sobre o que poderia
-ser o Guru-SP no futuro. Não conhecia o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; nem o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, mas
+ser o Guru-SP no futuro. Não conhecia o @mfcastellani nem o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;, mas
 ficamos boa parte da tarde conversando sobre desenvolvimento no geral e
 planejando o que seria legal fazer no grupo (camisetas, eventos maiores,
 encontros mensais, e etc).&lt;/p&gt;
@@ -740,7 +740,7 @@ fazer camisetas para quem estivesse interessado. Com a entrega das camisetas
 consegui conhecer muita gente que não conhecia pessoalmente.&lt;/p&gt;
 &lt;p&gt;Aproveitamos que alguns de nós estariam na Campus Party e fizemos o segundo
 encontro por lá! Como sempre tinha uma quantidade enorme de pessoas: Eu, o
-&lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/mfcastellani&quot;&gt;@mfcastellani&lt;/a&gt; e o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/akitaonrails&quot;&gt;@akitaonrails&lt;/a&gt;. O &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/shadowmaru&quot;&gt;@shadowmaru&lt;/a&gt; apareceu também, mas só me
+@mfcastellani e o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/akitaonrails&quot;&gt;@akitaonrails&lt;/a&gt;. O @shadowmaru apareceu também, mas só me
 encontrou para pegar a camiseta.&lt;/p&gt;
 &lt;p&gt;Nesse meio tempo já estávamos planejando aquele &quot;encontro maior&quot; que conversamos
 no primeiro encontro, e poucos meses depois saiu o &lt;a rel=&quot;external&quot; href=&quot;http://gurusp.org/encontros/ruby-rails-no-mundo-real-primeira-edicao&quot;&gt;Ruby + Rails no mundo
@@ -748,7 +748,7 @@ real&lt;/a&gt; com
 o auxílio da Tempo Real eventos.&lt;/p&gt;
 &lt;p&gt;Apesar do quarto ter uma quantidade pequena de pessoas (apenas o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/rafaelrosafu&quot;&gt;@rafaelrosafu&lt;/a&gt; e
 o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;@agaelebe&lt;/a&gt;), o quinto encontro me surpreendeu bastante. Ao chegar na Voice
-Technology (onde o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/andre_pantaliao&quot;&gt;@andre_pantaliao&lt;/a&gt; trabalhava na época e conseguiu o espaço
+Technology (onde o @andre_pantaliao trabalhava na época e conseguiu o espaço
 para o encontro) eu encontrei uma sala com mais de 20 pessoas aguardando as
 palestras! O encontro foi bem proveitoso e mais do que nunca percebíamos o
 Guru-SP crescendo.&lt;/p&gt;
@@ -822,7 +822,7 @@ etc).&lt;/p&gt;
 &lt;p&gt;Vou descrever um pouco do que fizemos e como organizamos, mas vai ser apenas um
 resumo do que falamos na nossa palestra no Guru-SP:&lt;/p&gt;
 &lt;iframe loading=&quot;lazy&quot; width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/J2yDMOHCYak&quot; frameborder=&quot;0&quot; allowfullscreen&gt;&lt;/iframe&gt;
-&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/15490608&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt; &lt;/iframe&gt;
+&lt;iframe loading=&quot;lazy&quot; src=&quot;https://www.slideshare.net/slideshow/embed_code/key/liqXFPblbPI5wS&quot; width=&quot;427&quot; height=&quot;356&quot; frameborder=&quot;0&quot; marginwidth=&quot;0&quot; marginheight=&quot;0&quot; scrolling=&quot;no&quot; style=&quot;border:1px solid #CCC;border-width:1px 1px 0;margin-bottom:5px&quot; allowfullscreen webkitallowfullscreen mozallowfullscreen&gt; &lt;/iframe&gt;
 &lt;p&gt;Obrigado pelo vídeo Agaelebe!&lt;/p&gt;
 &lt;p&gt;Começamos a trabalhar em janeiro do ano passado no que seria um protótipo da
 impact e aos poucos o jogo foi tomando forma e estavamos investindo cada vez
@@ -1120,7 +1120,7 @@ pessoalmente. Foi bem divertido. :)&lt;/p&gt;
 &lt;p&gt;E via Letícia eu acabei conhecendo a &lt;a rel=&quot;external&quot; href=&quot;https://photos.app.goo.gl/yYEXhZVzZJ9hCFfMA&quot;&gt;galera da Fande&lt;/a&gt; (que é &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100827110146/http://fande.com.br:80/&quot;&gt;uma
 empresa&lt;/a&gt; que atualmente trabalha com Ruby/Rails no RS), que são todos
 gente fina!&lt;/p&gt;
-&lt;p&gt;Fora outros amigos que encontrei aleatóriamente, como o &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/clauber_halic&quot;&gt;Clauber Halic&lt;/a&gt;
+&lt;p&gt;Fora outros amigos que encontrei aleatóriamente, como o Clauber Halic
 da &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20090203125012/http://www.mozillabrasil.org:80/&quot;&gt;MozBr&lt;/a&gt;, a &lt;a rel=&quot;external&quot; href=&quot;http://www.griebeler.com/&quot;&gt;Bruna Griebeler&lt;/a&gt;, o &lt;a rel=&quot;external&quot; href=&quot;http://www.guanabara.info&quot;&gt;Gustavo Guanabara&lt;/a&gt;, &lt;a rel=&quot;external&quot; href=&quot;http://www.akitaonrails.com&quot;&gt;Fabio Akita&lt;/a&gt; e
 outros.&lt;/p&gt;
 &lt;p&gt;Para quem quiser ver as &lt;a rel=&quot;external&quot; href=&quot;https://photos.app.goo.gl/yYEXhZVzZJ9hCFfMA&quot;&gt;fotos que eu tirei por lá é só ver no meu
@@ -1464,21 +1464,21 @@ dicas interessantes que ele dá.&lt;/p&gt;
 &lt;p&gt;Primeiro &lt;strong&gt;Coffee break&lt;/strong&gt; para encontrar os amigos e bater papo! Tinha
 bastante gente do Guru-sp por lá (
 &lt;a rel=&quot;external&quot; title=&quot;Ricardo
-Almeida&quot; href=&quot;https://twitter.com/almeidaricardo&quot;&gt;@almeidaricardo&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Ricardo Yasuda&quot; href=&quot;https://twitter.com/shadow11&quot;&gt;@shadow&lt;/a&gt;,
+Almeida&quot; href=&quot;https://twitter.com/almeidaricardo&quot;&gt;@almeidaricardo&lt;/a&gt;, @shadow,
 &lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa&quot; href=&quot;https://twitter.com/rafaelrosafu&quot;&gt;@rafaelrosafu&lt;/a&gt;,
 &lt;a rel=&quot;external&quot; title=&quot;Thiago Scalone&quot; href=&quot;https://twitter.com/scalone&quot;&gt;@scalone&lt;/a&gt;,
 &lt;a rel=&quot;external&quot; title=&quot;bbcoimbra é o caramba! Esse
-é o sceadugenga&quot; href=&quot;https://twitter.com/bbcoimbra&quot;&gt;@bbcoimbra&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Nelson&quot; href=&quot;http://twitter.com/nelsonmhjr&quot;&gt;@nelsonmhjr&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Altair&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
+é o sceadugenga&quot; href=&quot;https://twitter.com/bbcoimbra&quot;&gt;@bbcoimbra&lt;/a&gt;, @nelsonmhjr, &lt;a rel=&quot;external&quot; title=&quot;Altair&quot; href=&quot;https://twitter.com/_bojak&quot;&gt;@_bojak&lt;/a&gt;,
 &lt;a rel=&quot;external&quot; title=&quot;Cassio Marques&quot; href=&quot;https://twitter.com/cassiomarques&quot;&gt;@cassiomarques&lt;/a&gt;,
-&lt;a rel=&quot;external&quot; title=&quot;Diego Carrion&quot; href=&quot;http://twitter.com/dcreq&quot;&gt;@dcreq&lt;/a&gt; e mais um monte de
+@dcreq e mais um monte de
 gente! ), foi legal para bater um papo com os conhecidos. :D&lt;/p&gt;
 &lt;p&gt;Só para constar, o Ronaldp Ferraz
-(&lt;a rel=&quot;external&quot; title=&quot;Ronaldo Ferraz&quot; href=&quot;https://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;) veio falar
+(@rferraz) veio falar
 comigo sem crachá e sem cavanhaque, e eu obviamente não conheci, tinha
 que se apresentar formalmente ( ou seja, com cavanhaque! O
 &lt;a rel=&quot;external&quot; href=&quot;https://twitter.com/tinogomes&quot;&gt;@tinogomes&lt;/a&gt; já aprendeu! haha ). :P&lt;/p&gt;
 &lt;h4 id=&quot;ronaldo-ferraz-criando-sua-propria-linguagem-de-programacao&quot;&gt;Ronaldo Ferraz - Criando sua própria linguagem de programação&lt;/h4&gt;
-&lt;p&gt;Palestra muito boa do &lt;a rel=&quot;external&quot; title=&quot;Ronaldo Ferraz&quot; href=&quot;https://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;! :D&lt;/p&gt;
+&lt;p&gt;Palestra muito boa do @rferraz! :D&lt;/p&gt;
 &lt;p&gt;O assunto foi bem denso, mas bem interessante, ele mostrou alguns
 conceitos e informações interessantes sobre como criar e brincar com a
 sua própria linguagem de programação de uma maneira não tão difícil
@@ -1531,12 +1531,11 @@ usou, e vi que ele soube passar bem as informações sobre o XMPP que
 foram necessárias.&lt;/p&gt;
 &lt;h4 id=&quot;coffee-break&quot;&gt;Coffee-break&lt;/h4&gt;
 &lt;p&gt;Agora sim um coffee break que deu um tempinho para conversar com uma
-outra galerinha como o &lt;a rel=&quot;external&quot; title=&quot;Ronaldo
-Ferraz&quot; href=&quot;https://twitter.com/rferraz&quot;&gt;@rferraz&lt;/a&gt;, a &lt;a rel=&quot;external&quot; title=&quot;Thais Camilo&quot; href=&quot;https://twitter.com/narwen&quot;&gt;@narwen&lt;/a&gt;, o
+outra galerinha como o @rferraz, a &lt;a rel=&quot;external&quot; title=&quot;Thais Camilo&quot; href=&quot;https://twitter.com/narwen&quot;&gt;@narwen&lt;/a&gt;, o
 &lt;a rel=&quot;external&quot; title=&quot;Fabio Kung&quot; href=&quot;https://twitter.com/fabiokung&quot;&gt;@fabiokung&lt;/a&gt; e mais outra
 galera.&lt;/p&gt;
 &lt;h4 id=&quot;ricardo-almeida-buscas-poderosas-com-solr&quot;&gt;Ricardo Almeida - Buscas poderosas com Solr&lt;/h4&gt;
-&lt;p&gt;Estava curioso desde o ultimo post do &lt;a rel=&quot;external&quot; title=&quot;Diego Carrion&quot; href=&quot;http://twitter.com/dcreq&quot;&gt;@dcrec&lt;/a&gt; sobre o Solr, e a palestra do Ricardo foi o ponto para tirar as minhas dúvidas.
+&lt;p&gt;Estava curioso desde o ultimo post do @dcrec sobre o Solr, e a palestra do Ricardo foi o ponto para tirar as minhas dúvidas.
 Vi muitas vantagens do Solr sobre o Sphinx e nenhuma do Sphinx sobre o Solr, acho que vale a pena tentar uma migração num futuro não tão distante.&lt;/p&gt;
 &lt;h4 id=&quot;radames-ajna-arduino-computacao-fisica&quot;&gt;Radamés Ajna - Arduino - Computação Física&lt;/h4&gt;
 &lt;p&gt;A palestra do Radamés foi demais! Além do Arduino ser fantástico, o
@@ -1681,7 +1680,7 @@ problemas de escalabilidade que são detectados. Foi apresentado
 ferramentas para melhorar performance de banco de dados, para verificar
 quais &lt;span&gt;queries&lt;/span&gt; que podem ser melhoradas, onde podem ser
 incluídos índices e outras coisas bem interessantes.&lt;/p&gt;
-&lt;p&gt;No fim da palestra ele falou sobre o &lt;a rel=&quot;external&quot; href=&quot;http://madmimi.com/&quot;&gt;madmimi&lt;/a&gt;
+&lt;p&gt;No fim da palestra ele falou sobre o &lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20091020183725/http://madmimi.com/&quot;&gt;madmimi&lt;/a&gt;
 que ajuda a lidar com um dos grandes gargalos de aplicações, que é
 quando se tem que trabalhar com grandes listas de e-mails.&lt;/p&gt;
 &lt;p&gt;Para saber os outros assuntos que o Greg falou é só ver no blog do
@@ -1830,7 +1829,7 @@ que ficava do lado desse e lotamos o lugar 😛&lt;/p&gt;
 &lt;p&gt;Como o bar era pequeno para a quantidade de pessoas, as coisas demoravam
 um pouco para chegar, mas nada que uma boa conversa não pudesse ajudar
 você a relevar isso. A mesa era gigante, mas as pessoas que a voz
-alcançava eram: &lt;a rel=&quot;external&quot; title=&quot;Carlos Brando&quot; href=&quot;https://twitter.com/carlosbrando&quot;&gt;Carlos Brando&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Rafael&quot; href=&quot;https://twitter.com/r4f4e1&quot;&gt;r4f4e1&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Vinicius Baggio&quot; href=&quot;https://twitter.com/vinibaggio&quot;&gt;Vinícius Baggio&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Ricardo Yasuda&quot; href=&quot;https://twitter.com/shadow11&quot;&gt;Shadow&lt;/a&gt; e
+alcançava eram: &lt;a rel=&quot;external&quot; title=&quot;Carlos Brando&quot; href=&quot;https://twitter.com/carlosbrando&quot;&gt;Carlos Brando&lt;/a&gt;, r4f4e1, &lt;a rel=&quot;external&quot; title=&quot;Vinicius Baggio&quot; href=&quot;https://twitter.com/vinibaggio&quot;&gt;Vinícius Baggio&lt;/a&gt;, Shadow e
 &lt;a rel=&quot;external&quot; title=&quot;Hugo Borges&quot; href=&quot;https://twitter.com/agaelebe&quot;&gt;Agaelebe&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Batemos papo por um bom tempo, com participação de mais uma galera (
 &lt;a rel=&quot;external&quot; href=&quot;http://akitaonrails.com&quot;&gt;Akita&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Rafael Rosa Fu&quot; href=&quot;http://rafaelrosafu.com/&quot;&gt;Rafael Rosa&lt;/a&gt;, &lt;a rel=&quot;external&quot; title=&quot;Thiago Scalone&quot; href=&quot;https://twitter.com/scalone&quot;&gt;Thiago Scalone&lt;/a&gt; …. ), e acabei saindo de lá

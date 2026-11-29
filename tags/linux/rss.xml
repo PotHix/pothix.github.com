@@ -263,7 +263,7 @@ sobre screen e pair programming. Mas vou dizer como funcionou para mim.
 Alguns posts que eu li antes e depois de começar a brincar com screen e
 pair programming, e que eu gostei:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;http://www.caikesouza.com/blog/2009/05/remote-pair-programming-with-screen/&quot;&gt;Post do Caike sobre Pair programming remoto usando screen&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100430073430/http://www.caikesouza.com/blog/2009/05/remote-pair-programming-with-screen/&quot;&gt;Post do Caike sobre Pair programming remoto usando screen&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://web.archive.org/web/20100611195313/http://qmx.me:80/pair%20programming&quot;&gt;Post do Qmx sobre pair programming usando screen&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Primeiramente vamos começar com umas dicas do post do caike:&lt;/p&gt;
@@ -662,7 +662,7 @@ gracinhas! :P&lt;/p&gt;
 a &lt;a rel=&quot;external&quot; title=&quot;Campus Party&quot; href=&quot;http://pothix.com/blog/events/campus-party-2009&quot;&gt;Campus Party&lt;/a&gt;
 eu quero escrever esse post mas nunca consigo tempo!&lt;/p&gt;
 &lt;p&gt;Para quem não conhece, o
-&lt;a rel=&quot;external&quot; title=&quot;DC++ Official page on SourceForge&quot; href=&quot;http://dcplusplus.sourceforge.net/&quot;&gt;DC++&lt;/a&gt;
+&lt;a rel=&quot;external&quot; title=&quot;DC++ Official page on SourceForge&quot; href=&quot;https://dcplusplus.sourceforge.io/&quot;&gt;DC++&lt;/a&gt;
 é um software para compartilhamento de arquivos, muito interessante,
 onde você pode facilmente compartilhar arquivos pela rede local, e por
 isso mesmo que foi muito utilizado na Campus Party, onde os
@@ -938,7 +938,7 @@ montar nossa imagem normalmente em alguma pasta, como por exemplo
           <link>https://pothix.com/sshfs/</link>
           <guid>https://pothix.com/sshfs/</guid>
           <description xml:base="https://pothix.com/sshfs/">&lt;p&gt;Estou utilizando bastante o
-&lt;a rel=&quot;external&quot; title=&quot;sshfs&quot; href=&quot;http://fuse.sourceforge.net/sshfs.html&quot;&gt;sshfs&lt;/a&gt; para
+&lt;a rel=&quot;external&quot; title=&quot;sshfs&quot; href=&quot;https://github.com/libfuse/sshfs&quot;&gt;sshfs&lt;/a&gt; para
 transferir alguns arquivos para o servidor, ao invés de utilizar o bom
 e velho scp, por questão de ficar mais prático e facil a cópia de
 vários arquivos para diretórios distintos.&lt;/p&gt;
