@@ -1,11 +1,7 @@
 +++
 path = "/conferences/"
 title = "Conferences and meetups"
-
-[extra]
-type = "page"
-layout = "title_subtitle"
-subtitle = "Conferences and meetups I attended"
+description = "Conferences and meetups I attended"
 
 [taxonomies]
 tags = [

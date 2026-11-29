@@ -22,8 +22,12 @@
 </title>
 {%- if current_path is defined and current_path == "/" -%}
     {%- set description = config.extra.homeSubtitle -%}
+{%- elif page is defined and page.description -%}
+    {%- set description = page.description -%}
 {%- elif page is defined and page.summary -%}
     {%- set description = page.summary | striptags | truncate(length=200) -%}
+{%- elif section is defined and section.description -%}
+    {%- set description = section.description -%}
 {%- elif section is defined -%}
     {%- set description = section.title -%}
 {%- else -%}

@@ -4,8 +4,7 @@ sort_by: date
 paginate_by: 10
 template: section.html
 page_template: page.html
-extra:
-  subtitle: Places I visited
+description: Places I visited
 ---
 
 I've been to 20+ countries since I started travelling and I wanted to list the places I visited. 
