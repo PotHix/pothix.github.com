@@ -5,6 +5,7 @@ build_search_index = false
 minify_html = true
 generate_feeds = true
 feed_filenames = ["rss.xml", "index.xml"]
+ignored_static = ["README.md"]
 
 taxonomies = [
   { name = "tags", feed = true },
