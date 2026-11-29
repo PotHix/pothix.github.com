@@ -17,12 +17,12 @@ No. | Date       | Presentation  | Event
 81  | 2022-05-17 | [Desconstruindo a web](https://www.youtube.com/watch?v=8O9flFlLwWQ) | [Talks4devs Iugu](/images/talks/202205-talks4devs.jpg)
 80  | 2021-12-03 | [Roda de conversa: O Ruby morreu?](https://www.youtube.com/watch?v=2aMa2I1Rex0) | [Ruby Summit Brasil](https://ruby.com.br)
 79  | 2021-08-18 | [Note-taking: My experience, how to do it, and why it worth it](https://cege.la/2VU6eZh) | Doist talks
-78  | 2021-07-29 | [Keynote: Ruby, além da linguagem](https://cege.la/3xLXYbu) | [Rubyconf](https://online.rubyconf.com.br)
+78  | 2021-07-29 | [Keynote: Ruby, além da linguagem](https://cege.la/3xLXYbu) | [Rubyconf](https://web.archive.org/web/20210805232139/https://online.rubyconf.com.br)
 77  | 2021-07-17 | [Desconstruindo a web](https://www.youtube.com/watch?v=WSDHHPVSU7o) | [Mutirão DevOps](https://github.com/badtuxx/MutiraoDevOps)
 76  | 2021-04-24 | [Mesa redonda: Trabalho remoto para empresas de fora](https://www.youtube.com/watch?v=08oOi0jTDZY) | [Guru-SP](https://gurusp.org)
 75  | 2020-11-18 | Exploring a Core Library for Multiple Languages using Rust | Doist talks
 74  | 2020-10-06 | [Trabalho remoto e assincrono](https://www.youtube.com/watch?v=sAMX3SiiESY) |  [Future of Work](https://www.brasil.futureofwork.co/)
-73  | 2019-11-29 | [Mongo, Rails 3 -> Postgres, Rails 5](https://www.eventials.com/locaweb/groups/ruby-conf-2019/) |  [Rubyconf BR](https://rubyconf.com.br)
+73  | 2019-11-29 | [Mongo, Rails 3 -> Postgres, Rails 5](https://www.eventials.com/locaweb/groups/ruby-conf-2019/) |  [Rubyconf BR](https://web.archive.org/web/20191206055329/https://rubyconf.com.br)
 72  | 2019-06-21 | [Mongo, Rails 3 -> Postgres, Rails 5](https://www.youtube.com/watch?v=zyJ375I-l8A) |  [Guru-SP](https://gurusp.org)
 71  | 2018-10-27 | [10 anos de Guru-SP](https://www.youtube.com/watch?v=f0kjacxHaZc) |  [Guru-SP](https://www.gurusp.org/encontros/51-encontro-doguru-sp-na-loggi)
 70  | 2018-09-21 | [Writing a simple game in Rust](https://www.youtube.com/watch?v=8DUENLiOfiQ) | [THE CONF](https://web.archive.org/web/20241106112730/https://www.theconf.club/)

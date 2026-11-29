@@ -54,7 +54,7 @@ Hoje em dia (desde aquela época) eu uso a [B&T
 corretora](https://btcorretora.com.br/) e resolvo tudo por email. Uso o serviço
 deles faz mais de 4 anos e não tenho o que reclamar. Eles são uma corretora
 [cadastrada no site do banco
-central](https://www.bcb.gov.br/rex/IAMC/Port/Instituicoes/inst_intermediarias.asp).
+central](https://web.archive.org/web/20180725212045/http://www.bcb.gov.br/rex/IAMC/Port/Instituicoes/inst_intermediarias.asp).
 Quem quiser, [entre em contato comigo](/about) que eu coloco em contato com a
 pessoa que cuida da minha conta.
 
@@ -79,7 +79,7 @@ cambio, que é o documento que comprova a entrada de dinheiro no país.
 ### Declarando e pagando o imposto
 
 Quando você recebe o dinheiro, você deve usar o [Carnê
-Leão](https://receita.economia.gov.br/orientacao/tributaria/pagamentos-e-parcelamentos/pagamento-do-imposto-de-renda-de-pessoa-fisica/carne-leao/2020/programa-carne-leao-2020)
+Leão](https://web.archive.org/web/20201026190247/https://receita.economia.gov.br/orientacao/tributaria/pagamentos-e-parcelamentos/pagamento-do-imposto-de-renda-de-pessoa-fisica/carne-leao/2020/programa-carne-leao-2020)
 para declarar o recebimento e pagar os impostos. Caso tenha algum duplo
 desconto (no caso de você já trabalhar como CLT), o restante do imposto será
 cobrado na sua declaração de imposto de renda. Dessa forma, você vai pagar o

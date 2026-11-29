@@ -17,7 +17,7 @@ todos! :)
 
 #### Rubyconf Brasil
 
-A [Rubyconf Brasil](https://www.rubyconf.com.br) é o Antigo Rails Summit Latin
+A [Rubyconf Brasil](https://web.archive.org/web/20100930190124/https://www.rubyconf.com.br) é o Antigo Rails Summit Latin
 America, que acontecia no centro de convenções do Anhembi, e agora
 mudou sua localização para o centro de convenções Frei Caneca, para
 diminuir os custos e prover um local mais acessível para os

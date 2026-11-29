@@ -130,7 +130,7 @@ E se você apenas pensa em desenvolver para Desktop, alem do Shoes,
 você pode escolher, o [RubyGTK](https://web.archive.org/web/20090213003722/http://www.rubyist.net:80/~slagell/gtk/),
 o [MacRuby](https://web.archive.org/web/20090627025138/http://www.macruby.org:80/ "MacRuby") (para
 usuários MAC) ou até o
-[FXRuby](http://www.fxruby.org/ "FXRuby Official Page")!
+[FXRuby](https://github.com/larskanis/fxruby "FXRuby Official Page")!
 
 Se você não é programador, e trabalha com administração de sistemas,
 por que não utilizar Ruby para automatizar as tarefas? É fácil, tem

@@ -33,7 +33,7 @@ tempo da noite e a cabeça menos preocupada:
 #### Eventos:
 
 * [Encontro do Guru-sp](http://pothix.com/blog/events/encontro-de-numero-5-do-guru-sp "5 encontro do Guru-sp")
-* [ GameJam](../development/gamejam "GameJam")
+* [ GameJam](@/posts/gamejam.md "GameJam")
 
 #### Trabalhos:
 

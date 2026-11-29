@@ -200,7 +200,7 @@ Em compensação o Linux tem
 que são legais, obviamente não tanto quando outros jogos e não em
 maior quantidade, mas eles existem! :)
 
-Tem um [post muito legal no Techforce](http://www.techforce.com.br/index.php/news/linux_blog/jogos_no_linux)
+Tem um [post muito legal no Techforce](https://web.archive.org/web/20080820101603/http://www.techforce.com.br/index.php/news/linux_blog/jogos_no_linux)
 que fala de alguns modos para rodar jogos no Linux, alguns jogos que
 tem versão para Linux e outras coisas bem interessantes.
 

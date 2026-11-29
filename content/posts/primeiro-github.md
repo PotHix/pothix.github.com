@@ -79,7 +79,7 @@ E lá está o seu código no GitHub! :)
 Tudo que eu falei aqui está no tutorial do GitHub quando você cria um
 diretório:
 
-[<https://github.com/guides/setting-up-a-remote-repository-using-github-and-osx>](https://github.com/guides/setting-up-a-remote-repository-using-github-and-osx "")
+[<https://github.com/guides/setting-up-a-remote-repository-using-github-and-osx>](https://web.archive.org/web/20081219042302/https://github.com/guides/setting-up-a-remote-repository-using-github-and-osx "")
 
 Por enquanto é isso! Algo bem simples só para você não se assustar
 quando lhe falarem de GitHub.

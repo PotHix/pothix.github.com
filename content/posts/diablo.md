@@ -48,7 +48,7 @@ tambem :D).
 Tinha escrito um resumo da história do jogo, mas resolvi não deixar
 aqui para que vocês vejam a história completa, por que eu não vou
 conseguir dar todos os maravilhosos detalhes da trama aqui. Veja a
-[história do Diablo aqui](http://us.battle.net/d3/pt/forum/topic/3280530454 "História do Diablo") (realmente vale a pena).
+[história do Diablo aqui](https://web.archive.org/web/20151008024419/http://us.battle.net/d3/pt/forum/topic/3280530454 "História do Diablo") (realmente vale a pena).
 
 O jogo em si é muito legal para quem gosta do bom e velho RPG. :)
 
