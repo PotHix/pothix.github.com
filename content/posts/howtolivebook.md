@@ -82,7 +82,7 @@ Recommended as usual!
         - ✅ it's done.
     - Climate change may make everything between 40 and -40 degrees latitude
       inhabitable. Consider this.
-        - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2FPotHix-KB%2FlvxndO05GG.png?alt=media&token=1cd93dee-0f21-4b52-9f3c-3b658976c65a)The
+        - ![World map with the subtropics highlighted in red](/images/posts/howtolivebook/subtropics-map.png)The
           subtropics of this image.
 - Intertwine with the world
     - Travel and meet different people.

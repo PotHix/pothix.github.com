@@ -73,7 +73,7 @@ could try to print this.
 This is the left side right after printing (in September 2020, but I'm only
 posting about this now. Thanks a lot, Marcelo!):
 
-![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2FPotHix-KB%2FIPJ-91OppJ.jpg?alt=media&token=4c4a27ca-99c1-4cca-ad3a-aaace35ba173)
+![The left half of the Dactyl-cc case on the 3D printer, right after printing](/images/posts/dactyl3/printing.jpg)
 
 ## The results when I got the case
 
@@ -81,11 +81,11 @@ After a few days, I was able to get the case from
 [agaelebe](https://twitter.com/agaelebe) and check it myself. For those who are
 curious, this is the raw format you receive right after printing:
 
-![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2FPotHix-KB%2FjnIr2mxzVb.jpg?alt=media&token=6cfbad0a-c2f0-4af8-93b5-7cce32246cb6)
+![Both halves of the case and their bottom plates, straight from the printer with the support material](/images/posts/dactyl3/raw-print.jpg)
 
-![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2FPotHix-KB%2FEn13ZKrejm.jpg?alt=media&token=ad3e5cc9-bd90-4115-b594-4e8fe5a8ac5d)
+![One half of the case, with support material still filling the switch holes](/images/posts/dactyl3/raw-print-top.jpg)
 
-![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2FPotHix-KB%2FiE9rM8IkeL.jpg?alt=media&token=45392eac-469d-48c8-b903-b5a3ded34b52)
+![The underside of one half, covered in support material](/images/posts/dactyl3/raw-print-bottom.jpg)
 
 It was the first time I got some raw result of a 3D printing process in my
 hands, and I found it quite interesting.
@@ -94,9 +94,9 @@ I was very curious about how it would look like with keycaps, so I cleaned it up
 and added the switches and keycaps to check (I will talk about the process in
 the next post). This is what I got:
 
-![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2FPotHix-KB%2FPJy_NL0R_D.png?alt=media&token=c6b9d5f2-839e-41d3-b4e0-54f3dda5761f)
+![Both halves of the case with the switches installed](/images/posts/dactyl3/switches.jpg)
 
-![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2FPotHix-KB%2F0Tu3X2QPgt.jpg?alt=media&token=160c5773-e7af-428f-ab2b-5fa60a09bb4e)
+![Both halves of the case with black keycaps on the switches](/images/posts/dactyl3/with-keycaps.jpg)
 
 Not pretty I would say, but it felt great to type on it. It almost felt like my
 kinesis, and I still want to improve its aesthetics, so it motivated me to
