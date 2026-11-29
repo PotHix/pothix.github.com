@@ -106,6 +106,7 @@ Local community meetings. I co-founded and organized [Guru-SP](https://www.gurus
 
 | No. | Date       | Group | Meeting | Where | Role |
 | --- | ---------- | ----- | ------- | ----- | ---- |
+| 69  | 2026-11-07 | Rust-SP | [Rust SP Nov/2026](https://luma.com/x2z9bbk9) | São Paulo | 🛠️ |
 | 68  | 2026-03-21 | Rust-SP | [Encontro do Rust-SP](https://www.meetup.com/rust-sao-paulo-meetup/events/313446400/) | São Paulo | 🛠️ |
 | 67  | 2025-10-25 | Rust-SP | [Encontro do Rust-SP na Amazon Web Services](https://www.meetup.com/rust-sao-paulo-meetup/events/311084440/) | São Paulo | 🛠️ |
 | 66  | 2025-07-12 | Rust-SP | [Encontro do Rust-SP na WillBank](https://www.meetup.com/rust-sao-paulo-meetup/events/307308851/) | São Paulo | 🛠️ |
