@@ -33,7 +33,7 @@ grande oportunidade de conhecê-lo pessoalmente, além de poder tirar
 fotos com ele e com o [Akita](https://www.akitaonrails.com "") para enviar
 para o [Satish Talim](https://web.archive.org/web/20081021020740/http://rubylearning.org:80/class/ "")
 
-[Dirs](http://twitter.com/dirs "") e [Mauricio](https://twitter.com/mauricio "")
+Dirs e [Mauricio](https://twitter.com/mauricio "")
 Dois funcionários da Boo-box que eu conhecia por nome e trabalham aqui perto de mim ( teodoro sampaio ), que por sinal são muito gente boa! =)
 
 [Arthur Zaparolli (arthurgeek)](https://web.archive.org/web/20081110095645/http://www.arthurgeek.net:80/ "")
@@ -64,10 +64,10 @@ influentes no Brasil e responsável (junto com o Akita) pelo
 [Rails Podcast Brasil](https://web.archive.org/web/20081011102011/http://podcast.rubyonrails.pro.br:80/ "").
 
 Pessoal do [Aprendendo Rails](http://groups.google.com/group/aprendendo-rails?hl=en ""):
-[Elomar França](https://twitter.com/elomar ""), [Raul Souza Lima (Nihil)](https://twitter.com/raulsouzalima ""), [Juarez Filho](https://twitter.com/juarezpaf ""), William Paixão, [Thiago Freire](https://twitter.com/freireag "")
+Elomar França, Raul Souza Lima (Nihil), [Juarez Filho](https://twitter.com/juarezpaf ""), William Paixão, [Thiago Freire](https://twitter.com/freireag "")
 Essa galera eu já tive contato pelo aprendendo-rails e estava querendo conhecê-los pessoalmente já faz um tempo.
 Elomar França realmente se revelou como um dos grandes palestrantes da Rails Summit, falando sobre Grupos de discussão e aprendizado, onde comentou sobre o aprendendo-rails, o +web e outros grupos no gênero. Com muito humor e irreverência conseguiu mostrar para a galera que grupos é uma ótima forma de aprender... Parabéns Elomar!
-[Raul](https://twitter.com/raulsouzalima "") tambem é de outro grupo que eu participo que é o [ruby-sp](https://web.archive.org/web/20081218081613/http://groups.google.com.br:80/group/ruby-sp? ""), mas eu gostaria de ver mais gente do grupo por lá. **
+Raul tambem é de outro grupo que eu participo que é o [ruby-sp](https://web.archive.org/web/20081218081613/http://groups.google.com.br:80/group/ruby-sp? ""), mas eu gostaria de ver mais gente do grupo por lá. **
 
 **OBS**: Só depois eu fiquei sabendo que o [Hugo](http://agaelebe.com "") tambem estava lá! ¬¬
 Provavelmente eu esqueci alguem, mas com certeza eu não vou conseguir lembrar de todo mundo! ;)

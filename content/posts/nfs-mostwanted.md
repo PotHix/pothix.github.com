@@ -24,11 +24,11 @@ playstation), Le Mans 24 Hours (dreamcast) e Demolition Racer (
 dreamcast).
 
 Bem, agora começando a falar sobre o que diz o o título desse post:
-[Need For Speed - Most Wanted](http://www.gamespot.com/psp/driving/needforspeedmostwanted/index.html)!
+[Need For Speed - Most Wanted](https://web.archive.org/web/20081216050111/http://www.gamespot.com/psp/driving/needforspeedmostwanted/index.html)!
 Esse jogo segue a mesma linha dos velhos
-[Need for Speed Hot Pursuit](http://www.gamespot.com/pc/driving/needforspeedhotpursuit2/index.html),
+[Need for Speed Hot Pursuit](https://web.archive.org/web/20081216134736/http://www.gamespot.com/pc/driving/needforspeedhotpursuit2/index.html),
 mas agora misturando com a linha
-[Need For Speed Underground](http://www.gamespot.com/pc/driving/nfsunderground/review.html)!
+[Need For Speed Underground](https://web.archive.org/web/20081219014931/http://www.gamespot.com/pc/driving/nfsunderground/review.html)!
 
 ### A história
 

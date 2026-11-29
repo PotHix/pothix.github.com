@@ -152,7 +152,7 @@ E via Letícia eu acabei conhecendo a [galera da Fande] (que é [uma
 empresa] que atualmente trabalha com Ruby/Rails no RS), que são todos
 gente fina!
 
-Fora outros amigos que encontrei aleatóriamente, como o [Clauber Halic]
+Fora outros amigos que encontrei aleatóriamente, como o Clauber Halic
 da [MozBr], a [Bruna Griebeler], o [Gustavo Guanabara], [Fabio Akita] e
 outros.
 
@@ -174,7 +174,6 @@ Obrigado [Locaweb] por ter me levado lá! You Rock!
 [Rubylearning.org]: <https://web.archive.org/web/20081021020740/http://rubylearning.org:80/class/>
 [galera da Fande]: <https://photos.app.goo.gl/yYEXhZVzZJ9hCFfMA>
 [uma empresa]: <https://web.archive.org/web/20100827110146/http://fande.com.br:80/>
-[Clauber Halic]: <https://twitter.com/clauber_halic>
 [MozBr]: <https://web.archive.org/web/20090203125012/http://www.mozillabrasil.org:80/>
 [Bruna Griebeler]: <http://www.griebeler.com/>
 [Gustavo Guanabara]: <http://www.guanabara.info>

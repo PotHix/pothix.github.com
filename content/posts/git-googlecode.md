@@ -17,7 +17,7 @@ projeto do
 que está no Google Code.
 
 Como o Google Code só usa [Subversion](https://web.archive.org/web/20090420115121/http://subversion.tigris.org:80/ "Subversion Main Page")
-(infelizmente) e eu sou do mundo [Git](http://git.or.cz/index.html),
+(infelizmente) e eu sou do mundo [Git](https://git-scm.com/),
 resolvi usar a ferramenta Git para lidar com SVN, o
 [git-svn](http://www.kernel.org/pub/software/scm/git/docs/git-svn.html)!
 Com ele você pode clonar um repositório SVN e utilizar como Git, e na

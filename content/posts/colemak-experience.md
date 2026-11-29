@@ -43,7 +43,7 @@ WPM. I need to consider that I also bought a Kinesis Advantage Pro;
 "Kinesis Advantage")
 
 Without this keyboard, I'm not that fast. Just tried
-[10fastfingers now and got 92 WPM](http://10fastfingers.com/user/504663/) using
+[10fastfingers now and got 92 WPM](https://web.archive.org/web/20140822071512/http://10fastfingers.com/user/504663/) using
 my laptop's keyboard.
 
 Another pro is that I really feel comfortable using Colemak, you the same way as

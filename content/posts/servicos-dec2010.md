@@ -44,7 +44,7 @@ twitter, vídeos no youtube e etc.
 #### Buzz Volume
 
 O [Buzz Volume](https://web.archive.org/web/20100105013121/http://buzzvolume.com/) foi criado por
-dois colegas meus ( o [@dirs](https://twitter.com/dirs "Dirceu Pauka")
+dois colegas meus ( o @dirs
 e o [@mauricio](https://twitter.com/mauricio "Mauricio") ), e eu achei
 a idéia bem interessante! O que o site faz é agregar links que estão
 sendo bem falados no twitter, assim mantendo o usuário por dentro do que

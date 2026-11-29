@@ -21,7 +21,7 @@ quest to find it.
 + I had a [HHKB Lite](https://deskthority.net/wiki/HHKB_Lite) but I wanted a
   mechanical keyboard (it uses rubber dome).
 + I bought a
-  [Pok3r](https://mechanicalkeyboards.com/shop/index.php?l=product_list&c=165)
+  [Pok3r](https://web.archive.org/web/20200922122803/https://mechanicalkeyboards.com/shop/index.php?l=product_list&c=165)
   keyboard but it was too heavy for what I wanted.
 + I bought an [Atreus keyboard](https://atreus.technomancy.us/) but found that
   a 40% layout was too small for my needs
@@ -41,9 +41,9 @@ I had to buy the following pieces to be able to do it:
 
 + 1 x [DSA Keycaps](https://www.amazon.com/gp/product/B07S18VCDN/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1): $23.50
 + 5 x Cherry MX Clear Keyswitch (10 pack): $50
-+ 1 x [Iris Keyboard - Case/Plates](https://keeb.io/products/iris-keyboard-case-plates?variant=7472218210334): $27.99
++ 1 x [Iris Keyboard - Case/Plates](https://web.archive.org/web/20200929200812/https://keeb.io/products/iris-keyboard-case-plates?variant=7472218210334): $27.99
 + 1 x [Iris Keyboard - PCBs for Split Ergonomic Keyboard](https://keeb.io/products/iris-keyboard-split-ergonomic-keyboard?variant=29480467267678): $59.99
-+ 1 x [TRRS Cable - Black Coiled](https://keeb.io/account/orders/25478d0d3478d5aa26c647de49310efd): $7.98
++ 1 x TRRS Cable - Black Coiled: $7.98
 + Shipping costs: $6.10 (keeb.io) + $30 to ship it to Brazil (the final value is R$125 in my local currency)
 + 1 Multimeter: R$37,00
 + 1 Soldering kit (soldering iron, desoldering pump, soldering iron stand, tin wire tube): R$88,00

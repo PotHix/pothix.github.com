@@ -32,7 +32,7 @@ bem com o inglês.
 
 #### GetClicky
 
-O [GetClicky](http://getclicky.com/ "GetClicky website") é serviço de
+O [GetClicky](https://clicky.com/ "GetClicky website") é serviço de
 estatísticas assim como o Google Analytics, mas ele possui muitas
 ferramentas interessantes, como monitoramente de palavras chave no
 Twitter, estatísticas em tempo real e mais algumas coisas

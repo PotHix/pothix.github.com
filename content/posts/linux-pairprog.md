@@ -131,7 +131,7 @@ Espero que essas informações sejam úteis para mais alguém.
 
 Qualquer dúvida ou sugestão deixe nos comentários. :)
 
-[Post do Caike sobre Pair programming remoto usando screen]: <http://www.caikesouza.com/blog/2009/05/remote-pair-programming-with-screen/>
+[Post do Caike sobre Pair programming remoto usando screen]: <https://web.archive.org/web/20100430073430/http://www.caikesouza.com/blog/2009/05/remote-pair-programming-with-screen/>
 [Post do Qmx sobre pair programming usando screen]: <https://web.archive.org/web/20100611195313/http://qmx.me:80/pair%20programming>
 [@mateuslinhares]: <https://twitter.com/mateuslinhares>
 

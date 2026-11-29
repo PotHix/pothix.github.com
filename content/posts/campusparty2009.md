@@ -54,7 +54,7 @@ conhece o Rails foi uma geral bem legal.
 
 Depois da palestra fui conversar com o Fabio e ficamos um bom tempo
 batendo papo enquanto conhecia a equipe da Locaweb ( inclusive o
-[@locaweb_reply](http://twitter.com/locaweb_reply "Locaweb Reply") !
+@locaweb_reply !
 haha ). O pessoal da Locaweb estava com uma camiseta bem legal com os
 dizeres:
 
@@ -76,7 +76,7 @@ Sai na hora do almoço e fui para casa (sim, estou almoçando e tomando
 banho em casa, já que moro perto daqui, então estou apenas dormindo
 aqui por diversão), quando voltei ja era 16:00, e ainda consegui
 assistir a apresentação sobre Podcasts com
-[Maestro Billy](http://www.maestrobilly.com/podcast/ "Maestro Billy"),
+[Maestro Billy](https://web.archive.org/web/20090125014535/http://www.maestrobilly.com/podcast/ "Maestro Billy"),
 [Mellancia](https://web.archive.org/web/20090122082822/http://mellancia.com.br:80/site_2007/ "Mellancia"),
 [Jovem Nerd, Azaghal](https://jovemnerd.com.br/podcasts/nerdcast ""),
 [Dani Brau e Guilherme Felliti](https://web.archive.org/web/20090122082611/http://idgnow.uol.com.br:80/podcast/ "Now café e Podcast IDGNOW"),

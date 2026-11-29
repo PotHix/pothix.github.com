@@ -63,7 +63,7 @@ Não sabe como fazer? Veja aqui os links para instalar um browser diferente:
 * [Chrome](http://www.google.com/chrome "Google Chrome")
 * [Opera](http://www.opera.com/ "Site oficial do Opera")
 * [Safari](http://www.apple.com/safari/download/ "Página de download do Safari")
-* [Internet Explorer 7](http://www.microsoft.com/brasil/windows/downloads/ie/getitnow.mspx "Internet Explorer 7") (prefira os acima, mas se gostar mesmo do IE instala esse que é melhor)
+* [Internet Explorer 7](https://web.archive.org/web/20090114035349/http://www.microsoft.com/brasil/windows/downloads/ie/getitnow.mspx "Internet Explorer 7") (prefira os acima, mas se gostar mesmo do IE instala esse que é melhor)
 
 Acho que consegui dar motivos o suficiente para você trocar de
 browser, se ainda tem alguma coisa que você usa não terá em outros

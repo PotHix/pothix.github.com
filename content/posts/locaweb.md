@@ -95,7 +95,7 @@ internamente e cuidavamos de alguns sistemas responsáveis por catálogo e
 instalação de maquinas.
 
 Nessa época eu tive a oportunidade de participar
-da [OSCON](https://conferences.oreilly.com/oscon) em Portland, OR. Foi uma
+da [OSCON](https://web.archive.org/web/20170922071819/https://conferences.oreilly.com/oscon) em Portland, OR. Foi uma
 experiência fantástica, com certeza uma das melhores conferências que eu já fui.
 
 Nessa equipe tive contato com várias linguagens de programação. Mexi com

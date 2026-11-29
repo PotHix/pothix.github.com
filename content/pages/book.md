@@ -38,7 +38,7 @@ star average with 1 review doesn't count 😛), which makes me quite happy.
 
 I was the main tech reviewer for the first edition of the book and became a
 co-author. The second edition was rewriten by me and the original author, my
-friend [Marcelo Castellani](https://twitter.com/mfcastellani), to be fully
+friend Marcelo Castellani, to be fully
 compatible with the 2021 edition of Rust.
 
 This book was written to help those who want a pt-BR fluid reading on how to
@@ -72,9 +72,9 @@ book writing experience and didactics.
 
 ### HTML game development hotshot: One of the tech reviewers
 
-[![book](/images/writing/html5_book.jpg)](https://www.packtpub.com/game-development/html5-game-development-hotshot)
+[![book](/images/writing/html5_book.jpg)](https://web.archive.org/web/20150918173331/https://www.packtpub.com/game-development/html5-game-development-hotshot)
 
 I was approached by PacketPub to review this book as a HTML5 game development
 specialist when I was working on my HTML5 games. The book is written by
-[Makzan](https://www.packtpub.com/books/info/authors/makzan) and uses CreateJS
+[Makzan](https://www.makzan.net/) and uses CreateJS
 to show HTML5 game development in practice.

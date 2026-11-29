@@ -32,7 +32,7 @@ que parece que vai ser bem lega, além da conexão monstruosa que terei
 lá vou encontrar umas pessoas bem legais.
 
 Eu estarei fazendo o curso de
-[verão da USP](http://www.ime.usp.br/~verao/index.php?secao=difusao&amp;anoID=1&amp; "Curso de verão do IME/USP")
+[verão da USP](https://web.archive.org/web/20081218072518/http://www.ime.usp.br/~verao/index.php?secao=difusao&amp;anoID=1&amp; "Curso de verão do IME/USP")
 (tópicos de programação) no mês de janeiro no período noturno,
 portanto se alguem for fazer tambem me avise que nos encontraremos por
 lá! ;)

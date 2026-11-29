@@ -42,7 +42,7 @@ ferramentas para melhorar performance de banco de dados, para verificar
 quais <span>queries</span> que podem ser melhoradas, onde podem ser
 incluídos índices e outras coisas bem interessantes.
 
-No fim da palestra ele falou sobre o [madmimi](http://madmimi.com/)
+No fim da palestra ele falou sobre o [madmimi](https://web.archive.org/web/20091020183725/http://madmimi.com/)
 que ajuda a lidar com um dos grandes gargalos de aplicações, que é
 quando se tem que trabalhar com grandes listas de e-mails.
 
@@ -234,7 +234,7 @@ que ficava do lado desse e lotamos o lugar 😛
 Como o bar era pequeno para a quantidade de pessoas, as coisas demoravam
 um pouco para chegar, mas nada que uma boa conversa não pudesse ajudar
 você a relevar isso. A mesa era gigante, mas as pessoas que a voz
-alcançava eram: [Carlos Brando], [r4f4e1], [Vinícius Baggio], [Shadow] e
+alcançava eram: [Carlos Brando], r4f4e1, [Vinícius Baggio], Shadow e
 [Agaelebe].
 
 Batemos papo por um bom tempo, com participação de mais uma galera (
@@ -250,9 +250,7 @@ Se quiser ver as fotos que eu tirei no evento veja [o album no meu
 picasaweb].
 
 [Carlos Brando]: <https://twitter.com/carlosbrando> "Carlos Brando"
-[r4f4e1]: <https://twitter.com/r4f4e1> "Rafael"
 [Vinícius Baggio]: <https://twitter.com/vinibaggio> "Vinicius Baggio"
-[Shadow]: <https://twitter.com/shadow11> "Ricardo Yasuda"
 [Agaelebe]: <https://twitter.com/agaelebe> "Hugo Borges"
 [Akita]: <http://akitaonrails.com>
 [Rafael Rosa]: <http://rafaelrosafu.com/> "Rafael Rosa Fu"

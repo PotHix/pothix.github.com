@@ -66,18 +66,17 @@ dicas interessantes que ele dá.
 Primeiro **Coffee break** para encontrar os amigos e bater papo! Tinha
 bastante gente do Guru-sp por lá (
 [@almeidaricardo](https://twitter.com/almeidaricardo "Ricardo
-Almeida"), [@shadow](https://twitter.com/shadow11 "Ricardo Yasuda"),
+Almeida"), @shadow,
 [@rafaelrosafu](https://twitter.com/rafaelrosafu "Rafael Rosa"),
 [@scalone](https://twitter.com/scalone "Thiago Scalone"),
 [@bbcoimbra](https://twitter.com/bbcoimbra "bbcoimbra é o caramba! Esse
-é o sceadugenga"), [@nelsonmhjr](http://twitter.com/nelsonmhjr
-"Nelson"), [@_bojak](https://twitter.com/_bojak "Altair"),
+é o sceadugenga"), @nelsonmhjr, [@_bojak](https://twitter.com/_bojak "Altair"),
 [@cassiomarques](https://twitter.com/cassiomarques "Cassio Marques"),
-[@dcreq](http://twitter.com/dcreq "Diego Carrion") e mais um monte de
+@dcreq e mais um monte de
 gente! ), foi legal para bater um papo com os conhecidos. :D
 
 Só para constar, o Ronaldp Ferraz
-([@rferraz](https://twitter.com/rferraz "Ronaldo Ferraz")) veio falar
+(@rferraz) veio falar
 comigo sem crachá e sem cavanhaque, e eu obviamente não conheci, tinha
 que se apresentar formalmente ( ou seja, com cavanhaque! O
 [@tinogomes](https://twitter.com/tinogomes "") já aprendeu! haha ). :P
@@ -85,7 +84,7 @@ que se apresentar formalmente ( ou seja, com cavanhaque! O
 
 #### Ronaldo Ferraz - Criando sua própria linguagem de programação
 
-Palestra muito boa do [@rferraz](https://twitter.com/rferraz "Ronaldo Ferraz")! :D
+Palestra muito boa do @rferraz! :D
 
 O assunto foi bem denso, mas bem interessante, ele mostrou alguns
 conceitos e informações interessantes sobre como criar e brincar com a
@@ -153,14 +152,13 @@ foram necessárias.
 #### Coffee-break
 
 Agora sim um coffee break que deu um tempinho para conversar com uma
-outra galerinha como o [@rferraz](https://twitter.com/rferraz "Ronaldo
-Ferraz"), a [@narwen](https://twitter.com/narwen "Thais Camilo"), o
+outra galerinha como o @rferraz, a [@narwen](https://twitter.com/narwen "Thais Camilo"), o
 [@fabiokung](https://twitter.com/fabiokung "Fabio Kung") e mais outra
 galera.
 
 #### Ricardo Almeida - Buscas poderosas com Solr
 
-Estava curioso desde o ultimo post do [@dcrec](http://twitter.com/dcreq "Diego Carrion") sobre o Solr, e a palestra do Ricardo foi o ponto para tirar as minhas dúvidas.
+Estava curioso desde o ultimo post do @dcrec sobre o Solr, e a palestra do Ricardo foi o ponto para tirar as minhas dúvidas.
 Vi muitas vantagens do Solr sobre o Sphinx e nenhuma do Sphinx sobre o Solr, acho que vale a pena tentar uma migração num futuro não tão distante.
 
 #### Radamés Ajna - Arduino - Computação Física

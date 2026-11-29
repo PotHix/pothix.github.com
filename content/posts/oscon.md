@@ -289,7 +289,7 @@ rebooted when trying to bring the botnet up. LOL
 One of the best presentations of the
 conference. [Mike McGarr](http://www.mikemcgarr.com/about.html) spoke
 about his team (tools team) role at
-[Netflix](http://techblog.netflix.com/) and the hacker culture there.
+[Netflix](https://netflixtechblog.com/) and the hacker culture there.
 
 One of the team roles is to increase the rate of innovation and reduce
 the impact of change by providing good tools for the other teams. Their clients

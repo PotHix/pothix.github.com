@@ -75,7 +75,7 @@ Esse valor de 6% só funciona quando a empresa fatura menos de 180k reais por
 ano. A porcentagem vai aumentando dependendo do faturamento. A empresa de
 contabilidade chamada _Contabilizei_ mantém várias informações legais sobre o
 simples e [aqui tem uma página com a tabela do anexo
-III](https://blog.contabilizei.com.br/contabilidade-online/anexo-3-simples-nacional/).
+III](https://www.contabilizei.com.br/contabilidade-online/anexo-3-simples-nacional/).
 
 ### Pro-labore
 

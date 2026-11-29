@@ -16,7 +16,7 @@ a [Campus Party](http://pothix.com/blog/events/campus-party-2009 "Campus Party")
 eu quero escrever esse post mas nunca consigo tempo!
 
 Para quem não conhece, o
-[DC++](http://dcplusplus.sourceforge.net/ "DC++ Official page on SourceForge")
+[DC++](https://dcplusplus.sourceforge.io/ "DC++ Official page on SourceForge")
 é um software para compartilhamento de arquivos, muito interessante,
 onde você pode facilmente compartilhar arquivos pela rede local, e por
 isso mesmo que foi muito utilizado na Campus Party, onde os

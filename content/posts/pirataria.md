@@ -9,7 +9,7 @@ tags = [
 ]
 +++
 Há alguns dias atrás, [um amigo meu compartilhou um texto sobre pirataria no
-twitter](https://twitter.com/infoslack/status/1361800614414540803). O texto
+twitter](https://web.archive.org/web/20210216221237/https://twitter.com/infoslack/status/1361800614414540803). O texto
 possui o tema "Precisamos falar sobre a pirataria" e pode ser visto
 [aqui](https://dev.to/dii_lua/precisamos-falar-sobre-a-pirataria-5a1k).
 

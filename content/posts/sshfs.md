@@ -12,7 +12,7 @@ date = "2008-11-29"
 tags = ["tech","linux"]
 +++
 Estou utilizando bastante o
-[sshfs](http://fuse.sourceforge.net/sshfs.html "sshfs") para
+[sshfs](https://github.com/libfuse/sshfs "sshfs") para
 transferir alguns arquivos para o servidor, ao invés de utilizar o bom
 e velho scp, por questão de ficar mais prático e facil a cópia de
 vários arquivos para diretórios distintos.

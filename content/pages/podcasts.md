@@ -99,7 +99,7 @@ to a history audiobook. I especially recommend the episode about the atomic
 bombs.
 
 ### How to afford anything
-**Category:** Money — **URL:** <https://affordanything.com/podcast/>
+**Category:** Money — **URL:** <https://affordanything.com/episodes/>
 
 The show is reled to money management in general and I like their early
 retirement interviews and content. I would recommend it to anyone who likes to
