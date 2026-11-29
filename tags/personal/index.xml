@@ -430,6 +430,7 @@ happened because I decided to remove some scheduling tasks I was maintaining
 before. It was so predictable that I mentioned this last year. 😉&lt;/p&gt;
 &lt;p&gt;The day I complete the most is on &lt;strong&gt;Thursday&lt;/strong&gt;, not Friday anymore as it happened last year:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2020/yir/tasks-completed-by-weekday.png&quot;&gt;&lt;img src=&quot;/images/stats/2020/yir/tasks-completed-by-weekday.png&quot; alt=&quot;Tasks completed by weekday on my Todoist account. I complete an average of 17 completed tasks every Thursday&quot; title=&quot;Tasks completed by weekday on my Todoist account&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/stats/2020/yir/tasks-completed-by-hour.png&quot;&gt;&lt;img src=&quot;/images/stats/2020/yir/tasks-completed-by-hour.png&quot; alt=&quot;Tasks completed by time of day on my Todoist account, peaking at 10 AM with 1014 tasks completed between 10 and 12&quot; title=&quot;Tasks completed by time of day on my Todoist account&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;My most productive time is 10:00&lt;/strong&gt;, it did not change compared to 2019. This
 makes sense since &lt;a href=&quot;/productivity-workflow&quot;&gt;I&#39;m a third bird and feel more productive in the
 morning&lt;/a&gt;.&lt;/p&gt;
@@ -2213,6 +2214,8 @@ thing. I have to keep working on it.&lt;/p&gt;
 &lt;p&gt;I&#39;m using my Mi band data to calculate my average steps:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2018/apr/activity.jpg&quot;&gt;&lt;img src=&quot;/images/stats/2018/apr/activity.jpg&quot; alt=&quot;Activity data for this month by Mi-Fit app&quot; title=&quot;Activity data for this month by Mi-Fit app&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;
 &lt;a href=&quot;/images/stats/2018/apr/activity_comparison.jpg&quot;&gt;&lt;img src=&quot;/images/stats/2018/apr/activity_comparison.jpg&quot; alt=&quot;Activity data comparison for this month by Mi-Fit app&quot; title=&quot;Activity data comparison for this month by Mi-Fit app&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/stats/2018/apr/physical-activity-steps.png&quot;&gt;&lt;img src=&quot;/images/stats/2018/apr/physical-activity-steps.png&quot; alt=&quot;Amount of steps for this month&quot; title=&quot;Amount of steps for this month&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/stats/2018/apr/physical-activity-distance.png&quot;&gt;&lt;img src=&quot;/images/stats/2018/apr/physical-activity-distance.png&quot; alt=&quot;Travelled distance this month&quot; title=&quot;Travelled distance this month&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;This month I have &lt;strong&gt;8k steps&lt;/strong&gt; compared to 10.5k from the previous
 month. This change is expected since I had two weeks to move around because
 of the retreat and my vacation in Santiago last month.&lt;/p&gt;
@@ -2423,6 +2426,8 @@ the day. That is helping me to understand my usage pattern.&lt;/p&gt;
 &lt;p&gt;I&#39;m using my Mi band data to calculate my average steps:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2018/mar/activity.jpg&quot;&gt;&lt;img src=&quot;/images/stats/2018/mar/activity.jpg&quot; alt=&quot;Activity data for this month by Mi-Fit app&quot; title=&quot;Activity data for this month by Mi-Fit app&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;
 &lt;a href=&quot;/images/stats/2018/mar/activity_comparison.jpg&quot;&gt;&lt;img src=&quot;/images/stats/2018/mar/activity_comparison.jpg&quot; alt=&quot;Activity data comparison for this month by Mi-Fit app&quot; title=&quot;Activity data comparison for this month by Mi-Fit app&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/stats/2018/mar/physical-activity-steps.png&quot;&gt;&lt;img src=&quot;/images/stats/2018/mar/physical-activity-steps.png&quot; alt=&quot;Amount of steps for this month&quot; title=&quot;Amount of steps for this month&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/stats/2018/mar/physical-activity-distance.png&quot;&gt;&lt;img src=&quot;/images/stats/2018/mar/physical-activity-distance.png&quot; alt=&quot;Travelled distance this month&quot; title=&quot;Travelled distance this month&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;This month was better than the last one. &lt;strong&gt;10.5k steps&lt;/strong&gt; compared to
 6.5k from previous month. 👍 This is expected since I had two weeks to
 move around because of the retreat and my vacation in Santiago.&lt;/p&gt;
@@ -4042,6 +4047,7 @@ steps (258/30). It was almost 50k more steps than last month, which is really go
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/sep/physical-activity-distance.png&quot;&gt;&lt;img src=&quot;/images/stats/2017/sep/physical-activity-distance.png&quot; alt=&quot;Travelled distance this month&quot; title=&quot;Travelled distance this month&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Here is my sleep data for this month:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/images/stats/2017/sep/sleep.jpg&quot;&gt;&lt;img src=&quot;/images/stats/2017/sep/sleep.jpg&quot; alt=&quot;Amount of sleep for this month&quot; title=&quot;Amount of sleep for this month&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/images/stats/2017/sep/sleep_stats.jpg&quot;&gt;&lt;img src=&quot;/images/stats/2017/sep/sleep_stats.jpg&quot; alt=&quot;Stats about my sleep data&quot; title=&quot;Stats about my sleep data&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Less average sleeping (&lt;strong&gt;7h49m&lt;/strong&gt; for the last month) and also less deep
 sleeping for this month (last month was &lt;strong&gt;1h48&lt;/strong&gt;).&lt;/p&gt;
 &lt;h3 id=&quot;tv-shows&quot;&gt;TV Shows&lt;/h3&gt;
