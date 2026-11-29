@@ -261,14 +261,7 @@ picasaweb].
 [Tapajós]: <https://web.archive.org/web/20090803061534/http://www.improveit.com.br:80/empresa/tapajos> "Tapajós na improve-it"
 [Bruno Miranda]: <https://twitter.com/brupm> "Twitter do Bruno Miranda"
 [Jason Seifer]: <http://jasonseifer.com/> "Jason Seifer"
-[Guru-sp apresentando o grupo e falando sobre o crescimento e futuras atividades]: <https://web.archive.org/web/20091019012935/http://blip.tv:80/file/2728861> "Guru-sp falando no Rails Summit"
-[ThoughtWorks]: <http://www.thoughtworks.com/> "ThoughtWorks"
-[ikwa]: <https://web.archive.org/web/20090318132918/http://ikwa.com.br:80/> "Ikwa Orientação Profissional"
-[Carlos Vilela]: <https://twitter.com/cv> "Carlos Vilela no Twitter"
 [Nando Vieira]: <http://simplesideias.com.br/> "Simples Ideias - Por Nando Vieira"
-[RSpec]: <http://rspec.info/> "RSpec"
-[Cucumber]: <https://web.archive.org/web/20091025075958/http://cukes.info/> "Cucumber page"
-[madmimi]: <http://madmimi.com/> "madmimi"
 
 
 
