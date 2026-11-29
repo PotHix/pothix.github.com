@@ -132,7 +132,7 @@ myself) to review the book after finishing it so I could:
 I wanted to apply the same workflow for other content. I read 100+ articles
 every year, but I'm sure I can't even remember 10 of them to link with knowledge
 I already have. The process takes more time, so I have to be picky about the
-articles I really want to read (no more 1k+ articles on Pocket).
+articles I really want to read (no more 1k+ articles on Pocket, a read it later app discontinued in 2025).
 
 I want to apply the same workflow for videos, podcasts, and other media I
 consume.

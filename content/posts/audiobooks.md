@@ -85,7 +85,7 @@ O que eu uso para narração sintetizada:
 + [@Voice](https://play.google.com/store/apps/details?id=com.hyperionics.avar)
   -- De todos que eu testei esse foi o que eu mais gostei. O esquema de voz é
   aceitável e é fácil de ajustar a velocidade. Ele também integra com o
-  [Pocket](https://getpocket.com) caso você queira ouvir os seus artigos.
+  Pocket (read-it-later, descontinuado em 2025) caso você queira ouvir os seus artigos.
 + [Lev Saraiva](https://web.archive.org/web/20190917035933/https://play.google.com/store/apps/details?id=br.com.livrariasaraiva.ereader.andr2&hl=pt-br)
   -- O Lev é o leitor da Saraiva e suporta narração sintetizada. A parte boa
   dele é que você pode comprar os livros direto na Saraiva e integrar com

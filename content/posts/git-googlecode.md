@@ -46,7 +46,7 @@ Primeiramente vamos baixar o código ( estou usando como exemplo o vimbook ):
 Ao digitar isso ele vai pedir uma senha que ele gera para a sua conta,
 e seus commits ficarão ligados a sua conta do Google. Para obter a sua
 senha é só acessar a página de
-[settings do google code](http://code.google.com/hosting/settings "Página de settings do Google Code") com a sua conta.
+settings do google code com a sua conta.
 
 Após digitar a sua senha ele vai começar a receber todos os commits do
 SVN e converter para Git! O processo pode ser um pouco demorado,

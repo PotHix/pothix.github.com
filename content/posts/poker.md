@@ -35,7 +35,7 @@ para windows eu decidi usar a interface web deles que funciona com um applet
 java e rolou tranquilo.
 
 _Update: hoje em dia eu prefiro muito mais jogar na
-[ReplayPoker](https://replaypoker.com), porque acho o site deles bem melhor e
+ReplayPoker, porque acho o site deles bem melhor e
 tive a chance de conversar com o criador do site e a equipe de desenvolvimento
 alguns anos atrás._
 

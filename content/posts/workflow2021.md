@@ -226,7 +226,7 @@ already.
 ### Automatic sharing on Twitter
 
 I'm currently using Todoist to track the articles I wanted to read. Some years I
-used [Pocket](https://getpocket.com), but I found it was serving as a bookmarks
+used Pocket (read it later app, discontinued in 2025), but I found it was serving as a bookmarks
 app instead of a list of things I want to get done. Do you know what app is
 perfect to add things you want to get done? Yes, TODOIST! :)
 
