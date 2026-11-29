@@ -148,7 +148,7 @@ internet (via [Rubylearning.org]), pois ela também era uma Assist.
 Teacher quando eu participava mais ativamente, e nunca tinha conversado
 pessoalmente. Foi bem divertido. :)
 
-E via Letícia eu acabei conhecendo a [galera da Fande](que é [uma
+E via Letícia eu acabei conhecendo a [galera da Fande] (que é [uma
 empresa] que atualmente trabalha com Ruby/Rails no RS), que são todos
 gente fina!
 

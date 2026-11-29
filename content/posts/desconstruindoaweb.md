@@ -197,7 +197,7 @@ escrita também seja pesquisa. Eu aprendi muito no processo! :)
 
 Eu decidi fazer todos os desenhos, o que tomou **7%** do tempo. Eu não sou muito
 bom com desenho, mas fiquei contente com o resultado final. Eu utilizei muito
-[Inkscape](https://inkscape.org/en/) e um pouco de [GIMP](https://www.gimp.org/)
+[Inkscape](https://inkscape.org/) e um pouco de [GIMP](https://www.gimp.org/)
 para trabalhar com as imagens do livro. Para a imagem do "mapa", que é meio
 "quem é esse Pokémon?", eu criei um script Python que usa
 [Cairo](https://www.cairographics.org/) e `rsvg` para manipular os gráficos

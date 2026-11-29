@@ -45,7 +45,7 @@ Intel537Ep.
 Posteriormente quando comecei a fazer
 [ETE](https://web.archive.org/web/20081223054718/http://www.centropaulasouza.sp.gov.br:80/Ete/Escolas/Metrop_Sao_Paulo/Diadema_ETEC_Diadema.html),
 e lá eu tinha matérias como C# e VB.net onde eu tinha que usar o
-[Visual Studio](http://msdn.microsoft.com/en-us/vstudio/default.aspx),
+[Visual Studio](https://visualstudio.microsoft.com/),
 portanto precisava do Windows instalado novamente, e
 ainda por cima consegui meu primeiro trabalho com programação (uhuu!)
 trabalhando com ASP e VB.NET (duuhhp) , portanto fui obrigado a

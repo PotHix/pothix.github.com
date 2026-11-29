@@ -35,7 +35,7 @@ interessantes da linguagem. :)
 ### Então...Vamos falar de Ruby! :)
 
 Ruby é uma linguagem interpretada, criada pelo japonês
-[Yukihiro “matz” Matsumoto](http://www.rubyist.net/%7Ematz/ "") e
+[Yukihiro “matz” Matsumoto](https://matz.rubyist.net/ "") e
 liberada publicamente em 1995. Desde lá o Ruby vem aparecendo bastante
 no mundo de tecnologia, sendo que a partir de 2006 teve um grande boom
 de comentários, ainda mais com o maior aparecimento do
