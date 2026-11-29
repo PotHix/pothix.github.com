@@ -154,7 +154,7 @@ eu gastei com pesquisa, portanto, é possível que parte do tempo considerado co
 escrita também seja pesquisa. Eu aprendi muito no processo! :)&lt;/p&gt;
 &lt;p&gt;Eu decidi fazer todos os desenhos, o que tomou &lt;strong&gt;7%&lt;/strong&gt; do tempo. Eu não sou muito
 bom com desenho, mas fiquei contente com o resultado final. Eu utilizei muito
-&lt;a rel=&quot;external&quot; href=&quot;https://inkscape.org/en/&quot;&gt;Inkscape&lt;/a&gt; e um pouco de &lt;a rel=&quot;external&quot; href=&quot;https://www.gimp.org/&quot;&gt;GIMP&lt;/a&gt;
+&lt;a rel=&quot;external&quot; href=&quot;https://inkscape.org/&quot;&gt;Inkscape&lt;/a&gt; e um pouco de &lt;a rel=&quot;external&quot; href=&quot;https://www.gimp.org/&quot;&gt;GIMP&lt;/a&gt;
 para trabalhar com as imagens do livro. Para a imagem do &quot;mapa&quot;, que é meio
 &quot;quem é esse Pokémon?&quot;, eu criei um script Python que usa
 &lt;a rel=&quot;external&quot; href=&quot;https://www.cairographics.org/&quot;&gt;Cairo&lt;/a&gt; e &lt;code&gt;rsvg&lt;/code&gt; para manipular os gráficos
