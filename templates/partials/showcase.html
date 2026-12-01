@@ -1,0 +1,136 @@
+{# Featured items, each with its image beside a pitch: a label, title,
+   subtitle, fact pills, a markdown description and link buttons. The first
+   link is the main call to action, and the image links to it. Registered
+   globally as components; the page puts the styles in its head:
+
+       {{< showcase.styles />}}
+       {{< showcase.list items={page.extra.books} />}}
+       {{< showcase.buttons links={project.links} />}}
+#}
+
+{% component showcase.styles() %}
+<style>
+.showcase {
+    --media: 220px;
+    margin: 40px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.showcase > li {
+    display: grid;
+    grid-template-columns: var(--media) 1fr;
+    gap: 0 36px;
+    align-items: start;
+    padding: 40px 0;
+    border-top: 1px solid var(--line);
+}
+
+.shadow {
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .15), 0 12px 24px -10px rgba(0, 0, 0, .45);
+}
+
+.label {
+    margin: 0;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    opacity: .6;
+}
+
+.showcase h2 {
+    margin: 4px 0 0;
+}
+
+.subtitle {
+    margin: 4px 0 0;
+    font-size: 1.1rem;
+    opacity: .8;
+}
+
+.facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: .8rem;
+}
+
+.facts li {
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--soft);
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.buttons a {
+    padding: 8px 16px;
+    border-radius: 8px;
+    background: var(--soft);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.buttons a:first-child {
+    background: var(--fg);
+    color: var(--bg);
+}
+
+.buttons a:hover {
+    opacity: .85;
+}
+
+@media (max-width: 684px) {
+    .showcase > li {
+        grid-template-columns: 1fr;
+        padding: 30px 0;
+    }
+
+    .showcase .media {
+        width: var(--media);
+        margin-bottom: 24px;
+    }
+}
+</style>
+{% endcomponent showcase.styles %}
+
+{% component showcase.list(items) %}
+<ul class="showcase">
+    {%- for item in items %}
+    {%- set meta = get_image_metadata(path=item.image) %}
+    <li>
+        <a class="media" href="{{ item.links[0].url }}"><img class="shadow" src="{{ item.image }}" width="{{ meta.width }}" height="{{ meta.height }}" alt="{{ item.title }}" decoding="async"></a>
+        <div>
+            <p class="label">{{ item.label }}</p>
+            <h2>{{ item.title }}</h2>
+            <p class="subtitle">{{ item.subtitle }}</p>
+            <ul class="facts">
+                {%- for fact in item.facts %}
+                <li>{{ fact | markdown(inline=true) | safe }}</li>
+                {%- endfor %}
+            </ul>
+            {{ item.description | markdown | safe }}
+            {{< showcase.buttons links={item.links} />}}
+        </div>
+    </li>
+    {%- endfor %}
+</ul>
+{% endcomponent showcase.list %}
+
+{% component showcase.buttons(links) %}
+<p class="buttons">
+    {%- for link in links %}
+    <a href="{{ link.url }}">{{ link.name }}</a>
+    {%- endfor %}
+</p>
+{% endcomponent showcase.buttons %}

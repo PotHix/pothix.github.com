@@ -16,8 +16,8 @@ tags = [
 [[extra.books]]
 title = "Desconstruindo a Web"
 subtitle = "As tecnologias por trás de uma requisição"
-role = "Author"
-cover = "/images/writing/desconstruindoaweb_book.jpg"
+label = "Author"
+image = "/images/writing/desconstruindoaweb_book.jpg"
 facts = [
   "pt-BR",
   "255 pages",
@@ -54,8 +54,8 @@ process](/desconstruindoaweb) (in pt-BR).
 [[extra.books]]
 title = "Rust"
 subtitle = "Concorrência e alta performance com segurança"
-role = "Co-author"
-cover = "/images/writing/rust_book.jpg"
+label = "Co-author"
+image = "/images/writing/rust_book.jpg"
 facts = [
   "pt-BR",
   "268 pages",
@@ -86,20 +86,20 @@ Rust LATAM 2019.
 [[extra.reviewed]]
 title = "Ruby on Rails"
 author = "[Vinícius Baggio Fuentes](https://twitter.com/vinibaggio)"
-cover = "/images/writing/rubyonrails_book.jpg"
+image = "/images/writing/rubyonrails_book.jpg"
 note = "Tech reviewer, 2012. Out of print since around 2018."
 
 [[extra.reviewed]]
 title = "Introdução à Web Semântica"
 author = "[Diego Eis](https://diegoeis.com)"
-cover = "/images/writing/websemantica_book.jpg"
+image = "/images/writing/websemantica_book.jpg"
 url = "https://www.casadocodigo.com.br/products/livro-web-semantica"
 note = "Reviewer. I helped with the writing and didactics rather than the topic itself."
 
 [[extra.reviewed]]
 title = "HTML5 Game Development Hotshot"
 author = "[Makzan](https://www.makzan.net/)"
-cover = "/images/writing/html5_book.jpg"
+image = "/images/writing/html5_book.jpg"
 url = "https://web.archive.org/web/20150918173331/https://www.packtpub.com/game-development/html5-game-development-hotshot"
 note = "Tech reviewer. Packt invited me while I was building my own HTML5 games."
 +++
