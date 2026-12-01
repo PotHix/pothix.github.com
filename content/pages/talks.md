@@ -10,6 +10,16 @@ tags = [
   "english",
 ]
 +++
+I've given many talks since 2009, mostly in Portuguese, at conferences, meetups
+and companies across Brazil, plus a few abroad, like FOSDEM in Brussels and
+Porto Python. They cover Ruby, Rust, game development, Apache Mesos and how the
+web works, the topic of my book [Desconstruindo a Web](/book) and my most
+repeated talk. All of them are listed here. When there's a video, slides or a
+photo, the title links to it.
+
+_If you're looking for the conferences and meetups I attended, check my
+[list of conferences](/conferences)._
+
 No. | Date       | Presentation  | Event
 --- | ---------- | ------------- | ------
 83  | 2022-09-24 | [Painel: A linguagem Rust e seu uso](/images/speaking/codecon2022-painel-rust.jpg) | [Codecon 2022](https://web.archive.org/web/20221001110427/https://www.codecon.dev/programacao)
