@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block head %}
+{{< showcase.styles />}}
+<style>
+.showcase {
+    --media: 260px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 32px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.projects h3 {
+    margin: 18px 0 0;
+}
+
+.projects p {
+    margin: 6px 0 0;
+}
+
+.projects .buttons {
+    margin-top: 16px;
+}
+
+@media (max-width: 684px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+{% endblock %}
+{% block content %}
+<article>
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{% include "partials/translate.html" %}</p>
+    {% include "partials/content.html" %}
+    {{< showcase.list items={page.extra.work} />}}
+    <h2>Side projects</h2>
+    <ul class="projects">
+        {%- for project in page.extra.projects %}
+        {%- set meta = get_image_metadata(path=project.image) %}
+        <li>
+            <a href="{{ project.links[0].url }}"><img class="shadow" src="{{ project.image }}" width="{{ meta.width }}" height="{{ meta.height }}" alt="{{ project.title }}" loading="lazy" decoding="async"></a>
+            <h3>{{ project.title }}</h3>
+            <p class="meta">{{ project.details }}</p>
+            {{ project.description | markdown | safe }}
+            {{< showcase.buttons links={project.links} />}}
+        </li>
+        {%- endfor %}
+    </ul>
+</article>
+{% if page.taxonomies.tags is defined %}
+<hr>
+<div class="meta">{% include "partials/tags.html" %}</div>
+{% endif %}
+{% endblock %}
